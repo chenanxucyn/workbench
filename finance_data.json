@@ -1,6 +1,123 @@
 {
   "news": [
     {
+      "id": "ff2a728122",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-30 03:32",
+      "title": "新一届美国国会或将恢复对电池初创企业的数十亿美元资助",
+      "insight": "美国民主党掌控国会参众两院，似乎必将为下一代电池制造商带来提振。 行业资深人士和游说人士表示，民…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamvpz0266559.shtml"
+    },
+    {
+      "id": "ffce5b6dbd",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-30 03:30",
+      "title": "西班牙民调：人民党领跑，右翼阵营有望拿下多数席位",
+      "insight": "民调显示费霍领导的人民党领跑，西班牙右翼联盟接近多数席位。 若该预测成真，西班牙或将组建由人民党…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamvpx3489210.shtml"
+    },
+    {
+      "id": "ffa16e1154",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-30 02:57",
+      "title": "SpaceX否认《华盛顿邮报》关于伊朗利用星链报道 “完全不实”",
+      "insight": "SpaceX周日否认有关伊朗在美国和以色列对伊朗发动打击后利用“星链”卫星互联网服务攻击美军的报…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamvpz0256007.shtml"
+    },
+    {
+      "id": "ffc75549af",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-30 02:17",
+      "title": "Mercor计划布局亚洲市场，应对AI训练数据需求增长",
+      "insight": "AI数据初创企业Mercor计划明年在亚洲设立办公室，拓展区域客户。总部位于旧金山的Mercor…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamvpz0240760.shtml"
+    },
+    {
+      "id": "ff7133ce4b",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-30 00:22",
+      "title": "沙特联军发言人警告胡塞武装：亚丁是不可触碰的红线",
+      "insight": "目前胡塞武装距离亚丁60公里。沙特领导的多国联军发言人表示，如果胡塞武装攻击临时首都亚丁，将犯下…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamrfz3545966.shtml"
+    },
+    {
+      "id": "ff3257e6b9",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-29 23:58",
+      "title": "伊朗外长指美国策划抹黑行动",
+      "insight": "伊朗外长阿拉格齐周日指责美国策划了一场损害德黑兰声誉的行动。此前，波斯尼亚和黑塞哥维那以涉嫌间谍…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkamrfw8340924.shtml"
+    },
+    {
+      "id": "fff8e243f6",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-29 23:43",
+      "title": "波斯湾沙特原油装船作业在短暂停滞后回升",
+      "insight": "卫星影像显示，三艘油轮出现在沙特波斯湾核心原油出口设施开展装油作业，标志着原油装运活动有望从近三…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkamrfz3530165.shtml"
+    },
+    {
+      "id": "ffc828b9e8",
+      "source": "上海证券报",
+      "tag": "财经热点",
+      "time": "11-29 22:29",
+      "title": "市场暖意骤增！这些深度破发的港股，能抄底吗？",
+      "insight": "港股市场将于12月迎来新一轮限售股解禁高峰。数据显示，12月，港股将迎来近50家上市公司限售股份…",
+      "link": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkamkxy3989875.shtml"
+    },
+    {
+      "id": "ff7a30e991",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 22:20",
+      "title": "英伟达支持的新云公司CoreWeave、Nebius或被踢出纳斯达克100指数",
+      "insight": "根据周五收盘价，陷入困境的Neoclouds公司CoreWeave和Nebius Group即将…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamkxy3985469.shtml"
+    },
+    {
+      "id": "ff5869ff00",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 21:50",
+      "title": "美国可负担住房建设遭遇本土采购之困",
+      "insight": "最初，开发商Avesta Housing的管理层着手规划新罕布什尔州康威市萨科河畔一栋可负担公寓…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamkyf0389376.shtml"
+    },
+    {
+      "id": "fff31602ad",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 19:38",
+      "title": "伊朗美元汇率首次突破300万里亚尔",
+      "insight": "据追踪伊朗市场报价的网站数据显示，周日，美元在伊朗公开外汇市场的汇率首次达到300万里亚尔，并在…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamesa4041137.shtml"
+    },
+    {
+      "id": "ffd1c2a074",
+      "source": "新浪科技",
+      "tag": "财经热点",
+      "time": "11-29 19:29",
+      "title": "MiniMax 披露内部模型逆向评估结果：用Rust重构知名闭源软件",
+      "insight": "新浪科技讯 11月29日晚间消息，MiniMax披露了最新内部模型的软件逆向评估结果。 技术博客…",
+      "link": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkamesf3672602.shtml"
+    },
+    {
+      "id": "ffb5819a83",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 19:25",
+      "title": "瑞士选民支持放宽武器出口，军工企业迎来胜利",
+      "insight": "根据瑞士广播电视集团（SRF）在周日官方数据公布前的趋势预测，瑞士选民有望投票支持放宽武器出口限…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamesa4035839.shtml"
+    },
+    {
       "id": "ffdef093c2",
       "source": "新浪财经",
       "tag": "财经热点",
@@ -62,124 +179,7 @@
       "title": "张朝阳谈“大模型”：庆幸2022年没入场，还没回答好“谁真赚钱了”",
       "insight": "新浪科技讯 11月29日下午消息，在2026关注流舞蹈盛典上，搜狐创始人、董事局主席兼首席执行官…",
       "link": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakyki3741426.shtml"
-    },
-    {
-      "id": "ffa9c81cf1",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "11-29 17:27",
-      "title": "德黑兰股市综合指数首次突破900万点关口",
-      "insight": "当地时间11月29日，伊朗德黑兰证券交易所综合指数（TEDPIX）首次突破900万点关口，创下历…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakyki3739399.shtml"
-    },
-    {
-      "id": "ff3d8bb303",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "11-29 17:00",
-      "title": "韩国总统李在明：改善市场基本面至关重要",
-      "insight": "韩国总统李在明周日表示，加强市场基本面至关重要，但他怀疑考虑到市场的总规模，该国的股市稳定基金能…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakyki3726293.shtml"
-    },
-    {
-      "id": "ff2d8537e1",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "11-29 16:39",
-      "title": "内塔尼亚胡提议在联合政府协议中让步，愿与埃森科特轮流执政",
-      "insight": "本雅明·内塔尼亚胡表示，他愿意卸任以色列总理，并在加迪·埃森科特的领导下组建联合政府。这是他为避…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakyke4087747.shtml"
-    },
-    {
-      "id": "ff8ee7e37a",
-      "source": "券商中国",
-      "tag": "股市",
-      "time": "11-29 16:37",
-      "title": "*ST瑞茂，被证监会立案！",
-      "insight": "11月29日，*ST瑞茂公告，公司于2026年11月29日收到中国证监会出具的《立案告知书》（编…",
-      "link": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakyke8538018.shtml"
-    },
-    {
-      "id": "ff1088b947",
-      "source": "BUG",
-      "tag": "财经热点",
-      "time": "11-29 16:09",
-      "title": "“真的这么脆啊！” 女孩直播时iPhone Duo突然开裂漏液，惊呆数千在线网友，专家直指“结构性缺陷”",
-      "insight": "文|《BUG》栏目 张俊 一位女主播的直播，将iPhone Duo的屏幕隐患推上风口浪尖。 她在…",
-      "link": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuam3828981.shtml"
-    },
-    {
-      "id": "ffd3328bc4",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "11-29 16:07",
-      "title": "四连板牛股，遭证监会立案！",
-      "insight": "来源：资本秘闻 11月29日，*ST瑞茂（600180）披露公告称，公司于当日收到证监会出具的《…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-11-29/doc-inkakyke4096847.shtml"
-    },
-    {
-      "id": "ff64b7cb5f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "11-29 16:03",
-      "title": "伊朗称美国周日在霍尔木兹海峡附近袭击一艘渔船",
-      "insight": "伊朗军方称，一架美国无人机当地时间凌晨3时30分在南部霍尔木兹甘省锡里克沿海地区袭击一艘载有3人…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakuap0602009.shtml"
-    },
-    {
-      "id": "ff3aa3ac8d",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "11-29 15:51",
-      "title": "俄罗斯期待伊朗完成相关国内程序，以推动双方经济运营商互认协议生效",
-      "insight": "俄罗斯驻伊朗联邦海关局代表马克西姆·皮安津表示，俄方期待伊朗完成推动“经认证的经营者”（AEO）…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakuah4194571.shtml"
-    },
-    {
-      "id": "ffac64c253",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "11-29 15:25",
-      "title": "优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化",
-      "insight": "新浪科技讯 11月29日下午消息，优必选发布全新一代人形机器人Walker S3，实现智能、感知…",
-      "link": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml"
-    },
-    {
-      "id": "ff8fc34933",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "11-29 15:00",
-      "title": "森马服饰Q3营收仅微增0.36%，地标店高坪效背后的复制难题",
-      "insight": "来源：证券之星 2026年8月，森马豫园店二楼焕新重装。作为森马服饰（002563.SZ）的城市…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-11-29/doc-inkakyke4092922.shtml"
-    },
-    {
-      "id": "ff8375a947",
-      "source": "市场资讯",
-      "tag": "财经热点",
-      "time": "11-29 15:00",
-      "title": "西部证券的“多事之秋”：净利骤降，合规风险尚未出清",
-      "insight": "来源：证券之星 西部证券10月28日披露的三季报显示，公司前三季度实现营业总收入47.30亿元，…",
-      "link": "https://finance.sina.com.cn/china/2026-11-29/doc-inkakyke8541221.shtml"
-    },
-    {
-      "id": "ff8d49db98",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "11-29 14:46",
-      "title": "广汽丰田485起智能泊车赔付公开，汉兰达9X明年一季度亮相",
-      "insight": "新浪科技讯 11月29日下午消息，近日，第二十四届广州国际汽车展览会启幕。广汽丰田以“时间给你的…",
-      "link": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuap0554845.shtml"
-    },
-    {
-      "id": "ff44cc4e9b",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "11-29 14:45",
-      "title": "广汽集团全品牌亮相2026广州车展",
-      "insight": "新浪科技讯 11月29日下午消息，近日，第二十四届广州国际汽车展览会启幕。 主场作战的广汽集团携…",
-      "link": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuam3778026.shtml"
     }
   ],
-  "updateTime": "2026-11-29 19:20"
+  "updateTime": "2026-11-30 03:47"
 }
