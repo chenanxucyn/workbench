@@ -1,6 +1,78 @@
 {
   "news": [
     {
+      "id": "ff6a7db424",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 09:30",
+      "title": "三星明年1月推出首款自研人形机器人 计划先在自有生产基地投用",
+      "insight": "行业消息称，三星电子将于明年1月在拉斯维加斯举办的全球规模最大消费电子及IT展会——2027年国…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakine9968491.shtml"
+    },
+    {
+      "id": "ff2887a674",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 09:26",
+      "title": "韩国金融机构周日磋商股市稳定基金细则 规模有望扩至20万亿韩元",
+      "insight": "业内消息称，韩国多家金融机构将于周日开会，研讨股市稳定基金的相关细则。 此前承诺向该股市稳定基金…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6873749.shtml"
+    },
+    {
+      "id": "fff0abaa8a",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 08:37",
+      "title": "特朗普家族旗下加密货币WLFI一日腰斩 甩锅币安自动平仓",
+      "insight": "由特朗普及其家族支持的加密货币企业世界自由金融（World Liberty Financial）…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakceq8813866.shtml"
+    },
+    {
+      "id": "ff19507048",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 08:17",
+      "title": "年内涨幅曾达116% 韩国综指暴涨暴跌令基金经理选择观望",
+      "insight": "即便是在波动常年剧烈的股市之中，也很少有基准股指能像2026年的韩国综合指数（Kospi）这样，…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6828263.shtml"
+    },
+    {
+      "id": "fff556fe57",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 07:39",
+      "title": "机构：今年全球内存市场规模接近一万亿美元 一年增至4.2倍",
+      "insight": "受全球人工智能基础设施投资激增推动，今年全球内存芯片市场规模预计将接近一万亿美元，较前一年扩大四…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcei0033239.shtml"
+    },
+    {
+      "id": "ffa289581b",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "11-29 06:07",
+      "title": "伊朗：三艘油轮关闭导航闯入禁区 其中一艘在霍尔木兹海峡以东触雷起火",
+      "insight": "伊朗海军称，周六夜间，一艘油轮在霍尔木兹海峡以东海域触雷起火，导致该油轮无法移动。 伊朗海军表示…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkaiwwn6894444.shtml"
+    },
+    {
+      "id": "ffd3882cc0",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-29 05:06",
+      "title": "美国媒体：伊朗利用星链协助对美国发动袭",
+      "insight": "美国媒体表示，伊朗利用马斯克旗下的星链，协助发起针对美国的袭击。该媒体称，伊朗战争爆发初期，马斯…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaiwws8860846.shtml"
+    },
+    {
+      "id": "ffe36d4370",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "11-29 03:16",
+      "title": "特朗普称美国证交会很快将强制用SI指代人工智能",
+      "insight": "特朗普在社交平台发文称，美国证券交易委员会主席保罗·阿特金斯很快会出台规定，强制要求将人工智能称…",
+      "link": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml"
+    },
+    {
       "id": "fff15c470e",
       "source": "环球市场播报",
       "tag": "美股",
@@ -107,79 +179,7 @@
       "title": "链接全球！黄浦聚力建设这个“枢纽”！",
       "insight": "来源：上海黄浦 11月27日，“聚全球专业势能 筑环球服务枢纽——黄浦区专业服务业高质量发展推介…",
       "link": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahzta4732753.shtml"
-    },
-    {
-      "id": "ffefe14d3e",
-      "source": "滚动播报",
-      "tag": "财经热点",
-      "time": "11-28 19:56",
-      "title": "美伊冲突，大消息！伊朗最高领袖下达指示",
-      "insight": "央视财经 据伊朗方面28日消息，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，“…",
-      "link": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahzta4733784.shtml"
-    },
-    {
-      "id": "ff5d6db8d4",
-      "source": "市场资讯",
-      "tag": "财经热点",
-      "time": "11-28 19:41",
-      "title": "重磅预告！2026全球文化IP产业发展大会年度IP评选正式启动",
-      "insight": "来源：IP Plus产业博览会 根据中国国家“十五五”规划纲要关于建设文化强国、提升中华文明传播…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahvky7282155.shtml"
-    },
-    {
-      "id": "ff08ac6c4d",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "11-28 19:40",
-      "title": "泰国因市场波动收紧卖空规则，为期一个月",
-      "insight": "泰国证券交易所将于11月30日至12月30日期间对所有符合卖空条件的证券实施临时涨跌幅限制规则，…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahvky7281981.shtml"
-    },
-    {
-      "id": "ff566964d9",
-      "source": "滚动播报",
-      "tag": "财经",
-      "time": "11-28 19:35",
-      "title": "NFC贴卡转账！警惕升级版虚假投资理财诈骗套路",
-      "insight": "央视新闻 近日，家住北京市西城区的王女士在社交平台浏览信息时，看到一条荐股帖子，便在评论区留言咨…",
-      "link": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkahvkx0510503.shtml"
-    },
-    {
-      "id": "ff31479878",
-      "source": "中国金融信息网",
-      "tag": "财经热点",
-      "time": "11-28 19:21",
-      "title": "中国神华67亿港元配售落定 多家国际长线基金与大型对冲基金踊跃认购",
-      "insight": "转自：新华财经 新华财经北京11月28日电（记者沈寅飞） 11月26日港股收市后，中国神华（10…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvky7277425.shtml"
-    },
-    {
-      "id": "ff5ab2838e",
-      "source": "中国证券报-中证网",
-      "tag": "财经热点",
-      "time": "11-28 19:12",
-      "title": "1975年的芒格：那些杀不死你的，终将使你更强大",
-      "insight": "市场的剧烈波动，会给投资者带来什么？ 有人在恐慌中割肉离场，与反弹失之交臂；有人咬牙扛住波动，静…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvme4846445.shtml"
-    },
-    {
-      "id": "ff61338de6",
-      "source": "市场资讯",
-      "tag": "财经热点",
-      "time": "11-28 19:02",
-      "title": "乐乐茶新价格体系上线，官宣全线产品调价30%",
-      "insight": "11月28日消息，乐乐茶今日官宣全新价格体系上线，全线产品调价30%，自提、外卖12.9元即喝招…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahvkx0488259.shtml"
-    },
-    {
-      "id": "fffb0bbe42",
-      "source": "澎湃新闻",
-      "tag": "财经热点",
-      "time": "11-28 18:57",
-      "title": "重量级定调！国常会首提“国家队”，释放重要信号",
-      "insight": "11月27日召开的国务院常务会议，研究持续深化资本市场投融资综合改革工作。值得注意的是，这也是继…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvme4837616.shtml"
     }
   ],
-  "updateTime": "2026-11-29 03:25"
+  "updateTime": "2026-11-29 09:47"
 }
