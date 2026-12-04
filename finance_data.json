@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff0badd0f3",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-04 11:43",
-      "title": "国富量子现涨近5% 公司构建长期量子安全能力 量子商业化落地加速",
-      "insight": "国富量子（00290）今早高开近15%后回落，现涨幅不足5%。截至发稿，股价上涨4.95%，现报…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtcv2624972.shtml"
-    },
-    {
-      "id": "ff7a8152f5",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-04 11:41",
-      "title": "迅策盘中大涨逾16% 拟启动5亿港元回购彰显长远发展信心",
-      "insight": "迅策（03317）盘中大涨逾16%，截至发稿，股价回落小涨2.53%，现报54.75港元，成交额…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtct5845943.shtml"
-    },
-    {
-      "id": "ffcd719201",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-04 11:38",
-      "title": "财富链盘中涨超36% 拟斥2800万元认购轻松手机器人20%股权",
-      "insight": "财富链（00616）早盘一度涨超36%。截至发稿，股价上涨23.81%，现报0.13港元，成交额…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtcn9909995.shtml"
-    },
-    {
-      "id": "ff603aff6d",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-04 11:33",
-      "title": "MiniMax M4模型发布：能充分利用阿里、华为超节点，每百万 Token 输入 5 元",
-      "insight": "新浪科技讯 12月4日上午消息，MiniMax 宣布最新的M4模型发布，该模型拥有 2.74 万…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtct5836261.shtml"
-    },
-    {
-      "id": "ff2d20c8f8",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-04 11:28",
-      "title": "欧康维视生物-B早盘涨超5% OT-101美国及欧洲地区III期临床试验显示积极结果",
-      "insight": "欧康维视生物-B（01477）早盘涨超5%，截至发稿，股价上涨5.15%，现报4.49港元，成交…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtcn9902622.shtml"
-    },
-    {
-      "id": "fff26bb133",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-04 11:27",
-      "title": "升能集团盘中大涨超31% 拟折让三成配股2.8亿股予侯皓泷",
-      "insight": "升能集团（02459）早盘一度涨超31%，截至发稿，股价上涨26.47%，现报0.645港元，成…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtct5828561.shtml"
-    },
-    {
-      "id": "ffc226f849",
+      "id": "ff2e5c12af",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-04 11:25",
-      "title": "比特币周四单日跌近 14%，加密总市值失守 2 万亿美元",
-      "insight": "比特币周四盘中暴跌近 14%，一度跌破 51，000 美元，创两年新低，全球加密资产总市值跌破 …",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcn9899921.shtml"
+      "time": "12-04 22:05",
+      "title": "就业市场骤然失速：11月非农岗位减少6000个，失业率4%",
+      "insight": "核心要点 美国劳工统计局周五公布，经季节调整后，11 月非农就业人数意外减少 6000 人；市场…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2122073.shtml"
     },
     {
-      "id": "ff8cd9d06b",
+      "id": "ffca9f1540",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 22:04",
+      "title": "美国非农就业人数意外下降 美股期货跌幅收窄",
+      "insight": "美国股指期货周五盘前跌幅收窄，脱离盘中低点。此前美国劳工统计局公布的数据显示，11月非农就业人数…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2121545.shtml"
+    },
+    {
+      "id": "ff263b547e",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 22:00",
+      "title": "11月美国就业市场陷入停滞，非农岗位减少6000个",
+      "insight": "内容简要 美国 11 月就业岗位减少 6000 个，远低于经济学家预期的新增 8.6 万个岗位。…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurn8610995.shtml"
+    },
+    {
+      "id": "ffc1a3d9ac",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:52",
+      "title": "美债上涨 非农就业人数意外下降促使交易员削减加息押注",
+      "insight": "美国国债上涨，此前美国公布的就业报告意外疲软，削弱了交易员对美联储为遏制通胀而收紧货币政策的押注…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayuri5078803.shtml"
+    },
+    {
+      "id": "ffcb260ca1",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:50",
+      "title": "美债期货全线跃升至日内高点 非农就业人数意外萎缩",
+      "insight": "美国11月非农就业人数减少6，000人，市场原本预期增加90，000人，数据公布后，各期限美国国…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2113687.shtml"
+    },
+    {
+      "id": "ff3ba597b1",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:41",
+      "title": "加息预期“一字封板”之际，美国非农爆出大冷门！",
+      "insight": "就在市场几乎认定美联储将于12月加息、甚至开始押注一次性加息50个基点之际，一份远不及预期的非农…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2107830.shtml"
+    },
+    {
+      "id": "ffbbba6b2c",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:40",
+      "title": "美国11月就业意外负增长 扰动下周美联储议息",
+      "insight": "美国劳工统计局周五公布最新数据：就业市场基本面或比此前预期更为脆弱，11月经济意外减少6000个…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurq5379018.shtml"
+    },
+    {
+      "id": "ffcf784631",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:36",
+      "title": "英国富时100指数首次站上11000点 科技板块降温反受益",
+      "insight": "周五早盘，这一由蓝筹股组成的指数触及11002点，创出新高，延续今年以来屡破纪录的上涨行情。 2…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayuri5068853.shtml"
+    },
+    {
+      "id": "ff0b286023",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:29",
+      "title": "花旗将嘉士伯、帝亚吉欧、英美烟草列为2027年首选饮料板块个股",
+      "insight": "花旗将嘉士伯、帝亚吉欧以及英美烟草，纳入其 2027 年欧洲饮料与烟草板块首选股票名单。机构看好…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurn8595572.shtml"
+    },
+    {
+      "id": "ff7a9ec9eb",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:20",
+      "title": "盘前：OpenAI营收未达目标 纳指期货跌1.61%",
+      "insight": "周五股市下跌，因有报道称OpenAI未能达到营收目标，令人工智能投资热潮再遭打击，与此同时，加密…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2107134.shtml"
+    },
+    {
+      "id": "ff151494e2",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:13",
+      "title": "今日欧股：AI投资担忧重创半导体板块，防御性股票走强",
+      "insight": "12月4日，欧洲主要股指小幅上涨，但市场整体缺乏明确方向。有关人工智能投资回报及融资可持续性的新…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqis5495563.shtml"
+    },
+    {
+      "id": "ff8e6f0cc0",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:10",
+      "title": "YouTube考虑向雅虎等外部公司开放广告销售",
+      "insight": "十多年来，YouTube一直要求广告主借助母公司谷歌自有工具采购、管理广告位，而不能通过外部服务…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqim5182199.shtml"
+    },
+    {
+      "id": "ff0a7e2d97",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 21:00",
+      "title": "德银下调H&M、英联食品及翠丰集团评级至卖出，看好2027年零售行业龙头",
+      "insight": "12月4日，德意志银行在最新零售行业研报中，将瑞典服装零售商H&amp;M、英国联合食品集团（A…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqim5174952.shtml"
+    },
+    {
+      "id": "ffdfd1651b",
       "source": "新浪财经",
-      "tag": "财经热点",
-      "time": "12-04 11:23",
-      "title": "lululemon“翻包门”最新进展：涉事人员已被辞退，品牌方为当事人提供1万元购物卡补偿",
-      "insight": "12月4日消息，近日，有网友在社交媒体上反映，她在lululemon（北京三里屯店）试了几件衣服…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtcn9897736.shtml"
-    },
-    {
-      "id": "ff0f6a76f2",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-04 11:22",
-      "title": "日本家庭开始抢购国债",
-      "insight": "日本国债收益率上行，买家却是家庭部门。据媒体报道，零售资金正通过国债和投资信托持续买入 JGB，…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcn9896424.shtml"
-    },
-    {
-      "id": "ff56973863",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-04 11:20",
-      "title": "为什么全球都在急着换掉现有加密",
-      "insight": "各国政府与央行正在要求关键基础设施提交加密迁移计划，银行与支付机构排在第一批。媒体的解读稿解释了…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcv2596283.shtml"
-    },
-    {
-      "id": "ff8efe1539",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-04 11:20",
-      "title": "Momenta获颁长沙自动驾驶汽车测试号牌，Robotaxi版图再添一城",
-      "insight": "新浪科技讯 12月4日上午消息，近日，Momenta获颁长沙市自动驾驶汽车测试号牌，可在当地开展…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtct5818892.shtml"
-    },
-    {
-      "id": "ffbff18c88",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-04 11:20",
-      "title": "阿贝尔第一次独自面对伯克希尔",
-      "insight": "格雷格·阿贝尔从此要在没有巴菲特在场的情况下管理伯克希尔·哈撒韦。媒体报道用了一个准确的表述：他…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcv2595292.shtml"
-    },
-    {
-      "id": "ff92323ee9",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-04 11:11",
-      "title": "韩国股市从牛市边缘下跌，人工智能交易前景不明朗",
-      "insight": "由于有报道称 OpenAI 未能达到内部销售目标，打击了市场对人工智能交易的信心，韩国股市从牛市…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcq9695928.shtml"
-    },
-    {
-      "id": "ff27c29700",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-04 11:03",
-      "title": "中国移动多地下线咪咕相关业务，咪咕回应：下线的是较早老旧资费产品，内容服务均在正常运营",
-      "insight": "新浪科技讯 12月4日上午消息，近日，中国移动在多个省市下线部分咪咕业务/套餐。咪咕方面向新浪科…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtck8687245.shtml"
-    },
-    {
-      "id": "ffdd313062",
-      "source": "界面",
-      "tag": "财经热点",
-      "time": "12-04 11:01",
-      "title": "欣旺达丢掉动力电池业务控制权",
-      "insight": "界面新闻记者 | 高菁 “公司不再对欣旺达动力拥有控制权。” 日前，欣旺达（300207.SZ）…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkaxtck8687974.shtml"
-    },
-    {
-      "id": "ff09a35a75",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-04 10:56",
-      "title": "特朗普AI工作组敲定时间表 六家公司拟年底前聘请外部审计机构",
-      "insight": "特朗普政府与六家领先的人工智能公司就推进AI自愿性规范的时间表达成一致，其中包括在12月31日前…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcq9681968.shtml"
-    },
-    {
-      "id": "ffc4e9a361",
-      "source": "新浪证券",
       "tag": "股市",
-      "time": "12-04 10:56",
-      "title": "海能达量子加密对讲机斩获中标，专网安全产品线迎新进展",
-      "insight": "海能达（002583.SZ）近日在深交所互动易平台回应投资者提问，确认公司中标“某单位量子双模对…",
-      "link": "https://finance.sina.com.cn/stock/enterprise/cn/2026-12-04/doc-inkaxtck8678984.shtml"
+      "time": "12-04 20:52",
+      "title": "301051，跨界收购！将揽入滴滴、比亚迪合资公司",
+      "insight": "信濠光电拟9.5亿元收购迪滴新能源100%股权。后者由滴滴出行、比亚迪两大行业头部企业合资设立。…",
+      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-04/doc-inkayqiq8708834.shtml"
     },
     {
-      "id": "ff7cba0df6",
+      "id": "ff1be957ea",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-04 10:46",
-      "title": "OpenAI年末力促增收，营收仍低于内部目标",
-      "insight": "OpenAI的营收目前落后于其为第四财季设定的内部目标，这加大了该公司在可能上市之前改善财务状况…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcn9863034.shtml"
+      "time": "12-04 20:50",
+      "title": "芒格用直白六个字，道出他与巴菲特为何从不效仿马斯克",
+      "insight": "埃隆・马斯克靠着完成诸多旁人眼中不可能实现的事，积累了巨额财富。但美国两位最成功的投资者 —— …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqis5483955.shtml"
     },
     {
-      "id": "ff0a3cc11e",
-      "source": "市场资讯",
-      "tag": "理财",
-      "time": "12-04 10:45",
-      "title": "华泰期货：AI密码学危机引爆担忧 贵金属延续反弹",
-      "insight": "来源：华泰期货 作者： 师橙 市场分析 经济数据方面，美国上周初请失业金人数降至18.1万人，较…",
-      "link": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-04/doc-inkaxtck8665315.shtml"
+      "id": "ffe9768b5b",
+      "source": "新华社",
+      "tag": "财经热点",
+      "time": "12-04 20:48",
+      "title": "何立峰会见美国欧亚集团总裁布雷默",
+      "insight": "新华社北京12月4日电（记者马卓言）中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会…",
+      "link": "https://finance.sina.com.cn/china/2026-12-04/doc-inkayqis5493826.shtml"
     },
     {
-      "id": "ffbe96eecd",
-      "source": "市场资讯",
-      "tag": "理财",
-      "time": "12-04 10:42",
-      "title": "华泰期货：豆一温和抬升，花生小幅收涨",
-      "insight": "来源：华泰期货 作者： 白旭宇 大豆观点 市场分析 期货方面，昨日收盘豆一2701合约5118.…",
-      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1885319.shtml"
+      "id": "ff3a0e7a4d",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 20:44",
+      "title": "巴菲特净资产达1570亿美元 —— 他的巨额财富如今流向何方",
+      "insight": "沃伦・巴菲特历经七十载积累，坐拥约 1570 亿美元财富，但这笔财富几乎不会留给自家后代。 据雅…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqis5480809.shtml"
+    },
+    {
+      "id": "ff384a6905",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 20:43",
+      "title": "美国银行发布2027年欧股行业展望：上调矿业股评级，下调能源股评级，首选防御性板块",
+      "insight": "12月4日，美国银行在2027年欧洲股市行业展望中，将矿业板块评级上调至“超配”，将能源板块评级…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqiu2200541.shtml"
+    },
+    {
+      "id": "ffa180a599",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 20:38",
+      "title": "F1车队官方估值报告：法拉利以100亿美元领跑，车队平均估值54亿美元",
+      "insight": "核心要点 在2026 年 F1 车队估值榜单中，法拉利以 100 亿美元位居第一；全部 11 支…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqiu2197235.shtml"
+    },
+    {
+      "id": "ff327188c7",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 20:30",
+      "title": "摩根士丹利发布2027年美国汽车行业展望：上调福特、伟世通及Rivian评级",
+      "insight": "12月4日，摩根士丹利发布2027年美国汽车行业展望，将福特汽车和伟世通（Visteon）的评级…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqiu2190322.shtml"
     }
   ],
-  "updateTime": "2026-12-04 11:47"
+  "updateTime": "2026-12-04 22:09"
 }
