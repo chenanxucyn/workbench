@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff180c20ab",
+      "id": "ff0badd0f3",
       "source": "新浪港股",
       "tag": "股市",
-      "time": "12-03 09:20",
-      "title": "快讯：恒指高开0.13% 恒科指涨0.16% 黄金股、创新药概念股活跃",
-      "insight": "美股周三个别发展，资金由科技股转投传统类股份，三大指数收市升跌不一。美元持续强势，美国十年期债息…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkaviwr0449529.shtml"
+      "time": "12-04 11:43",
+      "title": "国富量子现涨近5% 公司构建长期量子安全能力 量子商业化落地加速",
+      "insight": "国富量子（00290）今早高开近15%后回落，现涨幅不足5%。截至发稿，股价上涨4.95%，现报…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtcv2624972.shtml"
     },
     {
-      "id": "ff0fbca584",
+      "id": "ff7a8152f5",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-04 11:41",
+      "title": "迅策盘中大涨逾16% 拟启动5亿港元回购彰显长远发展信心",
+      "insight": "迅策（03317）盘中大涨逾16%，截至发稿，股价回落小涨2.53%，现报54.75港元，成交额…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtct5845943.shtml"
+    },
+    {
+      "id": "ffcd719201",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-04 11:38",
+      "title": "财富链盘中涨超36% 拟斥2800万元认购轻松手机器人20%股权",
+      "insight": "财富链（00616）早盘一度涨超36%。截至发稿，股价上涨23.81%，现报0.13港元，成交额…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtcn9909995.shtml"
+    },
+    {
+      "id": "ff603aff6d",
+      "source": "新浪科技",
+      "tag": "财经热点",
+      "time": "12-04 11:33",
+      "title": "MiniMax M4模型发布：能充分利用阿里、华为超节点，每百万 Token 输入 5 元",
+      "insight": "新浪科技讯 12月4日上午消息，MiniMax 宣布最新的M4模型发布，该模型拥有 2.74 万…",
+      "link": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtct5836261.shtml"
+    },
+    {
+      "id": "ff2d20c8f8",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-04 11:28",
+      "title": "欧康维视生物-B早盘涨超5% OT-101美国及欧洲地区III期临床试验显示积极结果",
+      "insight": "欧康维视生物-B（01477）早盘涨超5%，截至发稿，股价上涨5.15%，现报4.49港元，成交…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtcn9902622.shtml"
+    },
+    {
+      "id": "fff26bb133",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-04 11:27",
+      "title": "升能集团盘中大涨超31% 拟折让三成配股2.8亿股予侯皓泷",
+      "insight": "升能集团（02459）早盘一度涨超31%，截至发稿，股价上涨26.47%，现报0.645港元，成…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtct5828561.shtml"
+    },
+    {
+      "id": "ffc226f849",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-03 09:15",
-      "title": "特斯拉据悉因内存带宽问题放弃AI4.5车载芯片项目",
-      "insight": "据知情人士透露，特斯拉已取消了原计划用于支持全自动驾驶功能的下一代芯片项目，这迫使该公司重新规划…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaviwn8997391.shtml"
+      "time": "12-04 11:25",
+      "title": "比特币周四单日跌近 14%，加密总市值失守 2 万亿美元",
+      "insight": "比特币周四盘中暴跌近 14%，一度跌破 51，000 美元，创两年新低，全球加密资产总市值跌破 …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcn9899921.shtml"
     },
     {
-      "id": "ff4e0c43f5",
-      "source": "新浪港股",
+      "id": "ff8cd9d06b",
+      "source": "新浪财经",
+      "tag": "财经热点",
+      "time": "12-04 11:23",
+      "title": "lululemon“翻包门”最新进展：涉事人员已被辞退，品牌方为当事人提供1万元购物卡补偿",
+      "insight": "12月4日消息，近日，有网友在社交媒体上反映，她在lululemon（北京三里屯店）试了几件衣服…",
+      "link": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtcn9897736.shtml"
+    },
+    {
+      "id": "ff0f6a76f2",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 11:22",
+      "title": "日本家庭开始抢购国债",
+      "insight": "日本国债收益率上行，买家却是家庭部门。据媒体报道，零售资金正通过国债和投资信托持续买入 JGB，…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcn9896424.shtml"
+    },
+    {
+      "id": "ff56973863",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 11:20",
+      "title": "为什么全球都在急着换掉现有加密",
+      "insight": "各国政府与央行正在要求关键基础设施提交加密迁移计划，银行与支付机构排在第一批。媒体的解读稿解释了…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcv2596283.shtml"
+    },
+    {
+      "id": "ff8efe1539",
+      "source": "新浪科技",
+      "tag": "财经热点",
+      "time": "12-04 11:20",
+      "title": "Momenta获颁长沙自动驾驶汽车测试号牌，Robotaxi版图再添一城",
+      "insight": "新浪科技讯 12月4日上午消息，近日，Momenta获颁长沙市自动驾驶汽车测试号牌，可在当地开展…",
+      "link": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtct5818892.shtml"
+    },
+    {
+      "id": "ffbff18c88",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 11:20",
+      "title": "阿贝尔第一次独自面对伯克希尔",
+      "insight": "格雷格·阿贝尔从此要在没有巴菲特在场的情况下管理伯克希尔·哈撒韦。媒体报道用了一个准确的表述：他…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcv2595292.shtml"
+    },
+    {
+      "id": "ff92323ee9",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 11:11",
+      "title": "韩国股市从牛市边缘下跌，人工智能交易前景不明朗",
+      "insight": "由于有报道称 OpenAI 未能达到内部销售目标，打击了市场对人工智能交易的信心，韩国股市从牛市…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcq9695928.shtml"
+    },
+    {
+      "id": "ff27c29700",
+      "source": "新浪科技",
+      "tag": "财经热点",
+      "time": "12-04 11:03",
+      "title": "中国移动多地下线咪咕相关业务，咪咕回应：下线的是较早老旧资费产品，内容服务均在正常运营",
+      "insight": "新浪科技讯 12月4日上午消息，近日，中国移动在多个省市下线部分咪咕业务/套餐。咪咕方面向新浪科…",
+      "link": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtck8687245.shtml"
+    },
+    {
+      "id": "ffdd313062",
+      "source": "界面",
+      "tag": "财经热点",
+      "time": "12-04 11:01",
+      "title": "欣旺达丢掉动力电池业务控制权",
+      "insight": "界面新闻记者 | 高菁 “公司不再对欣旺达动力拥有控制权。” 日前，欣旺达（300207.SZ）…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkaxtck8687974.shtml"
+    },
+    {
+      "id": "ff09a35a75",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 10:56",
+      "title": "特朗普AI工作组敲定时间表 六家公司拟年底前聘请外部审计机构",
+      "insight": "特朗普政府与六家领先的人工智能公司就推进AI自愿性规范的时间表达成一致，其中包括在12月31日前…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcq9681968.shtml"
+    },
+    {
+      "id": "ffc4e9a361",
+      "source": "新浪证券",
       "tag": "股市",
-      "time": "12-03 09:08",
-      "title": "业聚医疗公布于12月3日上午起短暂停牌 待刊发公司内幕消息",
-      "insight": "业聚医疗（06929）发布公告，本公司的股份将于2026年12月3日上午九时正起短暂停牌，以待刊…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkaviwm2215298.shtml"
+      "time": "12-04 10:56",
+      "title": "海能达量子加密对讲机斩获中标，专网安全产品线迎新进展",
+      "insight": "海能达（002583.SZ）近日在深交所互动易平台回应投资者提问，确认公司中标“某单位量子双模对…",
+      "link": "https://finance.sina.com.cn/stock/enterprise/cn/2026-12-04/doc-inkaxtck8678984.shtml"
     },
     {
-      "id": "ff7bd74d9d",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 09:07",
-      "title": "恒富控股公布于12月3日上午起短暂停牌",
-      "insight": "恒富控股（00643）发布公告，该公司的股份将于2026年12月3日上午九时正起短暂停止买卖。",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkaviwm2214353.shtml"
+      "id": "ff7cba0df6",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-04 10:46",
+      "title": "OpenAI年末力促增收，营收仍低于内部目标",
+      "insight": "OpenAI的营收目前落后于其为第四财季设定的内部目标，这加大了该公司在可能上市之前改善财务状况…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcn9863034.shtml"
     },
     {
-      "id": "ff721d232e",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 09:05",
-      "title": "剂泰科技-P于12月2日斥资约475.16万港元回购63万股",
-      "insight": "剂泰科技-P（07666）发布公告，于2026年12月2日该公司斥资约475.16万港元回购63…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkaviwn8988884.shtml"
-    },
-    {
-      "id": "ffb4a006d7",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 09:05",
-      "title": "顺丰同城于12月2日斥资约160.18万港元回购21.56万股",
-      "insight": "顺丰同城（09699）发布公告，于2026年12月2日该公司斥资约160.18万港元回购21.5…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkaviwh6360266.shtml"
-    },
-    {
-      "id": "ffa644723f",
+      "id": "ff0a3cc11e",
       "source": "市场资讯",
       "tag": "理财",
-      "time": "12-03 09:05",
-      "title": "开盘|国内期货主力合约涨多跌少，钯涨超6%",
-      "insight": "2026年12月3日，早盘开盘，国内期货主力合约涨多跌少，钯涨超6%，乙二醇（EG）涨超3%，沪…",
-      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-03/doc-inkaviwr0435419.shtml"
+      "time": "12-04 10:45",
+      "title": "华泰期货：AI密码学危机引爆担忧 贵金属延续反弹",
+      "insight": "来源：华泰期货 作者： 师橙 市场分析 经济数据方面，美国上周初请失业金人数降至18.1万人，较…",
+      "link": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-04/doc-inkaxtck8665315.shtml"
     },
     {
-      "id": "ff23fca4bb",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 09:04",
-      "title": "京东物流于12月2日斥资约1041.40万港元回购120.42万股",
-      "insight": "京东物流（02618）发布公告，于2026年12月2日斥资约1041.40万港元回购120.42…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkaviwm2211052.shtml"
-    },
-    {
-      "id": "ff0feb53a4",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 09:03",
-      "title": "东山精密：截至11月末累计回购243.92万股A股",
-      "insight": "东山精密（02384）发布公告，截至2026年11月30日，公司通过回购专用证券账户以集中竞价方…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqt0564286.shtml"
-    },
-    {
-      "id": "ff9f868970",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 09:01",
-      "title": "新秀丽于12月2日斥资约551.03万港元回购35.22万股",
-      "insight": "新秀丽（01910）发布公告，于2026年12月2日斥资约551.03万港元回购35.22万股，…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqk6487417.shtml"
-    },
-    {
-      "id": "ff2df61ab2",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 09:00",
-      "title": "耐世特于12月2日斥资201.56万港元回购43.4万股",
-      "insight": "耐世特（01316）发布公告，于2026年12月2日斥资201.56万港元回购43.4万股。",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqp2337429.shtml"
-    },
-    {
-      "id": "ff8a055b4c",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 09:00",
-      "title": "印象大红袍未赎回银行理财产品本金为6957.9万元",
-      "insight": "印象大红袍（02695）公布，作为资金管理的一部分，公司于 2026年1月至2026年8月期间分…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqt0561914.shtml"
-    },
-    {
-      "id": "ff28b7341a",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 08:59",
-      "title": "文远知行-W授出967.35万份受限制股份单位",
-      "insight": "文远知行-W（00800）发布公告，于2026年12月2日，本公司根据2026年股份计划向318…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqq9112650.shtml"
-    },
-    {
-      "id": "ff6c603c64",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 08:58",
-      "title": "先声药业于12月2日耗资826.63万港元回购79.6万股",
-      "insight": "先声药业（02096）公布， 2026年12月2日耗资826.63万港元回购79.6万股股份。",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqk6485639.shtml"
-    },
-    {
-      "id": "ff8266e984",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 08:57",
-      "title": "MOMENTA-W于12月2日斥资约1250.65万港元回购6.994万股",
-      "insight": "MOMENTA-W（06880）发布公告，于2026年12月2日斥资约1250.65万港元回购6…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqp2335335.shtml"
-    },
-    {
-      "id": "ffe0501ea4",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 08:57",
-      "title": "中创智领向不特定对象发行A股可转换公司债券获中国证券监督管理委员会同意注册批复",
-      "insight": "中创智领（00564）公布，近日，公司收到中国证监会出具的《关于同意中创智领（郑州）工业技术集团…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqk6484885.shtml"
-    },
-    {
-      "id": "ff3476b372",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-03 08:54",
-      "title": "美国参议院银行委员会在12月3日听证会前公布黄仁勋开场陈述",
-      "insight": "美国参议院银行委员会在其网站上公布了英伟达首席执行官黄仁勋的陈述。该委员会定于12月3日举行公开…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqp2332757.shtml"
-    },
-    {
-      "id": "ffa867687f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-03 08:51",
-      "title": "美众议员Meeks：英伟达总法律顾问Teter对黄仁勋重新出任CEO有担忧",
-      "insight": "美国众议院民主党议员Gregory Meeks在一档节目中称，英伟达总法律顾问Tim Teter…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqq9106533.shtml"
-    },
-    {
-      "id": "ff8ac0fb89",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 08:51",
-      "title": "龙蟠科技及龙蟠时代合共认购招商银行3.5亿元的理财产品",
-      "insight": "龙蟠科技（02465）公布，于2026年12月2日，公司及龙蟠时代（公司直接非全资子公司）根据本…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqt0556231.shtml"
-    },
-    {
-      "id": "ff89ab4e08",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-03 08:50",
-      "title": "卓悦控股拟折让约19.32%配股 最多净筹约930万港元",
-      "insight": "卓悦控股（00653）公布，于2026年12月2日，公司与配售代理订立配售协议，拟透过配售代理向…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavcqt0555386.shtml"
+      "id": "ffbe96eecd",
+      "source": "市场资讯",
+      "tag": "理财",
+      "time": "12-04 10:42",
+      "title": "华泰期货：豆一温和抬升，花生小幅收涨",
+      "insight": "来源：华泰期货 作者： 白旭宇 大豆观点 市场分析 期货方面，昨日收盘豆一2701合约5118.…",
+      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1885319.shtml"
     }
   ],
-  "updateTime": "2026-12-03 09:25"
+  "updateTime": "2026-12-04 11:47"
 }
