@@ -1,6 +1,96 @@
 {
   "news": [
     {
+      "id": "ff324d6e22",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 05:57",
+      "title": "沙特、埃及、巴基斯坦、土耳其四国外长多哈会晤，支持巴卡调解并呼吁缓和地区紧张",
+      "insight": "巴基斯坦外交部周六发布的联合声明称，沙特阿拉伯、埃及、巴基斯坦和土耳其四国外长在多哈举行会议，重…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccuue4350002.shtml"
+    },
+    {
+      "id": "ff016e2365",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 05:56",
+      "title": "黎总理：抗议活动致80余名军警受伤，相关暴力属于战争行为",
+      "insight": "黎巴嫩总理萨拉姆表示，在近期伊朗支持的真主党支持者发起的抗议活动中，超过80名军队和安全人员受伤…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccutx4221637.shtml"
+    },
+    {
+      "id": "ffad777b0c",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 05:50",
+      "title": "英国政府选定Quantinuum推进容错量子计算",
+      "insight": "全栈量子计算龙头企业Quantinuum今日宣布，英国政府已向其授予合同，在英国搭建量子计算开发…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccutx4219919.shtml"
+    },
+    {
+      "id": "ff73d173f2",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 05:40",
+      "title": "美国调查F-16战机在伊朗附近坠毁是否为友军火力所致",
+      "insight": "据知情美国官员透露，美国正在调查上周五在霍尔木兹海峡附近坠毁的F-16战机是否是被友军火力击落。…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccuuv7833076.shtml"
+    },
+    {
+      "id": "ff78112244",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 05:31",
+      "title": "特斯拉与英特尔磋商AI芯片代工，作为Terafab项目应急方案",
+      "insight": "特斯拉已与英特尔就由英特尔代工其AI芯片事宜进行磋商，此举是为Terafab无法满足马斯克的激进…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccuuv7830384.shtml"
+    },
+    {
+      "id": "ff7b7963b2",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 05:16",
+      "title": "以军总参谋长立场转变，支持条件有利时美以联合打击伊朗",
+      "insight": "以军总参谋长埃亚尔·扎米尔已改变对重启对伊朗军事行动的立场，目前支持在作战条件有利的情况下实施美…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccqnx7957194.shtml"
+    },
+    {
+      "id": "ff8bb5c184",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 01:43",
+      "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+      "insight": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcckek4543243.shtml"
+    },
+    {
+      "id": "fff990b101",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 00:31",
+      "title": "卡塔尔将延长受损LNG设施的不可抗力期限",
+      "insight": "卡塔尔能源大臣表示，该国将把拉斯拉凡（Ras Laffan）设施在伊朗战争初期受损部分的液化天然…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcccwf4504366.shtml"
+    },
+    {
+      "id": "ff042bc70d",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-05 23:49",
+      "title": "埃里克·特朗普加入纽约一家专注特殊机会投资的对冲基金",
+      "insight": "美国总统特朗普之子埃里克·特朗普将加盟纽约新设立的多策略对冲基金American Venture…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-05/doc-inkcccxc8106482.shtml"
+    },
+    {
+      "id": "ff6d527265",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-05 23:36",
+      "title": "马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练",
+      "insight": "马斯克表示，SpaceX观察到，搭载高质量网络的大规模GPU集群租金大幅上涨。规模在约5000块…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-05/doc-inkcccxc8100260.shtml"
+    },
+    {
       "id": "ff322256b4",
       "source": "环球市场播报",
       "tag": "美股",
@@ -89,97 +179,7 @@
       "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
       "insight": "据官员称，武装分子袭击了Barrick Mining公司在巴基斯坦西南部俾路支省的一个铜金矿项目…",
       "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml"
-    },
-    {
-      "id": "ffb8346d2e",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 14:40",
-      "title": "伊朗媒体：伊朗在霍尔木兹海峡上空击落一架美军F-16战机",
-      "insight": "伊朗半官方媒体梅尔通讯社周六称，伊朗陆军防空部队使用“15 Khordad”公路机动地对空导弹系…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsu8141108.shtml"
-    },
-    {
-      "id": "ff1a9c842a",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 14:31",
-      "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
-      "insight": "谷歌旗下视频平台YouTube将停止为完全由AI生成的音乐发放订阅分成，以此保护音乐人收益，抵御…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4720425.shtml"
-    },
-    {
-      "id": "ff072881ab",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 13:28",
-      "title": "盖茨基金会设立首尔办公室",
-      "insight": "相关负责人表示，盖茨基金会在韩国首尔设立办公室，以深化与韩国合作方在全球卫生项目上的协作。 该基…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahth8295151.shtml"
-    },
-    {
-      "id": "ffc02f1d47",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 13:22",
-      "title": "特朗普任命驻联合国大使沃尔兹为白宫新闻秘书 将于下月履新",
-      "insight": "美国总统唐纳德·特朗普任命其驻联合国大使迈克·沃尔兹为新的白宫新闻秘书，在其所属共和党中期选举惨…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaaky5013626.shtml"
-    },
-    {
-      "id": "ff991d5ae9",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 12:53",
-      "title": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙",
-      "insight": "美国总统唐纳德·特朗普表示，一架美国F-16战机在霍尔木兹海峡附近坠毁，飞行员已被救出。 特朗普…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaakw8224625.shtml"
-    },
-    {
-      "id": "ff752f8ee8",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 12:38",
-      "title": "加密企业应对量子安全风险 Coinbase启动“红色警报”应急机制",
-      "insight": "随着人工智能与量子计算技术进步，市场对现有加密体系安全性的担忧升温，加密企业纷纷加紧应对。美国最…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaakw8216182.shtml"
-    },
-    {
-      "id": "fff0970973",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 11:05",
-      "title": "美股将和加密货币一样波动？业内担忧23小时交易风险",
-      "insight": "美股交易时段即将大幅拉长，投资者一周内几乎随时都可以交易股票。 纳斯达克、NYSE Arca等主…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazway8296460.shtml"
-    },
-    {
-      "id": "ff874dbd8c",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 10:46",
-      "title": "英伟达推迟提交关键季报 股价已较10月高点跌近45%",
-      "insight": "英伟达周五表示，将推迟一份重要证券申报文件的提交。这家AI芯片巨头的首席执行官黄仁勋身陷丑闻，市…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwca5064377.shtml"
-    },
-    {
-      "id": "ff58d99791",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 10:26",
-      "title": "比特币三年来首次跌破50000美元关口",
-      "insight": "美国官方警告，支撑加密货币安全的加密算法未必能永久可靠，比特币及其他加密货币本周大幅下跌。 美国…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazway8276408.shtml"
-    },
-    {
-      "id": "ffaf60dfa9",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 10:18",
-      "title": "美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
-      "insight": "韩国券商正着手改造海外股票交易系统，以应对华尔街自周日起实施的每日23小时交易安排，本次调整由纳…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4828912.shtml"
     }
   ],
-  "updateTime": "2026-12-05 22:59"
+  "updateTime": "2026-12-06 06:13"
 }
