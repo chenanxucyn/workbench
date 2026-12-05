@@ -1,6 +1,168 @@
 {
   "news": [
     {
+      "id": "ff072881ab",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 13:28",
+      "title": "盖茨基金会设立首尔办公室",
+      "insight": "相关负责人表示，盖茨基金会在韩国首尔设立办公室，以深化与韩国合作方在全球卫生项目上的协作。 该基…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahth8295151.shtml"
+    },
+    {
+      "id": "ffc02f1d47",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 13:22",
+      "title": "特朗普任命驻联合国大使沃尔兹为白宫新闻秘书 将于下月履新",
+      "insight": "美国总统唐纳德·特朗普任命其驻联合国大使迈克·沃尔兹为新的白宫新闻秘书，在其所属共和党中期选举惨…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaaky5013626.shtml"
+    },
+    {
+      "id": "ff991d5ae9",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 12:53",
+      "title": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙",
+      "insight": "美国总统唐纳德·特朗普表示，一架美国F-16战机在霍尔木兹海峡附近坠毁，飞行员已被救出。 特朗普…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaakw8224625.shtml"
+    },
+    {
+      "id": "ff752f8ee8",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 12:38",
+      "title": "加密企业应对量子安全风险 Coinbase启动“红色警报”应急机制",
+      "insight": "随着人工智能与量子计算技术进步，市场对现有加密体系安全性的担忧升温，加密企业纷纷加紧应对。美国最…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaakw8216182.shtml"
+    },
+    {
+      "id": "fff0970973",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 11:05",
+      "title": "美股将和加密货币一样波动？业内担忧23小时交易风险",
+      "insight": "美股交易时段即将大幅拉长，投资者一周内几乎随时都可以交易股票。 纳斯达克、NYSE Arca等主…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazway8296460.shtml"
+    },
+    {
+      "id": "ff874dbd8c",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 10:46",
+      "title": "英伟达推迟提交关键季报 股价已较10月高点跌近45%",
+      "insight": "英伟达周五表示，将推迟一份重要证券申报文件的提交。这家AI芯片巨头的首席执行官黄仁勋身陷丑闻，市…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwca5064377.shtml"
+    },
+    {
+      "id": "ff58d99791",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 10:26",
+      "title": "比特币三年来首次跌破50000美元关口",
+      "insight": "美国官方警告，支撑加密货币安全的加密算法未必能永久可靠，比特币及其他加密货币本周大幅下跌。 美国…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazway8276408.shtml"
+    },
+    {
+      "id": "ffaf60dfa9",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 10:18",
+      "title": "美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
+      "insight": "韩国券商正着手改造海外股票交易系统，以应对华尔街自周日起实施的每日23小时交易安排，本次调整由纳…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4828912.shtml"
+    },
+    {
+      "id": "ff279479ba",
+      "source": "新浪财经",
+      "tag": "财经热点",
+      "time": "12-05 10:01",
+      "title": "拉加德将出任世界经济论坛董事会主席",
+      "insight": "瑞士日内瓦当地时间12月4日，世界经济论坛董事会经全体一致表决，拟聘任现任欧洲央行行长克里斯蒂娜…",
+      "link": "https://finance.sina.com.cn/world/gjcj/2026-12-05/doc-inkazwcm1774185.shtml"
+    },
+    {
+      "id": "ff77fa0553",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 09:34",
+      "title": "AI、量子计算发展速度超预期 渣打将2027至2030年比特币价格预期砍半",
+      "insight": "渣打银行下调2027至2030年比特币价格预期，称AI与量子计算带来持仓风险 渣打银行将其202…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4799025.shtml"
+    },
+    {
+      "id": "ffa08bc9eb",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 07:51",
+      "title": "美军F‑16疑似被伊朗导弹击落 飞行员获救",
+      "insight": "官员称，一架美军战斗机周五在霍尔木兹海峡附近坠毁，美方开展了复杂的救援行动，并成功救出飞行员。 …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrve5095873.shtml"
+    },
+    {
+      "id": "ff92ef9698",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 07:03",
+      "title": "一架F-16战机在伊朗附近坠毁，飞行员由无人艇救起",
+      "insight": "据知情人士透露，一架F-16喷气式战斗机周五在霍尔木兹海峡附近坠毁，飞行员随后被一艘美军无人艇救…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrux4818029.shtml"
+    },
+    {
+      "id": "ffd5693dc6",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 07:01",
+      "title": "12月5日隔夜要闻：美股三大指数收跌 英伟达重挫8% 油价续挫 铜价回落 比特币大跌",
+      "insight": "市场 12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrux4815003.shtml"
+    },
+    {
+      "id": "ff3655a3bf",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 06:50",
+      "title": "大宗商品综述：油价续挫 铜价回落 科技股跌及就业数据疲软 金价涨",
+      "insight": "原油下跌，交投清淡及整体市场下挫促使投资者在周末前降低风险敞口。伦敦期铜四个交易日来首次下跌，科…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrva8287264.shtml"
+    },
+    {
+      "id": "ffc0931758",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 06:46",
+      "title": "爱沙尼亚警告俄罗斯 称战时可能封锁波罗的海",
+      "insight": "爱沙尼亚总理警告俄罗斯说，一旦爆发战争就可能对该国切断芬兰湾，阻止其油轮出入波罗的海。 “如果俄…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrve5062792.shtml"
+    },
+    {
+      "id": "ff8ee8be84",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 06:37",
+      "title": "特朗普称台积电将对美投资承诺增至3650亿美元",
+      "insight": "美国总统唐纳德·特朗普表示，台积电将其在美国的投资承诺提高至3，650亿美元。特朗普在亚利桑那州…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrvm5137705.shtml"
+    },
+    {
+      "id": "ffdf14e7a0",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 06:22",
+      "title": "12月5日热门中概股多数下跌，台积电跌4.69%，阿里巴巴跌2.15%",
+      "insight": "12月5日热门中概股多数下跌，纳斯达克中国金龙指数（HXC）收跌1.08%。 上涨个股（按市值从…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5182624.shtml"
+    },
+    {
+      "id": "ffb3040f9b",
+      "source": "环球网",
+      "tag": "财经",
+      "time": "12-05 06:22",
+      "title": "内塔尼亚胡再次呼吁组建联合政府",
+      "insight": "本文转自【新华网】；新华社耶路撒冷12月4日电（记者庞昕熠 王卓伦）以色列看守政府总理、利库德集…",
+      "link": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmpe8406394.shtml"
+    },
+    {
       "id": "ff2c9a20cc",
       "source": "环球市场播报",
       "tag": "美股",
@@ -10,176 +172,14 @@
       "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5179527.shtml"
     },
     {
-      "id": "fffb547685",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 06:11",
-      "title": "12月5日外盘头条：英伟达官宣推迟提交10-Q文件 Anthropic和OpenAI料将面临欧盟正式调查 比特币跌破5万美元",
-      "insight": "全球财经媒体昨夜今晨共同关注的头条新闻主要有：  1、万斯会见卡塔尔和阿联酋官员，协调对伊朗沟通…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4916333.shtml"
-    },
-    {
-      "id": "ffacf43f08",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 06:06",
-      "title": "英伟达推迟提交10-Q季度报告 称内控存在重大缺陷",
-      "insight": "英伟达周五表示，由于公司仍在应对黄仁勋相关风波的后续影响，将错过提交季度财务报告的截止期限。 英…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5250805.shtml"
-    },
-    {
-      "id": "ff363c632b",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 05:53",
-      "title": "比特币逾两年来首次跌破4.8万美元 因人工智能引发对加密技术担忧",
-      "insight": "比特币两年多来首次跌破48，000美元，自华尔街向新一代投资者开放加密货币市场以来，比特币累积的…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5243153.shtml"
-    },
-    {
-      "id": "ff7a26ef54",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 05:30",
-      "title": "12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走强",
-      "insight": "美股三大指数周五收盘全线走低。受OpenAI营收增长停滞且低于内部目标约20%的利空冲击，市场对…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4904633.shtml"
-    },
-    {
-      "id": "ff140c9500",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 05:04",
-      "title": "特朗普称美联储必须“改变思维方式”",
-      "insight": "美国总统特朗普表示：“我们必须得让美联储改变思维方式，因为他们的思维方式实在是大错特错。” 特朗…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5214117.shtml"
-    },
-    {
-      "id": "ffbfc63543",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 05:04",
-      "title": "非农就业数据令Yardeni大跌眼镜 放弃美联储下周加息50基点的预测",
-      "insight": "华尔街策略师Ed Yardeni在美国11月就业报告公布后，放弃了此前对美联储将加息50个基点的…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5150660.shtml"
-    },
-    {
-      "id": "ff2a69cb91",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 04:51",
-      "title": "报道：英国央行敦促银行尽快采用后量子密码技术",
-      "insight": "援引两名听取相关讨论简报的匿名知情人士报道，英国央行正加大对银行的施压力度，要求其尽快转向后量子…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpe8369781.shtml"
-    },
-    {
-      "id": "ff069683ae",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 04:50",
-      "title": "纽约汇市：美元兑多数G10货币走低 美国就业数据疲软且AI担忧再起",
-      "insight": "美国就业数据疲软，加上市场对人工智能的担忧再度升温，纽约汇市周五美元兑多数G10货币走弱。 彭博…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4871780.shtml"
-    },
-    {
-      "id": "ff86a4e0a0",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 04:49",
-      "title": "富时100指数创新高 表现突出的英国防御型市场成避风港",
-      "insight": "富时100指数突破11000点大关并收在纪录高位，英国的防御型股市在全球市场因人工智能交易的波动…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5208465.shtml"
-    },
-    {
-      "id": "ff5f0fddc2",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 04:49",
-      "title": "原油：布伦特续挫 股市下跌及年末交投清淡构成压力",
-      "insight": "原油下跌，交投清淡及整体市场下挫促使投资者在周末前降低风险敞口。 布伦特原油期货周五下跌1.4%…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4871403.shtml"
-    },
-    {
-      "id": "ff0b0dece9",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 03:24",
-      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
-      "insight": "Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml"
-    },
-    {
-      "id": "ffb0af09b7",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 03:23",
-      "title": "世界经济论坛理事会一致同意邀请拉加德出任主席",
-      "insight": "世界经济论坛理事会周五一致投票决定，邀请克里斯蒂娜·拉加德出任论坛主席。 理事会提议拉加德于3月…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473347.shtml"
-    },
-    {
-      "id": "ffa34cd2d8",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 03:16",
-      "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
-      "insight": "根据周四发给员工的一份备忘录，OpenAI 正推动员工优先开展能在短期内增加营收的工作，而不是扩…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffk5248828.shtml"
-    },
-    {
-      "id": "ff8ce84f75",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 02:56",
-      "title": "巨亏33% 对冲基金Haidar遭遇史上最惨烈的月份",
-      "insight": "Said Haidar义德·海达尔的宏观对冲基金度过了其有史以来最糟糕的一个月，因科技股抛售等因…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffp8601832.shtml"
-    },
-    {
-      "id": "ff47143fdd",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 02:55",
-      "title": "比特币跌破5万美元 因人工智能引发对加密技术担忧",
-      "insight": "比特币跌破5万美元这一关键支撑位。自华尔街向新一代投资者开放加密货币市场以来，比特币累积的涨幅几…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8465740.shtml"
-    },
-    {
-      "id": "ff83f6f8b1",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 02:36",
-      "title": "欧洲债市：德国国债上涨 科技股下跌引发避险需求及美国就业数据弱",
-      "insight": "德国国债创两周来最大涨幅，因科技股下跌引发避险买盘，以及美国11月非农就业人数意外减少。 意大利…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffp8594348.shtml"
-    },
-    {
-      "id": "ff10042c88",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 02:35",
-      "title": "万斯会见卡塔尔和阿联酋官员，协调对伊朗沟通事宜",
-      "insight": "据两名知情美国官员透露，美国副总统万斯周四在白宫会见了卡塔尔和阿联酋高级官员，以协调与伊朗的沟通…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffk5236207.shtml"
-    },
-    {
-      "id": "ffff1c03e2",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 02:15",
-      "title": "住不住特朗普自家的酒店？一场G20峰会引出的外交难题",
-      "insight": "法国总统埃马纽埃尔·马克龙刻意选择不住在那里。阿根廷总统哈维尔·米莱则欣然入住。本月二十国集团（…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8450916.shtml"
-    },
-    {
-      "id": "ffda1f3fdc",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 02:08",
-      "title": "美国政府在黄仁勋辞职后撤销了其安全许可",
-      "insight": "一位匿名的美国能源部官员称，黄仁勋从英伟达辞职后就被撤销了安全许可。 这位官员表示，根据标准程序…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffc4942989.shtml"
+      "id": "ffe8360b2b",
+      "source": "环球网",
+      "tag": "财经",
+      "time": "12-05 06:13",
+      "title": "英法发表联合声明 否认网传领导人通话真实性",
+      "insight": "来源：新华网新华社伦敦/巴黎12月4日电（记者于艾岑 乔本孝）英国首相办公室和法国总统府4日发表…",
+      "link": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmph5180307.shtml"
     }
   ],
-  "updateTime": "2026-12-05 06:16"
+  "updateTime": "2026-12-05 13:33"
 }
