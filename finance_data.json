@@ -1,6 +1,114 @@
 {
   "news": [
     {
+      "id": "ff322256b4",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 22:24",
+      "title": "Arini对冲基金11月继续下跌，今年累计跌幅扩大至35%",
+      "insight": "据知情人士透露，Arini Capital Management旗下主要对冲基金11月份继续亏损…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxrf8202824.shtml"
+    },
+    {
+      "id": "ff1d569480",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 22:08",
+      "title": "卡塔尔能源部长：霍尔木兹海峡中断已使卡塔尔损失“数十亿又数十亿美元”",
+      "insight": "卡塔尔能源部长萨阿德·谢里达·卡阿比周六表示，霍尔木兹海峡航运中断已使卡塔尔损失“数十亿又数十亿…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxqn7948054.shtml"
+    },
+    {
+      "id": "fff5236301",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 22:06",
+      "title": "AI正在改变劳动力市场 即使它并未消灭工作岗位",
+      "insight": "在OpenAI推出ChatGPT并引爆人工智能热潮四年后，这项技术并未像一些人担心的那样导致美国…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxrf8191420.shtml"
+    },
+    {
+      "id": "ff4a163643",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 21:53",
+      "title": "美国国务院新设护照办事处",
+      "insight": "美国国务院计划开设一批实体护照办事处，这是十多年来首次增设新网点——此举可能为最后一刻匆忙办理护…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxqq4723607.shtml"
+    },
+    {
+      "id": "ff29bd07af",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 20:49",
+      "title": "突尼斯外汇储备降至仅够覆盖86天进口额",
+      "insight": "突尼斯央行周六发布的数据显示，该国外汇储备已降至仅能支付86天进口额的水平，创下多年来的新低；与…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxre1446188.shtml"
+    },
+    {
+      "id": "ffacba5f87",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 20:34",
+      "title": "美国驳回因加速问题要求召回220万辆特斯拉汽车的请愿",
+      "insight": "美国汽车安全监管机构已驳回一项要求召回约220万辆特斯拉汽车的请愿书，该请愿书声称这些车辆可能发…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxre1436147.shtml"
+    },
+    {
+      "id": "ff3e6e05f4",
+      "source": "新浪科技",
+      "tag": "财经热点",
+      "time": "12-05 19:43",
+      "title": "鸿蒙星光盛典举行，余承东致谢合作伙伴",
+      "insight": "鸿蒙星光盛典于12月5日举行。华为技术有限公司常务董事、终端BG董事长余承东透露，目前，搭载鸿蒙…",
+      "link": "https://finance.sina.com.cn/china/gncj/2026-12-05/doc-inkcatih1540900.shtml"
+    },
+    {
+      "id": "ff8b8dba3e",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 17:51",
+      "title": "菲律宾央行称12月仍有可能加息",
+      "insight": "菲律宾央行行长埃利·雷莫洛纳（Eli Remolona）周六表示，尽管目前的通胀预期已趋于稳定，…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcanzh4947617.shtml"
+    },
+    {
+      "id": "ff3bcd4cc1",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 17:35",
+      "title": "币安推出1000万美元计划，助力加密行业应对人工智能驱动的加密威胁",
+      "insight": "币安周六表示，已推出一项1000万美元的计划，旨在帮助加密行业应对人工智能发展对加密技术构成的潜…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcanys8092888.shtml"
+    },
+    {
+      "id": "ff419620f5",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 14:48",
+      "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
+      "insight": "据官员称，武装分子袭击了Barrick Mining公司在巴基斯坦西南部俾路支省的一个铜金矿项目…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml"
+    },
+    {
+      "id": "ffb8346d2e",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 14:40",
+      "title": "伊朗媒体：伊朗在霍尔木兹海峡上空击落一架美军F-16战机",
+      "insight": "伊朗半官方媒体梅尔通讯社周六称，伊朗陆军防空部队使用“15 Khordad”公路机动地对空导弹系…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsu8141108.shtml"
+    },
+    {
+      "id": "ff1a9c842a",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-05 14:31",
+      "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
+      "insight": "谷歌旗下视频平台YouTube将停止为完全由AI生成的音乐发放订阅分成，以此保护音乐人收益，抵御…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4720425.shtml"
+    },
+    {
       "id": "ff072881ab",
       "source": "环球市场播报",
       "tag": "美股",
@@ -71,115 +179,7 @@
       "title": "美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
       "insight": "韩国券商正着手改造海外股票交易系统，以应对华尔街自周日起实施的每日23小时交易安排，本次调整由纳…",
       "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4828912.shtml"
-    },
-    {
-      "id": "ff279479ba",
-      "source": "新浪财经",
-      "tag": "财经热点",
-      "time": "12-05 10:01",
-      "title": "拉加德将出任世界经济论坛董事会主席",
-      "insight": "瑞士日内瓦当地时间12月4日，世界经济论坛董事会经全体一致表决，拟聘任现任欧洲央行行长克里斯蒂娜…",
-      "link": "https://finance.sina.com.cn/world/gjcj/2026-12-05/doc-inkazwcm1774185.shtml"
-    },
-    {
-      "id": "ff77fa0553",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 09:34",
-      "title": "AI、量子计算发展速度超预期 渣打将2027至2030年比特币价格预期砍半",
-      "insight": "渣打银行下调2027至2030年比特币价格预期，称AI与量子计算带来持仓风险 渣打银行将其202…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4799025.shtml"
-    },
-    {
-      "id": "ffa08bc9eb",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 07:51",
-      "title": "美军F‑16疑似被伊朗导弹击落 飞行员获救",
-      "insight": "官员称，一架美军战斗机周五在霍尔木兹海峡附近坠毁，美方开展了复杂的救援行动，并成功救出飞行员。 …",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrve5095873.shtml"
-    },
-    {
-      "id": "ff92ef9698",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 07:03",
-      "title": "一架F-16战机在伊朗附近坠毁，飞行员由无人艇救起",
-      "insight": "据知情人士透露，一架F-16喷气式战斗机周五在霍尔木兹海峡附近坠毁，飞行员随后被一艘美军无人艇救…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrux4818029.shtml"
-    },
-    {
-      "id": "ffd5693dc6",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 07:01",
-      "title": "12月5日隔夜要闻：美股三大指数收跌 英伟达重挫8% 油价续挫 铜价回落 比特币大跌",
-      "insight": "市场 12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrux4815003.shtml"
-    },
-    {
-      "id": "ff3655a3bf",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 06:50",
-      "title": "大宗商品综述：油价续挫 铜价回落 科技股跌及就业数据疲软 金价涨",
-      "insight": "原油下跌，交投清淡及整体市场下挫促使投资者在周末前降低风险敞口。伦敦期铜四个交易日来首次下跌，科…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrva8287264.shtml"
-    },
-    {
-      "id": "ffc0931758",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 06:46",
-      "title": "爱沙尼亚警告俄罗斯 称战时可能封锁波罗的海",
-      "insight": "爱沙尼亚总理警告俄罗斯说，一旦爆发战争就可能对该国切断芬兰湾，阻止其油轮出入波罗的海。 “如果俄…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrve5062792.shtml"
-    },
-    {
-      "id": "ff8ee8be84",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 06:37",
-      "title": "特朗普称台积电将对美投资承诺增至3650亿美元",
-      "insight": "美国总统唐纳德·特朗普表示，台积电将其在美国的投资承诺提高至3，650亿美元。特朗普在亚利桑那州…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrvm5137705.shtml"
-    },
-    {
-      "id": "ffdf14e7a0",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 06:22",
-      "title": "12月5日热门中概股多数下跌，台积电跌4.69%，阿里巴巴跌2.15%",
-      "insight": "12月5日热门中概股多数下跌，纳斯达克中国金龙指数（HXC）收跌1.08%。 上涨个股（按市值从…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5182624.shtml"
-    },
-    {
-      "id": "ffb3040f9b",
-      "source": "环球网",
-      "tag": "财经",
-      "time": "12-05 06:22",
-      "title": "内塔尼亚胡再次呼吁组建联合政府",
-      "insight": "本文转自【新华网】；新华社耶路撒冷12月4日电（记者庞昕熠 王卓伦）以色列看守政府总理、利库德集…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmpe8406394.shtml"
-    },
-    {
-      "id": "ff2c9a20cc",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 06:14",
-      "title": "美国股市：标普500指数下跌 科技股担忧及非农就业数据疲软拖累市场",
-      "insight": "美国股市大跌，就业数据弱于预期叠加市场对人工智能（AI）交易的担忧加剧，打击了投资者对美股在经历…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5179527.shtml"
-    },
-    {
-      "id": "ffe8360b2b",
-      "source": "环球网",
-      "tag": "财经",
-      "time": "12-05 06:13",
-      "title": "英法发表联合声明 否认网传领导人通话真实性",
-      "insight": "来源：新华网新华社伦敦/巴黎12月4日电（记者于艾岑 乔本孝）英国首相办公室和法国总统府4日发表…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmph5180307.shtml"
     }
   ],
-  "updateTime": "2026-12-05 13:33"
+  "updateTime": "2026-12-05 22:59"
 }
