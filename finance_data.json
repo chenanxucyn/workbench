@@ -1,6 +1,42 @@
 {
   "news": [
     {
+      "id": "ffa414bfc0",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-06 12:09",
+      "title": "五角大楼官员称弹药缺口需耗资450亿美元",
+      "insight": "一位五角大楼高级官员于当地时间周六表示，美军需要450亿美元的额外资金来补充和扩充日益减少的弹药…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemru7332013.shtml"
+    },
+    {
+      "id": "ffe381c532",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-06 12:09",
+      "title": "韩国贸易协会预测：2027 年韩国出口规模将达 1.4 万亿美元",
+      "insight": "韩国贸易协会周日表示，在半导体等科技产品海外出货强劲的带动下，韩国出口有望保持增长势头，明年出口…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcefkr7764600.shtml"
+    },
+    {
+      "id": "ff50797961",
+      "source": "智通财经APP",
+      "tag": "股市",
+      "time": "12-06 09:54",
+      "title": "华金证券：A股短期或延续底部震荡 震荡反弹趋势未完",
+      "insight": "华金证券发布研报称，A股短期可能延续底部震荡，震荡反弹趋势未完。（1）短期政策可能持续积极，外部…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-06/doc-inkcefiw7413072.shtml"
+    },
+    {
+      "id": "ff5e868481",
+      "source": "智通财经APP",
+      "tag": "股市",
+      "time": "12-06 08:19",
+      "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
+      "insight": "展望下周，全球金融市场将迎来年内最后一轮重要政策与经济数据考验。美联储将公布2026年最后一次利…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-06/doc-inkccyzy7494948.shtml"
+    },
+    {
       "id": "ff324d6e22",
       "source": "环球市场播报",
       "tag": "财经热点",
@@ -143,43 +179,7 @@
       "title": "美国驳回因加速问题要求召回220万辆特斯拉汽车的请愿",
       "insight": "美国汽车安全监管机构已驳回一项要求召回约220万辆特斯拉汽车的请愿书，该请愿书声称这些车辆可能发…",
       "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxre1436147.shtml"
-    },
-    {
-      "id": "ff3e6e05f4",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-05 19:43",
-      "title": "鸿蒙星光盛典举行，余承东致谢合作伙伴",
-      "insight": "鸿蒙星光盛典于12月5日举行。华为技术有限公司常务董事、终端BG董事长余承东透露，目前，搭载鸿蒙…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-05/doc-inkcatih1540900.shtml"
-    },
-    {
-      "id": "ff8b8dba3e",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 17:51",
-      "title": "菲律宾央行称12月仍有可能加息",
-      "insight": "菲律宾央行行长埃利·雷莫洛纳（Eli Remolona）周六表示，尽管目前的通胀预期已趋于稳定，…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcanzh4947617.shtml"
-    },
-    {
-      "id": "ff3bcd4cc1",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 17:35",
-      "title": "币安推出1000万美元计划，助力加密行业应对人工智能驱动的加密威胁",
-      "insight": "币安周六表示，已推出一项1000万美元的计划，旨在帮助加密行业应对人工智能发展对加密技术构成的潜…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcanys8092888.shtml"
-    },
-    {
-      "id": "ff419620f5",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-05 14:48",
-      "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
-      "insight": "据官员称，武装分子袭击了Barrick Mining公司在巴基斯坦西南部俾路支省的一个铜金矿项目…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml"
     }
   ],
-  "updateTime": "2026-12-06 06:13"
+  "updateTime": "2026-12-06 13:13"
 }
