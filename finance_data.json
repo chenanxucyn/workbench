@@ -1,6 +1,132 @@
 {
   "news": [
     {
+      "id": "ffbec802b8",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 06:14",
+      "title": "12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标性建筑遭袭 以色列已成功组阁",
+      "insight": "市场 12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxta6833204.shtml"
+    },
+    {
+      "id": "ffc2370866",
+      "source": "央视",
+      "tag": "财经热点",
+      "time": "12-07 04:52",
+      "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
+      "insight": "转自：央视新闻△伊朗外长阿拉格齐（资料图） 当地时间6日晚，伊朗外长阿拉格齐表示，对伊朗而言，已…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcfxte3589599.shtml"
+    },
+    {
+      "id": "ff1e262706",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 04:49",
+      "title": "民主党参议院领袖舒默不再竞选连任 左翼新星获支持竞逐其席位",
+      "insight": "美国纽约州联邦众议员Alexandria Ocasio-Cortez周日获得民主党参议员伊丽莎白…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxsx3570997.shtml"
+    },
+    {
+      "id": "ffbd175e6b",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-07 04:12",
+      "title": "以色列艾森科特已获得足够组阁支持 有望结束内塔尼亚胡长期执政",
+      "insight": "根据以色列正直党周日发表的声明，艾森科特已获得足够的执政联盟伙伴支持，使其能够组建新政府，从而结…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkcfxsx3559922.shtml"
+    },
+    {
+      "id": "ff3410e46e",
+      "source": "央视",
+      "tag": "财经热点",
+      "time": "12-07 04:01",
+      "title": "以色列正直党领导人埃森科特宣布已成功组阁",
+      "insight": "转自：央视新闻△资料图 当地时间6日晚，以色列正直党领导人埃森科特在与总统赫尔佐格的通话中宣布已…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcfxte3576544.shtml"
+    },
+    {
+      "id": "ff47066a20",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 03:47",
+      "title": "欧洲央行官员穆林：12月“可能有必要”加息",
+      "insight": "欧洲央行管理委员会成员穆林表示，欧洲央行可能需要在12月会议上上调政策利率，但在应对可能迅速回落…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftkz3682413.shtml"
+    },
+    {
+      "id": "ff9ba142e2",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 02:51",
+      "title": "沙特首都一座大楼遭胡塞武装击中 据报无人员伤亡",
+      "insight": "记者Onur Ant 【彭博】--胡塞武装周日击中了沙特阿拉伯首都的一座大楼，使沙特与这个得到伊…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftkz3664785.shtml"
+    },
+    {
+      "id": "ffbe6063b8",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 02:15",
+      "title": "特朗普要求美联储大幅降息 与市场加息预期背道而驰",
+      "insight": "在普遍预计美联储将在本周政策会议上加息之际，美国总统唐纳德·特朗普进一步加大对美联储的施压力度，…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftmh3676301.shtml"
+    },
+    {
+      "id": "ff04b02c4c",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 01:41",
+      "title": "美元上涨难撼新兴市场 投资者看好当地货币前景",
+      "insight": "美元上涨，加之市场预期美联储将进一步加息，通常会促使投资者逃离新兴市场。但这一次，他们选择坚守。…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfpcz7386784.shtml"
+    },
+    {
+      "id": "fff04c4160",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-07 00:35",
+      "title": "舒默宣布不参加2028年连任竞选",
+      "insight": "美国参议院民主党领袖舒默宣布将不在2028年竞选连任，为其超过五十年的公职生涯画上句号。这位76…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkcfpcc3743791.shtml"
+    },
+    {
+      "id": "ffef847bfd",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-07 00:09",
+      "title": "美司法部长未排除司法部约谈黄仁勋的可能性",
+      "insight": "美国司法部长布兰奇表示，司法部正在开展相关调查，是否约谈英伟达首席执行官黄仁勋，决定权在联邦检察…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkcfpch6986706.shtml"
+    },
+    {
+      "id": "ff445dc30b",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 23:58",
+      "title": "白宫警告马查多不得干预美委达成的石油协议",
+      "insight": "美国白宫警告委内瑞拉反对派领导人马查多不要干预美国斡旋达成的石油协议。华盛顿表示这些协议是永久性…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcfpcz7345701.shtml"
+    },
+    {
+      "id": "ff0760e576",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-06 23:17",
+      "title": "特朗普指责美联储利率过高，呼吁大幅降息",
+      "insight": "美国总统特朗普称，美国当前利率水平过高，美联储应当为此负责。他表示美国利率高于诸多依靠美方贸易支…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcfhvf3844820.shtml"
+    },
+    {
+      "id": "fffe57fbfa",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-06 23:03",
+      "title": "比特币止住四连跌 Anthropic和OpenAI表示将加快系统迁移",
+      "insight": "特币周日止住连续四天累计近30%的跌势。此前，市场担忧人工智能和量子计算可能威胁数字资产未来的安…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhwc7456999.shtml"
+    },
+    {
       "id": "ff41878e90",
       "source": "环球市场播报",
       "tag": "美股",
@@ -53,133 +179,7 @@
       "title": "豪威集团超84亿并购背后",
       "insight": "来源：资本秘闻 豪威集团（603501）拟大手笔“追光”一事受到市场广泛关注。12月4日晚间，豪…",
       "link": "https://finance.sina.com.cn/stock/s/2026-12-06/doc-inkcfapn7158047.shtml"
-    },
-    {
-      "id": "ff358c6f9d",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 19:40",
-      "title": "参议员舒默将不会在2028年寻求连任",
-      "insight": "报道称，美国参议院资深议员、民主党领袖查克·舒默已决定不在2028年寻求连任。舒默此前成功抵御了…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfapi3872668.shtml"
-    },
-    {
-      "id": "ffc8af8b33",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-06 19:40",
-      "title": "披露重组预案！华锐精密，复牌！",
-      "insight": "来源：资本秘闻 12月4日晚间，华锐精密（688059）披露重组预案，公司股票将于12月7日起复…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-06/doc-inkcfaqf7491769.shtml"
-    },
-    {
-      "id": "ff23ad2786",
-      "source": "市场资讯",
-      "tag": "财经热点",
-      "time": "12-06 19:25",
-      "title": "摩尔线程，重要公告",
-      "insight": "来源：中国基金报 【导读】摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付 中国…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcfapi3867591.shtml"
-    },
-    {
-      "id": "ff951a2d9e",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 19:19",
-      "title": "美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘",
-      "insight": "当地时间12月6日，纳斯达克、纽约证券交易所旗下NYSE Arca等美国证券交易所将正式开启每周…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfapq3912337.shtml"
-    },
-    {
-      "id": "ffc697aec1",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-06 19:01",
-      "title": "000921，被证监局责令改正！",
-      "insight": "家电白马股海信家电（000921），收到青岛证监局责令改正措施决定。 12月6日晚间，海信家电公…",
-      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-06/doc-inkcfapn7129358.shtml"
-    },
-    {
-      "id": "ffedc71921",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-06 18:33",
-      "title": "下周32股解禁！合计解禁市值超900亿",
-      "insight": "来源：资本秘闻 经Wind统计，12月7日—11日这周，A股共有32家公司限售股迎来解禁，合计解…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-06/doc-inkcewfq7248030.shtml"
-    },
-    {
-      "id": "ff7f15d84a",
-      "source": "新浪财经",
-      "tag": "财经热点",
-      "time": "12-06 18:00",
-      "title": "雷军与求伯君解除投票等一致行动安排，分别持股约23.41%、6.55%，终止后雷军仍为金山软件实控人",
-      "insight": "红星资本局12月6日消息 雷军与求伯君金山软件“同票”安排终止。近日，金山软件（03888.HK…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcewfs4020706.shtml"
-    },
-    {
-      "id": "ff3441c76b",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-06 17:37",
-      "title": "002774，宣布重要收购！切入算力、AI赛道",
-      "insight": "快意电梯拟并购光通信检测公司。 12月6日晚间，快意电梯（002774）发布公告称，12月4日，…",
-      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-06/doc-inkcewfm3940154.shtml"
-    },
-    {
-      "id": "ffd9450972",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 16:34",
-      "title": "欧洲天然气库存告急，供暖季以来净提取量创历史新高",
-      "insight": "据欧洲天然气基础设施协会（GIE）的数据测算，12月初欧洲地下天然气储存设施的天然气提取速度创有…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxu4097390.shtml"
-    },
-    {
-      "id": "ff6ffe7600",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-06 15:10",
-      "title": "跨界光伏代价沉重，子公司三年累亏超7亿，明牌珠宝仍拟增资日月光能",
-      "insight": "来源：证券之星 今年11月，明牌珠宝（002574.SZ）公告完成全资子公司浙江明牌卡利罗饰品有…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-06/doc-inkcerym7639684.shtml"
-    },
-    {
-      "id": "ff56e52996",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 14:51",
-      "title": "日本拟推出每年最高3万亿日元家庭补助计划，约3400万劳动者将受益",
-      "insight": "12月5日，据报道，日本政府正在研究一项与收入水平挂钩的长期财政补助计划，旨在减轻生活成本上涨给…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxu4039341.shtml"
-    },
-    {
-      "id": "ff996b5b85",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 14:47",
-      "title": "英国十年经济规划面临两大挑战：AI冲击就业，财政压力限制政策空间",
-      "insight": "12月5日，据报道，英国首相安迪·伯纳姆（Andy Burnham）计划于12月17日公布一份为…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerym7575308.shtml"
-    },
-    {
-      "id": "ff495412ef",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 14:43",
-      "title": "沙特连续第三个月下调对亚洲原油售价，海湾供应恢复加剧市场竞争",
-      "insight": "12月5日，沙特阿美公布最新原油定价方案，将2027年1月面向亚洲客户的旗舰阿拉伯轻质原油官方售…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerym7573321.shtml"
-    },
-    {
-      "id": "ffb1dbd829",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 14:42",
-      "title": "Stellantis三大股东罕见集体表态支持CEO，重申对公司复苏战略的信心",
-      "insight": "12月5日，据报道，全球汽车制造商Stellantis的三大股东Exor、标致家族及法国国家投资…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxu4035176.shtml"
     }
   ],
-  "updateTime": "2026-12-06 22:59"
+  "updateTime": "2026-12-07 06:17"
 }
