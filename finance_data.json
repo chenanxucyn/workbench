@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ffbec802b8",
+      "id": "ff0dd57a90",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-07 06:14",
-      "title": "12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标性建筑遭袭 以色列已成功组阁",
-      "insight": "市场 12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxta6833204.shtml"
+      "time": "12-07 13:13",
+      "title": "日本关西地区现货电价骤降，暖冬天气持续",
+      "insight": "受异常偏暖天气抑制用电需求影响，包括大阪在内的日本关西地区次日现货电价较一周前大幅回落。 根据日…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchuxm7029362.shtml"
     },
     {
-      "id": "ffc2370866",
-      "source": "央视",
+      "id": "ff01aaa31b",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 13:05",
+      "title": "英国数字化转型：明年起正式废除纸质股票",
+      "insight": "在持续呼吁资本市场现代化、推动金融资产数字化的浪潮下，纸质股票将于明年正式退出历史舞台。 英国财…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchqrp7151915.shtml"
+    },
+    {
+      "id": "ffc3c52763",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 13:04",
+      "title": "交银国际：百济神州维持“买入”评级 目标价321港元",
+      "insight": "交银国际发布研报称，上调百济神州（06160）目标价至321港元，维持“买入”评级。本次上调主要…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-07/doc-inkchqqw3510512.shtml"
+    },
+    {
+      "id": "ff2ed78a67",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 13:04",
+      "title": "花旗：MiniMax维持“买入/高风险”评级 目标价大幅上调至240港元",
+      "insight": "华尔街金融巨头花旗集团在12月7日重磅发布的上海开放日点评中，维持对于中国AI大模型领军者Min…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-07/doc-inkchqqu6733217.shtml"
+    },
+    {
+      "id": "ff297a9511",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 13:04",
+      "title": "大摩：MINIMAX-W维持“增持”评级 目标价300港元",
+      "insight": "摩根士丹利发布研报称，维持MINIMAX-W（00100）“增持”评级及目标价300港元。估值采…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-07/doc-inkchqqr3532197.shtml"
+    },
+    {
+      "id": "ffe3777142",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 13:04",
+      "title": "Jefferies下调Adobe、康菲石油等多股目标价，上调安进目标价",
+      "insight": "投行Jefferies发布最新研报，调整了多只美股及加股的目标价： • 科技与金融股：将 Ado…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchqrp7150777.shtml"
+    },
+    {
+      "id": "ffdbdfae43",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 12:59",
+      "title": "LG电子将在CES2027前推出AI电视",
+      "insight": "LG电子周一表示，将在明年CES消费电子展前夕，展示一款搭载人工智能技术、可主动提供个性化功能的…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchqqw3505233.shtml"
+    },
+    {
+      "id": "ff32cd83de",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 12:56",
+      "title": "欢创科技H股获纳入港股通合资格证券名单",
+      "insight": "欢创科技（06802）公布，根据港股通的相关安排及调整，公司H股获纳入港股通合资格证券名单，自2…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-07/doc-inkchqqr3525384.shtml"
+    },
+    {
+      "id": "ff88582241",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 12:55",
+      "title": "中加国信股份简称将更改为“友友控股”",
+      "insight": "中加国信（00899）公布，公司的第一名称已由“Zhong Jia Guo Xin Holdin…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-07/doc-inkchqqr3524723.shtml"
+    },
+    {
+      "id": "ff298047bc",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 12:54",
+      "title": "吉利汽车因雇员行使认股权而发行6.75万股股份",
+      "insight": "吉利汽车（00175）公布，于2026年12月7日因集团雇员根据认股权计划行使认股权而发行6.7…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-07/doc-inkchqqu6725928.shtml"
+    },
+    {
+      "id": "fffbc34095",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 12:52",
+      "title": "图达通两位执行董事自愿进一步延长禁售期",
+      "insight": "图达通（02665）公布，为表明彼等对公司长远发展前景的信心，公司董事会董事长、执行董事、总裁兼…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-07/doc-inkchqrp7142697.shtml"
+    },
+    {
+      "id": "ff5f693f43",
+      "source": "市场资讯",
       "tag": "财经热点",
-      "time": "12-07 04:52",
-      "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
-      "insight": "转自：央视新闻△伊朗外长阿拉格齐（资料图） 当地时间6日晚，伊朗外长阿拉格齐表示，对伊朗而言，已…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcfxte3589599.shtml"
+      "time": "12-07 12:52",
+      "title": "药明生物官宣人事变动：原拜耳高管李欣然出任首席财务官 | 药财局",
+      "insight": "12月7日午间消息，今日药明生物董事会公告宣布，屠鸣已卸任首席财务官，继续担任公司顾问至2027…",
+      "link": "https://finance.sina.com.cn/china/2026-12-07/doc-inkchqqu6725199.shtml"
     },
     {
-      "id": "ff1e262706",
+      "id": "ff880028ea",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-07 04:49",
-      "title": "民主党参议院领袖舒默不再竞选连任 左翼新星获支持竞逐其席位",
-      "insight": "美国纽约州联邦众议员Alexandria Ocasio-Cortez周日获得民主党参议员伊丽莎白…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxsx3570997.shtml"
+      "time": "12-07 12:51",
+      "title": "机构：澳大利亚央行将从2027年8月起转向降息",
+      "insight": "加皇资本市场利率策略主管Robert Thompson表示，澳大利亚央行将需要在明年晚些时候降息…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchqqr3523090.shtml"
     },
     {
-      "id": "ffbd175e6b",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-07 04:12",
-      "title": "以色列艾森科特已获得足够组阁支持 有望结束内塔尼亚胡长期执政",
-      "insight": "根据以色列正直党周日发表的声明，艾森科特已获得足够的执政联盟伙伴支持，使其能够组建新政府，从而结…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkcfxsx3559922.shtml"
-    },
-    {
-      "id": "ff3410e46e",
-      "source": "央视",
-      "tag": "财经热点",
-      "time": "12-07 04:01",
-      "title": "以色列正直党领导人埃森科特宣布已成功组阁",
-      "insight": "转自：央视新闻△资料图 当地时间6日晚，以色列正直党领导人埃森科特在与总统赫尔佐格的通话中宣布已…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcfxte3576544.shtml"
-    },
-    {
-      "id": "ff47066a20",
+      "id": "ff2d11666b",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-07 03:47",
-      "title": "欧洲央行官员穆林：12月“可能有必要”加息",
-      "insight": "欧洲央行管理委员会成员穆林表示，欧洲央行可能需要在12月会议上上调政策利率，但在应对可能迅速回落…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftkz3682413.shtml"
+      "time": "12-07 12:49",
+      "title": "机构：就业数据公布后 短期美债收益率仍反映美联储加息预期",
+      "insight": "根据澳大利亚国民银行，即使在最新非农就业数据公布后，美国国债收益率曲线短端仍反映出市场对美联储收…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchqqw3500810.shtml"
     },
     {
-      "id": "ff9ba142e2",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-07 02:51",
-      "title": "沙特首都一座大楼遭胡塞武装击中 据报无人员伤亡",
-      "insight": "记者Onur Ant 【彭博】--胡塞武装周日击中了沙特阿拉伯首都的一座大楼，使沙特与这个得到伊…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftkz3664785.shtml"
-    },
-    {
-      "id": "ffbe6063b8",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-07 02:15",
-      "title": "特朗普要求美联储大幅降息 与市场加息预期背道而驰",
-      "insight": "在普遍预计美联储将在本周政策会议上加息之际，美国总统唐纳德·特朗普进一步加大对美联储的施压力度，…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftmh3676301.shtml"
-    },
-    {
-      "id": "ff04b02c4c",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-07 01:41",
-      "title": "美元上涨难撼新兴市场 投资者看好当地货币前景",
-      "insight": "美元上涨，加之市场预期美联储将进一步加息，通常会促使投资者逃离新兴市场。但这一次，他们选择坚守。…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfpcz7386784.shtml"
-    },
-    {
-      "id": "fff04c4160",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-07 00:35",
-      "title": "舒默宣布不参加2028年连任竞选",
-      "insight": "美国参议院民主党领袖舒默宣布将不在2028年竞选连任，为其超过五十年的公职生涯画上句号。这位76…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkcfpcc3743791.shtml"
-    },
-    {
-      "id": "ffef847bfd",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-07 00:09",
-      "title": "美司法部长未排除司法部约谈黄仁勋的可能性",
-      "insight": "美国司法部长布兰奇表示，司法部正在开展相关调查，是否约谈英伟达首席执行官黄仁勋，决定权在联邦检察…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkcfpch6986706.shtml"
-    },
-    {
-      "id": "ff445dc30b",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-06 23:58",
-      "title": "白宫警告马查多不得干预美委达成的石油协议",
-      "insight": "美国白宫警告委内瑞拉反对派领导人马查多不要干预美国斡旋达成的石油协议。华盛顿表示这些协议是永久性…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcfpcz7345701.shtml"
-    },
-    {
-      "id": "ff0760e576",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-06 23:17",
-      "title": "特朗普指责美联储利率过高，呼吁大幅降息",
-      "insight": "美国总统特朗普称，美国当前利率水平过高，美联储应当为此负责。他表示美国利率高于诸多依靠美方贸易支…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcfhvf3844820.shtml"
-    },
-    {
-      "id": "fffe57fbfa",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 23:03",
-      "title": "比特币止住四连跌 Anthropic和OpenAI表示将加快系统迁移",
-      "insight": "特币周日止住连续四天累计近30%的跌势。此前，市场担忧人工智能和量子计算可能威胁数字资产未来的安…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhwc7456999.shtml"
-    },
-    {
-      "id": "ff41878e90",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 22:34",
-      "title": "美国证交所开始23/5交易，向近乎连续的股票市场更进一步",
-      "insight": "周日对美国股票市场而言是一个里程碑：纳斯达克和NYSE Arca将转为23/5交易，加速从传统日…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhvn3861301.shtml"
-    },
-    {
-      "id": "ffc6b34d61",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 22:22",
-      "title": "观点：Anthropic IPO对AI交易真正意味着什么",
-      "insight": "Anthropic和英伟达正处在同一轮繁荣浪潮之中。但技术的快速突破可能会领先于盈利兑现，让投资…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhvk7080446.shtml"
-    },
-    {
-      "id": "fff90c1be8",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-06 22:05",
-      "title": "伊坎身家跌破10亿美元 曾跻身全球富豪榜前25名",
-      "insight": "美国知名维权投资者卡尔·伊坎的财富已跌破10亿美元。 长期活跃于企业收购和维权投资领域的伊坎周五…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhwc7432900.shtml"
-    },
-    {
-      "id": "ff6d7c3cde",
-      "source": "上海证券报",
-      "tag": "财经热点",
-      "time": "12-06 21:51",
-      "title": "002774，拟4.68亿元跨界“追光”",
-      "insight": "又一传统行业上市公司拟通过并购方式，跨界“追光”。 12月6日晚间，快意电梯（002774）发布…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcfhwc7429659.shtml"
-    },
-    {
-      "id": "ff425bd5ae",
+      "id": "ffa50e1fdf",
       "source": "新浪财经",
       "tag": "财经热点",
-      "time": "12-06 21:22",
-      "title": "与时间贡酿 古井贡酒VIP私享会·天津专场精彩回顾",
-      "insight": "市场波动中保持理性——不追涨杀跌，关注长期价值。",
-      "link": "https://finance.sina.com.cn/china/2026-12-06/doc-inkcfhwc7409746.shtml"
+      "time": "12-07 12:45",
+      "title": "米粒影业宣布倒闭：创始人发《一封遗书》，爱奇艺合同终止成“最后一根稻草”",
+      "insight": "新浪财经讯 12月7日午间消息，近日，米粒影业的创始人张青通过米粒影业官方账号发布《一封遗书》，…",
+      "link": "https://finance.sina.com.cn/china/2026-12-07/doc-inkchqrp7138469.shtml"
     },
     {
-      "id": "ff6c5628cc",
-      "source": "市场资讯",
+      "id": "ffdf48e75b",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 12:07",
+      "title": "Anthropic的CEO支持全球暂停发展AI",
+      "insight": "Anthropic首席执行官Dario Amodei在社群平台X发文表示，Anthropic及美…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchqqu6698225.shtml"
+    },
+    {
+      "id": "fff667b8d3",
+      "source": "新浪港股",
       "tag": "股市",
-      "time": "12-06 20:10",
-      "title": "豪威集团超84亿并购背后",
-      "insight": "来源：资本秘闻 豪威集团（603501）拟大手笔“追光”一事受到市场广泛关注。12月4日晚间，豪…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-06/doc-inkcfapn7158047.shtml"
+      "time": "12-07 12:00",
+      "title": "港股午评：恒指跌0.03% 科指涨0.51% 黄金股走强 MINIMAX一度涨超18%",
+      "insight": "12月7日消息，港股三大指数涨跌不一。截至午间收盘，恒生指数跌0.03%，报22266.78，恒…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-07/doc-inkchqqr3489769.shtml"
+    },
+    {
+      "id": "ffa877f002",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-07 11:54",
+      "title": "印度高频交易公司与银行争抢人才 向应届毕业生开出逾20万美元年薪",
+      "insight": "印度高频交易公司给顶尖工科院校毕业生开出的薪酬待遇动辄超过20万美元，对优秀年轻人才的竞争日趋激…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchqrp7101103.shtml"
+    },
+    {
+      "id": "fff43f3005",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 11:51",
+      "title": "国民技术盘中一度涨近19% 后量子密码迁移节奏加快 公司多款芯片原生支持PQC",
+      "insight": "国民技术（02701）今早一度升至6.195港元，涨幅达18.9%，其后升幅收窄。截至发稿，股价…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-07/doc-inkchqqw3463765.shtml"
+    },
+    {
+      "id": "ffffdbeb29",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-07 11:48",
+      "title": "吉宏股份午前涨超3% 董事长提议回购4000万至7000万元公司股份",
+      "insight": "吉宏股份（02603）午前涨超3%，截至发稿，股价上涨3.49%，现报8.75港元，成交额649…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-07/doc-inkchqqu6684414.shtml"
     }
   ],
-  "updateTime": "2026-12-07 06:17"
+  "updateTime": "2026-12-07 13:38"
 }
