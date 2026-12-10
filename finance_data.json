@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff57bd7ee4",
+      "id": "ffa5ced451",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-10 07:53",
-      "title": "因融资问题 Nscale将暂停建设一个为Anthropic提供算力的大型数据中心",
-      "insight": "Nscale Plc正在暂停西弗吉尼亚州一个将为Anthropic PBC提供支持的关键数据中心…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqznp5995273.shtml"
+      "time": "12-10 20:23",
+      "title": "美联储刚刚加息，高盛称下一轮加息可能来得更早",
+      "insight": "作者：Brian Sozzi 原本寄希望于美联储在周三就结束本轮加息周期的投资者，恐怕要做好心理…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3736575.shtml"
     },
     {
-      "id": "ff111a85cf",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:52",
-      "title": "麦科医药-B获董事会主席王冰增持1.18万股H股",
-      "insight": "麦科医药-B（02335）发布公告，据公司创始人、董事会主席、执行董事兼首席执行官王冰博士告知，…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqznu6479731.shtml"
-    },
-    {
-      "id": "ff6c45a1e3",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:51",
-      "title": "礼邦医药-B于12月9日斥资约252.43万港元回购12.99万股",
-      "insight": "礼邦医药-B（09637）发布公告，于2026年12月9日，该公司斥资约252.43万港元回购1…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqznu6479212.shtml"
-    },
-    {
-      "id": "ff0534d99e",
+      "id": "ffe316327e",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-10 07:51",
-      "title": "摩根大通CEO警告：为应对AI威胁匆忙升级系统，或将引发更多错误",
-      "insight": "摩根大通CEO杰米·戴蒙今年以来一直警告称，人工智能（AI）热潮正在加剧网络风险。就在禁止AI智…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqznp5994145.shtml"
+      "time": "12-10 20:15",
+      "title": "雀巢遭遇网络攻击，数据遭到泄露",
+      "insight": "这家食品巨头表示，已发现员工、消费者及合作方等相关数据遭未授权访问 内容速览 雀巢称近期遭受网络…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsaxz6023747.shtml"
     },
     {
-      "id": "ffa4ff67fb",
+      "id": "ffe61aace6",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-10 20:07",
+      "title": "摩根大通拟在伦敦建造巨型玻璃金字塔",
+      "insight": "据开发文件，摩根大通位于伦敦的新总部将采用巨型玻璃幕墙金字塔设计，拥有独特的三角形外立面，并将成…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayh6393571.shtml"
+    },
+    {
+      "id": "ffb09319ff",
+      "source": "新浪财经",
+      "tag": "股市",
+      "time": "12-10 20:02",
+      "title": "突发停牌！301611，重大资产重组！今日股价大涨",
+      "insight": "珂玛科技（301611）12月10日晚间公告，拟以发行股份、可转换公司债券及支付现金方式购买沈阳…",
+      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-10/doc-inkcsaxz6015974.shtml"
+    },
+    {
+      "id": "ff8b4b994c",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-10 19:55",
+      "title": "特朗普希望美国拥有全球最低利率 但世界上有个国家利率为0",
+      "insight": "美联储周三宣布今年第二次加息，无视白宫要求降低利率的呼声。然而，有一家主要央行成功逆全球货币政策…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsaxz6011200.shtml"
+    },
+    {
+      "id": "ff1a98e592",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-10 19:49",
+      "title": "Coinbase、PayPal等逾80家企业承诺公布抗量子攻击安全路线图",
+      "insight": "Coinbase和PayPal等80多家企业承诺公布相关计划，以保护其产品和基础设施免受量子计算…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3715369.shtml"
+    },
+    {
+      "id": "ffa5c613e3",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-10 19:45",
+      "title": "中泰证券上演13天“换债”速度",
+      "insight": "作者|刘银平 来源 | 债市观察 时隔两年多，中泰证券（600918.SH）又发永续债了，原定发…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsayc3734719.shtml"
+    },
+    {
+      "id": "ff92a1d0df",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-10 19:44",
+      "title": "消息称以太坊二层网络Optimism开发商OP Labs裁员约一半",
+      "insight": "据一名受到裁员影响的工程师透露，以太坊二层网络Optimism的主要开发商OP Labs于周三裁…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3712262.shtml"
+    },
+    {
+      "id": "ffeeef74d0",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-10 19:38",
+      "title": "Meta在韩国推出AI智能体Muse AI智能体市场竞争升温",
+      "insight": "据Meta一名高管周四发布的消息，该公司已在韩国正式推出其人工智能（AI）智能体Muse。 Me…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3707556.shtml"
+    },
+    {
+      "id": "fff69175e5",
+      "source": "一财网",
+      "tag": "财经",
+      "time": "12-10 19:24",
+      "title": "速览！明年经济工作重点来了",
+      "insight": "明年经济工作要把握好6个重大问题&gt;&gt;",
+      "link": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcsayh6369368.shtml"
+    },
+    {
+      "id": "ffaf29a134",
+      "source": "新浪财经",
+      "tag": "股市",
+      "time": "12-10 19:20",
+      "title": "300408，已回购超35亿元，占比超2%！",
+      "insight": "在股票价格回调之际，三环集团回购加码。 12月10日，三环集团（300408）公告，自2025年…",
+      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-10/doc-inkcsayc3699547.shtml"
+    },
+    {
+      "id": "ff0da5f769",
+      "source": "界面",
+      "tag": "财经热点",
+      "time": "12-10 19:11",
+      "title": "一图看懂明年经济工作怎么做？ | 中央经济工作会议解读",
+      "insight": "市场波动中保持理性——不追涨杀跌，关注长期价值。",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsayh6361935.shtml"
+    },
+    {
+      "id": "ffaa1630f9",
+      "source": "中国证券报",
+      "tag": "财经热点",
+      "time": "12-10 19:10",
+      "title": "“十倍股”背后的投资智慧，彼得·林奇的十句箴言",
+      "insight": "市场波动中保持理性——不追涨杀跌，关注长期价值。",
+      "link": "https://finance.sina.com.cn/china/2026-12-10/doc-inkcsaxz5985864.shtml"
+    },
+    {
+      "id": "ffc88a74f5",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-10 19:09",
+      "title": "港股上市不足一年，迅策启动回A！",
+      "insight": "来源：资本秘闻 12月10日晚间，迅策（3317.HK）披露公告称，为把握企业AI应用落地发展机…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsaxz5997947.shtml"
+    },
+    {
+      "id": "ff1743cd01",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-10 19:09",
+      "title": "刚刚，三连板牛股提示风险！",
+      "insight": "来源：资本秘闻 在二级市场接连斩获三个涨停板的银宝山新（002786），12月10日晚间披露公告…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsayh6374482.shtml"
+    },
+    {
+      "id": "fffb556a8f",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-10 19:05",
+      "title": "在推高租金之后 AI巨头出资2亿美元助力旧金山住房建设",
+      "insight": "由Anthropic和OpenAI推动的人工智能热潮，加剧了这座城市的住房危机。如今，这两家巨头…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsaym5372533.shtml"
+    },
+    {
+      "id": "ff3d2f26af",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-10 18:47",
+      "title": "美国政府停摆期限逼近 参议院围绕伊朗战争拨款陷入僵局",
+      "insight": "美国政府停摆期限仅剩数日之际，参议院围绕政府拨款的僵局进一步加深。由于在伊朗战争拨款问题上存在分…",
+      "link": "https://finance.sina.com.cn/world/2026-12-10/doc-inkcsayh6347090.shtml"
+    },
+    {
+      "id": "ff6b4fe699",
       "source": "市场资讯",
       "tag": "理财",
-      "time": "12-10 07:51",
-      "title": "PVC突然暴涨：基本面这么差，钱为什么还在疯狂涌入？",
-      "insight": "来源：牛钱网 一句话判断：PVC不是基本面全面变好了，而是“最差的时候很可能正在过去“。这是一轮…",
-      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-10/doc-inkcqznu6479063.shtml"
+      "time": "12-10 18:45",
+      "title": "中天期货:商品指数加息落地小反弹 白银地位震荡",
+      "insight": "热点品种分析 商品指数 股指 原油 白银 沪锌 焦煤 螺纹 PTA 乙二醇 甲醇 棉花 橡胶 白…",
+      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-10/doc-inkcsaxz5965545.shtml"
     },
     {
-      "id": "ff4b2d5b20",
-      "source": "新浪港股",
+      "id": "fff2f1c450",
+      "source": "一财网",
+      "tag": "财经",
+      "time": "12-10 18:39",
+      "title": "商务部再度回应贸易“顺差”：中国领名、世界受益",
+      "insight": "顺差规模占GDP的比重其实并不突出。 2001年12月11日，中国正式成为世界贸易组织第143个…",
+      "link": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcsayh6344633.shtml"
+    },
+    {
+      "id": "ffd8766432",
+      "source": "新浪证券",
       "tag": "股市",
-      "time": "12-10 07:50",
-      "title": "鞍钢股份附属凌源绿金获增资2717.27万元",
-      "insight": "鞍钢股份（00347）发布公告，于2026年12月9日，董事会决议凌源绿金与凌源钢铁及鞍钢绿金订…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqznu6478406.shtml"
-    },
-    {
-      "id": "ff88db31c7",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:49",
-      "title": "宏芯宇：部分行使超额配股权、稳定价格行动及稳定价格期结束",
-      "insight": "宏芯宇（02681）发布公告，招股章程所述的超额配股权已由独家保荐人兼整体协调人于2026年12…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqznr3700228.shtml"
-    },
-    {
-      "id": "ff66e73476",
-      "source": "市场资讯",
-      "tag": "理财",
-      "time": "12-10 07:48",
-      "title": "厄尔尼诺的“最后一支舞”：六大农产品，是机会还是陷阱？",
-      "insight": "来源：牛钱网 ——从超强厄尔尼诺，到农产品定价过热：一场正在进入验证期的商品大博弈 如果你最近在…",
-      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-10/doc-inkcqznu6477699.shtml"
-    },
-    {
-      "id": "ff13a9004b",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:48",
-      "title": "炙龙控股拟出售龙皇控股全部股权",
-      "insight": "炙龙控股（08493）发布公告，于2026年12月7日，公司（作为卖方）拟向杨伟杰先生（作为买方…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqznr3699573.shtml"
-    },
-    {
-      "id": "fffb77e9f9",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 07:46",
-      "title": "美国针对外资肉企展开行动，JBS与National Beef遭调查",
-      "insight": "美国农业部正在对巴西肉企JBS NV和National Beef Inc．展开调查，这是特朗普政…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqznu6476774.shtml"
-    },
-    {
-      "id": "ff04434962",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:46",
-      "title": "圣贝拉集团附属拟最多9900万元认购私募基金权益 聚焦消费医疗领域",
-      "insight": "圣贝拉集团（02508）发布公告，本公司间接全资附属公司杭州华盛汇泽自有资金投资有限公司（认购人…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqznr3698757.shtml"
-    },
-    {
-      "id": "ff9cb4ec0d",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:45",
-      "title": "九方智投控股附属向两名执行董事提供合计6195万元贷款",
-      "insight": "九方智投控股（09636）发布公告，于2026年12月9日，极芾信息（本公司的间接全资附属公司）…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqzns9698243.shtml"
-    },
-    {
-      "id": "ff0df23545",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:44",
-      "title": "阜博集团拟发行1.8亿港元可换股债券",
-      "insight": "阜博集团（03738）发布公告，于2026年12月9日，公司与投资者Mega Prime Dev…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqznr3697007.shtml"
-    },
-    {
-      "id": "ff1f1209b1",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:43",
-      "title": "瑞博生物-B与Sobi就六项SIRNA资产订立的独家选择权及授权协议",
-      "insight": "瑞博生物-B（06938）公布，于2026年12月10日，公司及其附属公司Ribocure Ph…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcqznr3696485.shtml"
-    },
-    {
-      "id": "ff08422036",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-10 07:41",
-      "title": "晶存科技于12月10日至12月15日招股 拟全球发售464万股H股",
-      "insight": "晶存科技（06800）于2026年12月10日-12月15日招股，拟全球发售464万股H股，香港…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggipo/2026-12-10/doc-inkcqznp5988231.shtml"
-    },
-    {
-      "id": "ff89e8af85",
-      "source": "智通财经APP",
-      "tag": "股市",
-      "time": "12-10 07:41",
-      "title": "招商证券：加息进入下半场 最强冲击已过",
-      "insight": "招商证券发布研究报告称，当地时间2026年12月9日，美联储召开议息会议，宣布加息25BP。明年…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-10/doc-inkcqzns9697352.shtml"
-    },
-    {
-      "id": "ff7dd91e43",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 07:41",
-      "title": "Millennium据悉从对冲基金Taula撤回部分资金 后者今年以来录得亏损",
-      "insight": "据知情人士称，Izzy Englander旗下对冲基金Millennium Management…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqznu6474036.shtml"
-    },
-    {
-      "id": "ff8dd2c58a",
-      "source": "市场资讯",
-      "tag": "理财",
-      "time": "12-10 07:40",
-      "title": "跌穿逾九个月最低谷！马来西亚棕榈油全线承压",
-      "insight": "来源：金十期货 外盘油脂走弱叠加高库存重压，马盘基准下探逾九个月新低 据报道，马来西亚棕榈油期货…",
-      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-10/doc-inkcqznr3696266.shtml"
-    },
-    {
-      "id": "ff42f15aa8",
-      "source": "股市直击",
-      "tag": "股市",
-      "time": "12-10 07:39",
-      "title": "股海导航_2026年12月10日_沪深股市公告与交易提示",
-      "insight": "【增减持、回购】 腾远钴业：拟以1亿元—2亿元回购公司股份 新钢股份：控股股东提议1亿元—2亿元…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcqznu6473526.shtml"
-    },
-    {
-      "id": "fffbab087f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 07:38",
-      "title": "分析师：美联储的决定可能会使澳大利亚的通胀和利率前景更加复杂 并可能给澳元带来更大的压力",
-      "insight": "Apostle Funds Management投资组合管理主管 Joe Unwin：“美联储的…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqzns9694940.shtml"
+      "time": "12-10 18:37",
+      "title": "国联民生三项投行业务评级皆为C类 “数量靠前质量靠后”为哪般？持续督导是否审慎待考",
+      "insight": "出品：新浪财经上市公司研究院 作者：扈深北 近日，中国证券业协会公布 2026 年证券公司投行业…",
+      "link": "https://finance.sina.com.cn/stock/observe/2026-12-10/doc-inkcsaym5354673.shtml"
     }
   ],
-  "updateTime": "2026-12-10 07:53"
+  "updateTime": "2026-12-10 20:26"
 }
