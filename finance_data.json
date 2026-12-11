@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ffa5ced451",
+      "id": "ffcf963e2b",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-10 20:23",
-      "title": "美联储刚刚加息，高盛称下一轮加息可能来得更早",
-      "insight": "作者：Brian Sozzi 原本寄希望于美联储在周三就结束本轮加息周期的投资者，恐怕要做好心理…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3736575.shtml"
+      "time": "12-11 15:22",
+      "title": "AI融资担忧及美联储加息预期拖累韩国股市暴跌逾5%",
+      "insight": "周五，韩国股市暴跌逾5%，对人工智能（AI）融资的担忧打击了投资者的风险偏好。韩元兑美元走弱。 …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctzrp4907939.shtml"
     },
     {
-      "id": "ffe316327e",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 20:15",
-      "title": "雀巢遭遇网络攻击，数据遭到泄露",
-      "insight": "这家食品巨头表示，已发现员工、消费者及合作方等相关数据遭未授权访问 内容速览 雀巢称近期遭受网络…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsaxz6023747.shtml"
-    },
-    {
-      "id": "ffe61aace6",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 20:07",
-      "title": "摩根大通拟在伦敦建造巨型玻璃金字塔",
-      "insight": "据开发文件，摩根大通位于伦敦的新总部将采用巨型玻璃幕墙金字塔设计，拥有独特的三角形外立面，并将成…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayh6393571.shtml"
-    },
-    {
-      "id": "ffb09319ff",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-10 20:02",
-      "title": "突发停牌！301611，重大资产重组！今日股价大涨",
-      "insight": "珂玛科技（301611）12月10日晚间公告，拟以发行股份、可转换公司债券及支付现金方式购买沈阳…",
-      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-10/doc-inkcsaxz6015974.shtml"
-    },
-    {
-      "id": "ff8b4b994c",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 19:55",
-      "title": "特朗普希望美国拥有全球最低利率 但世界上有个国家利率为0",
-      "insight": "美联储周三宣布今年第二次加息，无视白宫要求降低利率的呼声。然而，有一家主要央行成功逆全球货币政策…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsaxz6011200.shtml"
-    },
-    {
-      "id": "ff1a98e592",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 19:49",
-      "title": "Coinbase、PayPal等逾80家企业承诺公布抗量子攻击安全路线图",
-      "insight": "Coinbase和PayPal等80多家企业承诺公布相关计划，以保护其产品和基础设施免受量子计算…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3715369.shtml"
-    },
-    {
-      "id": "ffa5c613e3",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-10 19:45",
-      "title": "中泰证券上演13天“换债”速度",
-      "insight": "作者|刘银平 来源 | 债市观察 时隔两年多，中泰证券（600918.SH）又发永续债了，原定发…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsayc3734719.shtml"
-    },
-    {
-      "id": "ff92a1d0df",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 19:44",
-      "title": "消息称以太坊二层网络Optimism开发商OP Labs裁员约一半",
-      "insight": "据一名受到裁员影响的工程师透露，以太坊二层网络Optimism的主要开发商OP Labs于周三裁…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3712262.shtml"
-    },
-    {
-      "id": "ffeeef74d0",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 19:38",
-      "title": "Meta在韩国推出AI智能体Muse AI智能体市场竞争升温",
-      "insight": "据Meta一名高管周四发布的消息，该公司已在韩国正式推出其人工智能（AI）智能体Muse。 Me…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3707556.shtml"
-    },
-    {
-      "id": "fff69175e5",
-      "source": "一财网",
-      "tag": "财经",
-      "time": "12-10 19:24",
-      "title": "速览！明年经济工作重点来了",
-      "insight": "明年经济工作要把握好6个重大问题&gt;&gt;",
-      "link": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcsayh6369368.shtml"
-    },
-    {
-      "id": "ffaf29a134",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-10 19:20",
-      "title": "300408，已回购超35亿元，占比超2%！",
-      "insight": "在股票价格回调之际，三环集团回购加码。 12月10日，三环集团（300408）公告，自2025年…",
-      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-10/doc-inkcsayc3699547.shtml"
-    },
-    {
-      "id": "ff0da5f769",
-      "source": "界面",
+      "id": "ff283a652b",
+      "source": "央视新闻客户端",
       "tag": "财经热点",
-      "time": "12-10 19:11",
-      "title": "一图看懂明年经济工作怎么做？ | 中央经济工作会议解读",
-      "insight": "市场波动中保持理性——不追涨杀跌，关注长期价值。",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsayh6361935.shtml"
+      "time": "12-11 15:20",
+      "title": "中方将出席二十国集团领导人第二十一次峰会 外交部介绍情况",
+      "insight": "12月11日，外交部发言人毛宁主持例行记者会。总台央视记者提问，能否介绍中方对此次出席二十国集团…",
+      "link": "https://finance.sina.com.cn/china/2026-12-11/doc-inkctzrf3319537.shtml"
     },
     {
-      "id": "ffaa1630f9",
-      "source": "中国证券报",
+      "id": "fffeff4ec6",
+      "source": "澎湃新闻",
       "tag": "财经热点",
-      "time": "12-10 19:10",
-      "title": "“十倍股”背后的投资智慧，彼得·林奇的十句箴言",
-      "insight": "市场波动中保持理性——不追涨杀跌，关注长期价值。",
-      "link": "https://finance.sina.com.cn/china/2026-12-10/doc-inkcsaxz5985864.shtml"
+      "time": "12-11 15:20",
+      "title": "特朗普称将延长对华“贸易休战”，外交部：中美应落实好两国元首达成的重要共识",
+      "insight": "12月11日，外交部发言人毛宁主持例行记者会。彭博社记者提问，美国总统特朗普称将延长与中国的贸易…",
+      "link": "https://finance.sina.com.cn/china/2026-12-11/doc-inkctzrr6272492.shtml"
     },
     {
-      "id": "ffc88a74f5",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-10 19:09",
-      "title": "港股上市不足一年，迅策启动回A！",
-      "insight": "来源：资本秘闻 12月10日晚间，迅策（3317.HK）披露公告称，为把握企业AI应用落地发展机…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsaxz5997947.shtml"
-    },
-    {
-      "id": "ff1743cd01",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-10 19:09",
-      "title": "刚刚，三连板牛股提示风险！",
-      "insight": "来源：资本秘闻 在二级市场接连斩获三个涨停板的银宝山新（002786），12月10日晚间披露公告…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsayh6374482.shtml"
-    },
-    {
-      "id": "fffb556a8f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-10 19:05",
-      "title": "在推高租金之后 AI巨头出资2亿美元助力旧金山住房建设",
-      "insight": "由Anthropic和OpenAI推动的人工智能热潮，加剧了这座城市的住房危机。如今，这两家巨头…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsaym5372533.shtml"
-    },
-    {
-      "id": "ff3d2f26af",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-10 18:47",
-      "title": "美国政府停摆期限逼近 参议院围绕伊朗战争拨款陷入僵局",
-      "insight": "美国政府停摆期限仅剩数日之际，参议院围绕政府拨款的僵局进一步加深。由于在伊朗战争拨款问题上存在分…",
-      "link": "https://finance.sina.com.cn/world/2026-12-10/doc-inkcsayh6347090.shtml"
-    },
-    {
-      "id": "ff6b4fe699",
+      "id": "ff1fe57698",
       "source": "市场资讯",
       "tag": "理财",
-      "time": "12-10 18:45",
-      "title": "中天期货:商品指数加息落地小反弹 白银地位震荡",
-      "insight": "热点品种分析 商品指数 股指 原油 白银 沪锌 焦煤 螺纹 PTA 乙二醇 甲醇 棉花 橡胶 白…",
-      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-10/doc-inkcsaxz5965545.shtml"
+      "time": "12-11 15:03",
+      "title": "收评|国内期货主力合约跌多涨少，沪银跌近7%",
+      "insight": "2026年12月11日，国内期货主力合约跌多涨少，沪银跌近7%，低硫燃料油（LU）跌超5%，燃料…",
+      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctzrr6252502.shtml"
     },
     {
-      "id": "fff2f1c450",
-      "source": "一财网",
-      "tag": "财经",
-      "time": "12-10 18:39",
-      "title": "商务部再度回应贸易“顺差”：中国领名、世界受益",
-      "insight": "顺差规模占GDP的比重其实并不突出。 2001年12月11日，中国正式成为世界贸易组织第143个…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcsayh6344633.shtml"
+      "id": "ff22e299df",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:54",
+      "title": "科技股抛售引发避险买盘 美债有望连续第三日上涨",
+      "insight": "科技股下跌推动投资者买入美国国债避险，基准美债有望连续第三个交易日上涨。 美债收益率全线下行，1…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvit6374633.shtml"
     },
     {
-      "id": "ffd8766432",
-      "source": "新浪证券",
+      "id": "ff4d179e65",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:49",
+      "title": "美国众议院通过旨在结束伊朗战争的决议，政府停摆迫在眉睫",
+      "insight": "美国众议院周四通过一项决议，要求美国总统特朗普撤回参与对伊朗军事行动的美军部队，除非国会明确授权…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvii3414252.shtml"
+    },
+    {
+      "id": "ff8a4759fe",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:46",
+      "title": "Omdia：2027年全球智能手机出货量跌破10亿部，均价将创纪录达636美元",
+      "insight": "市场研究机构Omdia最新报告显示，2027年全球智能手机出货量预计同比下滑8.4%，至9.82…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvin5990649.shtml"
+    },
+    {
+      "id": "ffb4e69562",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:43",
+      "title": "霍尔木兹袭击事件迫使中东原油接驳船队调整运输模式",
+      "insight": "多家油轮船东在今日举行的一场网络研讨会上表示，霍尔木兹海峡和阿曼湾针对商船的袭击事件不断增加，进…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvin5987944.shtml"
+    },
+    {
+      "id": "ff0959bfd9",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:37",
+      "title": "国际油价下跌,因美以政局变化引发伊朗战争降温预期",
+      "insight": "周五，国际油价下跌，因美国和以色列的政治局势变化提振了市场对伊朗冲突降温的预期，缓解了自3月以来…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvir4998535.shtml"
+    },
+    {
+      "id": "ffdafb4ef0",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:37",
+      "title": "惠誉上调全球经济增长预期，AI热潮成重要推手",
+      "insight": "受益于人工智能热潮，全球经济增速有望高于此前预期，惠誉评级因此上调增长预测。 这家信用评级机构在…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvir4998426.shtml"
+    },
+    {
+      "id": "ff52401f1f",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:34",
+      "title": "伯纳姆寻求特朗普支持在AI实验室内部派驻监管人员",
+      "insight": "英国首相希望推动所谓的“嵌入式评估”机制，并计划在下周举行的二十国集团（G20）峰会上着手促成相…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvin5981218.shtml"
+    },
+    {
+      "id": "ffd1e477b4",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:34",
+      "title": "外资从韩国股债市场撤出超20万亿韩元",
+      "insight": "数据显示，上月有超过20万亿韩元外资从韩国境内股票与债券市场流出。这是自2月以来，外资连续第10…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvir4996100.shtml"
+    },
+    {
+      "id": "ff99aefdc2",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:32",
+      "title": "SpaceX将向美国航司免费提供实时发射信息，预计到2030年发射和再入活动每年超1万次",
+      "insight": "马斯克旗下SpaceX公司周四推出了一项名为“Cleared”的新型数据服务，旨在帮助航空公司避…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvir4995417.shtml"
+    },
+    {
+      "id": "ffef217334",
+      "source": "市场资讯",
+      "tag": "理财",
+      "time": "12-11 14:32",
+      "title": "光大期货1211热点追踪：沪铝增仓下行，远期过剩预期压过低库存现实",
+      "insight": "隔夜，沪铝主力AL2702合约夜盘收报19380元/吨，下跌2.12%，今早开盘后价格进一步下挫…",
+      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctvii3399481.shtml"
+    },
+    {
+      "id": "ffd2049de6",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:25",
+      "title": "极端天气冲击全球收成，大米价格飙升",
+      "insight": "受极端天气与生产成本高企影响，全球主要产米国收成受损，大米价格攀升至近两年高位，或将加剧亚洲与西…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvii3394544.shtml"
+    },
+    {
+      "id": "ff3d1521d4",
+      "source": "新浪基金",
+      "tag": "基金",
+      "time": "12-11 14:12",
+      "title": "【调仓】估值近乎腰斩！A500红利低波ETF招商(562180)成分平安银行股息率5%，为何被调出？",
+      "insight": "近期，中证A500红利低波动指数定期调仓进入倒计时。中证指数公司将于12月11日收市后实施样本调…",
+      "link": "https://finance.sina.com.cn/money/fund/etf/2026-12-11/doc-inkctvin5967802.shtml"
+    },
+    {
+      "id": "ff8fd699f4",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-11 14:05",
+      "title": "渣打银行预计英国央行下周加息25个基点",
+      "insight": "渣打银行预计英国央行将于下周加息，将其此前预测的 2027 年 2 月加息时间提前；理由是市场预…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvin5962541.shtml"
+    },
+    {
+      "id": "ff312796cd",
+      "source": "市场资讯",
+      "tag": "理财",
+      "time": "12-11 13:50",
+      "title": "国泰君安期货：20天第三次跌超7%，白银又怎么了？",
+      "insight": "国泰君安期货市场分析师 张驰宁 Z0020302 白银Ag2702合约今天（12月11日）再度走…",
+      "link": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-11/doc-inkctvir4968724.shtml"
+    },
+    {
+      "id": "ff7e8fb4e3",
+      "source": "新浪港股",
       "tag": "股市",
-      "time": "12-10 18:37",
-      "title": "国联民生三项投行业务评级皆为C类 “数量靠前质量靠后”为哪般？持续督导是否审慎待考",
-      "insight": "出品：新浪财经上市公司研究院 作者：扈深北 近日，中国证券业协会公布 2026 年证券公司投行业…",
-      "link": "https://finance.sina.com.cn/stock/observe/2026-12-10/doc-inkcsaym5354673.shtml"
+      "time": "12-11 13:42",
+      "title": "美银证券：鸣鸣很忙维持“买入”评级 目标价550港元",
+      "insight": "美银证券发布研报称，维持鸣鸣很忙（01768）“买入”评级及目标价550港元。该行指，公司宣布董…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-11/doc-inkctvii3363814.shtml"
+    },
+    {
+      "id": "ffbfdc4b3b",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-11 13:41",
+      "title": "小摩：华润置地维持“增持”评级 目标价由40港元降至35港元",
+      "insight": "摩根大通发布研报称，维持华润置地（01109）“增持”评级，目标价由40港元降至35港元。该行指…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-11/doc-inkctvit6318834.shtml"
     }
   ],
-  "updateTime": "2026-12-10 20:26"
+  "updateTime": "2026-12-11 15:24"
 }
