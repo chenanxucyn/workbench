@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff2584eb36",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 13:39",
-      "title": "机构：三星与SK海力士的全球HBM市场份额差距进一步缩小",
-      "insight": "数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与SK海力士的差距在第三季度…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcyipr5206908.shtml"
-    },
-    {
-      "id": "fff044604d",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 13:38",
-      "title": "三星、海力士在KOSPI市值占比跌破50% 创5月来最低水平",
-      "insight": "随着近期三星电子与SK海力士股价暴跌，两家公司在韩国综合指数（KOSPI）中的合计市值占比跌破5…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcyipf2250480.shtml"
-    },
-    {
-      "id": "ff9f872de2",
-      "source": "经济观察报",
-      "tag": "股市",
-      "time": "12-13 13:18",
-      "title": "跌破发行价后，MiniMax靠一个模型翻身了",
-      "insight": "1月上市之初，外界曾将MiniMax视为国产大模型“双雄”之一；10月股价低点时，公司股价一度跌…",
-      "link": "https://finance.sina.com.cn/stock/2026-12-13/doc-inkcyipp3662589.shtml"
-    },
-    {
-      "id": "ff7dda4af4",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 13:17",
-      "title": "三星电子李在镕之女入职谷歌担任数据科学家",
-      "insight": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcyipf2240068.shtml"
-    },
-    {
-      "id": "ff8ce7ddee",
-      "source": "券商中国",
-      "tag": "股市",
-      "time": "12-13 13:11",
-      "title": "罕见，集体大跌！资金抛售，警报拉响！美股这一板块，发生了什么？",
-      "insight": "美国银行股的跌势仍未止息。 最近几个月，美股银行股遭遇猛烈抛售。上周（12月7日至11日），追踪…",
-      "link": "https://finance.sina.com.cn/stock/roll/2026-12-13/doc-inkcyipp3658162.shtml"
-    },
-    {
-      "id": "ffea3914ad",
-      "source": "数据宝",
-      "tag": "股市",
-      "time": "12-13 12:50",
-      "title": "大模型股反弹超160%！多只互联网龙头股被大资金盯上",
-      "insight": "南向资金最新动向出炉。 大模型股获港股通 买卖总额近300亿港元 本周（12月7日至12月11日…",
-      "link": "https://finance.sina.com.cn/stock/relnews/2026-12-13/doc-inkcyipf2231290.shtml"
-    },
-    {
-      "id": "ff3a679a6a",
-      "source": "e公司",
-      "tag": "股市",
-      "time": "12-13 12:39",
-      "title": "加码海外！600869，拟在泰国投建生产基地",
-      "insight": "12月11日，远东股份（600869）公告，公司控股子公司远东通讯及其全资子公司朗光工业、全资子…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-13/doc-inkcyipp3646873.shtml"
-    },
-    {
-      "id": "ff93c881d6",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 12:06",
-      "title": "共和党保住路易斯安那 美国2026年中期选举收官",
-      "insight": "当地时间周六，共和党阻止了中期选举的蓝色浪潮进一步深入深红选区，守住路易斯安那州的两个众议院席位…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcycfr3759875.shtml"
-    },
-    {
-      "id": "ffa1ca6308",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-13 11:50",
-      "title": "“摘星”！002305，周一停牌",
-      "insight": "内容来源：大众证券报 12月11日晚间，*ST南置（002305）发布公告称，公司股票自12月1…",
-      "link": "https://finance.sina.com.cn/stock/relnews/2026-12-13/doc-inkcycfr3753859.shtml"
-    },
-    {
-      "id": "ff31cadfd4",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 11:29",
-      "title": "约200名专家学者联名 抨击Anthropic限制部分密码学研究",
-      "insight": "一批密码学专家与学者联合发声，抨击Anthropic在其人工智能平台上限制部分密码学研究的决定。…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcycft5269688.shtml"
-    },
-    {
-      "id": "ff68590d59",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 10:37",
-      "title": "OpenAI称新增多个重要数学难题的解答 由内部模型完成",
-      "insight": "OpenAI于周六公布了十余个长期悬而未决的数学难题的解答，这家人工智能巨头宣称其攻克的重要数学…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcycfn4706325.shtml"
-    },
-    {
-      "id": "ffb04a68af",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 10:33",
-      "title": "富查伊拉锚地遇袭承压 美英航运会议商议石油转运备选方案",
-      "insight": "伊朗将航运袭击范围扩大至霍尔木兹海峡以外海域，迫使船东重新审视一套复杂的海湾货运转运体系。美伊冲…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcycft5242078.shtml"
-    },
-    {
-      "id": "ff8a9c2999",
-      "source": "央视新闻客户端",
-      "tag": "财经热点",
-      "time": "12-13 10:30",
-      "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
-      "insight": "12月13日上午，国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导…",
-      "link": "https://finance.sina.com.cn/china/2026-12-13/doc-inkcycfi2286221.shtml"
-    },
-    {
-      "id": "ffd545236a",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 10:22",
-      "title": "印度股市有望连续12年上涨 投行看好2027年收益",
-      "insight": "印度股市有望扭转今年的惨烈行情，为明年延续历史性连涨行情保留希望。不过这轮持续性反弹仍要经受多重…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcycft5235415.shtml"
-    },
-    {
-      "id": "ff29aa0fe3",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-13 10:08",
-      "title": "“追光”！688115，拟2.16亿元收购股权",
-      "insight": "上市公司思林杰准备“追光”。 12月11日晚间，思林杰（688115）发布公告称，公司拟以现金方…",
-      "link": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-13/doc-inkcxwxm2405650.shtml"
-    },
-    {
-      "id": "ff6c203db0",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 09:55",
-      "title": "美副总统万斯批评课堂过度使用电子设备 主张像禁烟一样管控使用时长",
-      "insight": "美国副总统JD·万斯本周批评全美中小学课堂使用谷歌Chromebook笔记本和平板电脑，主张公立…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcxwxq4816920.shtml"
-    },
-    {
-      "id": "ffc5c61023",
-      "source": "21世纪经济报道",
-      "tag": "股市",
-      "time": "12-13 09:36",
-      "title": "“稳市机制”32天里被重磅会议提及4次，多个信号值得关注",
-      "insight": "记者丨崔文静 12月9日至10日，中央经济工作会议在北京举行，部署2027年经济工作。会议在“统…",
-      "link": "https://finance.sina.com.cn/stock/roll/2026-12-13/doc-inkcxwxv5344349.shtml"
-    },
-    {
-      "id": "ffe169ce85",
-      "source": "每日经济新闻",
-      "tag": "股市",
-      "time": "12-13 09:36",
-      "title": "周末利好频出，下周一、周二大事落地！A股怎么走？机构建议关注这些方向",
-      "insight": "本文分为两大部分： 行情复盘与展望，周末及下周消息面梳理。 刚过去的交易周（12月7日至12月1…",
-      "link": "https://finance.sina.com.cn/stock/roll/2026-12-13/doc-inkcxwxq4817774.shtml"
-    },
-    {
-      "id": "ffaa7aac06",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-13 09:36",
-      "title": "美科技企业逐步停用数据中心保密协议 SpaceX却“独善其身”",
-      "insight": "在美国州及联邦官员的施压之下，大型科技企业正在放弃一项用于敲定数据中心开发项目的核心手段——保密…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcxwxm2385886.shtml"
-    },
-    {
-      "id": "ffc6838279",
+      "id": "fffb61ca80",
       "source": "新浪港股",
       "tag": "股市",
-      "time": "12-13 09:25",
-      "title": "中国旺旺于12月11日斥资约217.75万港元回购90.9万股",
-      "insight": "中国旺旺（00151）发布公告，于2026年12月11日该公司斥资约217.75万港元回购90.…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-13/doc-inkcxwxv5334060.shtml"
+      "time": "12-14 08:23",
+      "title": "大同集团：建议根据特别授权发行可换股债券",
+      "insight": "大同集团（00544）发布公告，于2026年12月11日（联交所交易时段后），本公司分别与可换股…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwm1764408.shtml"
+    },
+    {
+      "id": "ff56be418d",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-14 08:08",
+      "title": "AI芯片担保融资规模达2320亿美元 小摩预计到2031年需求将达数据中心融资的四倍",
+      "insight": "依托AI算力浪潮，以芯片资产为担保的债务融资规模已经突破2000亿美元。众多AI企业与新兴云厂商…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwm1753228.shtml"
+    },
+    {
+      "id": "ff68544d2d",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-14 08:04",
+      "title": "日韩股市集体高开  韩国综合指数开盘上涨2%",
+      "insight": "日经225指数开盘上涨1.0%，报58118.90点。韩国KOSPI指数开盘上涨2%，至5163…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwq4104650.shtml"
+    },
+    {
+      "id": "ffa02d14c7",
+      "source": "市场资讯",
+      "tag": "理财",
+      "time": "12-14 07:50",
+      "title": "突发！甘肃会宁发生5.8级地震！五艘油轮触雷爆炸，美军否认！以色列新任外长：将履行加沙停火计划",
+      "insight": "来源：期货日报 早上好，一起来看资讯。 甘肃白银市会宁县发生5.8级地震 据新华社消息，中国地震…",
+      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-14/doc-inkczzwq4106650.shtml"
+    },
+    {
+      "id": "ff6d6bda07",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-14 07:48",
+      "title": "特朗普称美国“非常接近”与印度达成贸易协议",
+      "insight": "美国总统特朗普表示，美国正“非常接近”与印度达成一项贸易协议。特朗普在迈阿密国际机场告诉记者：“…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwq4097181.shtml"
+    },
+    {
+      "id": "ff4181f7df",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-14 07:47",
+      "title": "特朗普证实将与沙特国防大臣会面",
+      "insight": "美国总统唐纳德·特朗普在佛罗里达州告诉记者，他当地时间13日晚间将会见这位沙特官员。特朗普表示，…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwt3111971.shtml"
+    },
+    {
+      "id": "ffa060a8e3",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:47",
+      "title": "四川成渝高速公路以2.59亿元竞得湖北荆宜高速公路15%股权",
+      "insight": "四川成渝高速公路（00107）发布公告，于2026年12月12日，本公司全资附属公司四川蓉城第二…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwm1743362.shtml"
+    },
+    {
+      "id": "ff694f8012",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-14 07:47",
+      "title": "天风策略：反弹行情怎么看？",
+      "insight": "来源：天风研究 截止2026/12/8收盘，上证指数相对11/25收盘价反弹4.7%，对应的修复…",
+      "link": "https://finance.sina.com.cn/stock/marketresearch/2026-12-14/doc-inkczzwv4700642.shtml"
+    },
+    {
+      "id": "ff640129fe",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:46",
+      "title": "中国港能与简志坚订立贷款资本化协议",
+      "insight": "中国港能（00931）发布公告，于2026年12月11日，本公司（作为发行人）与简志坚（作为认购…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwq4096139.shtml"
+    },
+    {
+      "id": "ff70ff42be",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:44",
+      "title": "中国港能授出10亿份主席购股权予公司主席简志坚",
+      "insight": "中国港能（00931）发布公告，于2026年12月11日，董事会决议有条件授出10亿份主席购股权…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwm1742103.shtml"
+    },
+    {
+      "id": "ff8084e3f6",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:43",
+      "title": "希迪智驾：受托人根据H股股份激励计划进一步购买合共5.75万股",
+      "insight": "希迪智驾（03881）发布公告，于2026年12月7日至2026年12月11日期间，受托人进一步…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwv4697301.shtml"
+    },
+    {
+      "id": "ff4eb9cf94",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:42",
+      "title": "百胜中国于12月11日斥资约845.44万港元回购2.06万股",
+      "insight": "百胜中国（09987）发布公告，于2026年12月11日该公司斥资约845.44万港元回购2.0…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwv4697012.shtml"
+    },
+    {
+      "id": "ffc5028091",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:41",
+      "title": "图达通与先导集团订立战略合作备忘录 并拟溢价配股募资逾2.87亿港元",
+      "insight": "12月13日，图达通（02665）发布公告，宣布公司全资附属公司图达通苏州与先导集团订立战略合作…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwt3109005.shtml"
+    },
+    {
+      "id": "ffb5fb3069",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-14 07:41",
+      "title": "美债与美股反向联动再现 AI成为关注焦点",
+      "insight": "美国国债的前景正日益与投资者对人工智能（AI）投资热潮可持续性的担忧交织在一起。 尽管交易员目前…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwq4094002.shtml"
+    },
+    {
+      "id": "ff0c1d176e",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:40",
+      "title": "大唐西市：尚未就任何股权融资活动制定任何具体计划或进行任何事先讨论",
+      "insight": "大唐西市（00620）发布公告，本公司惯例不时检阅其资本结构及开展企业行动和融资工作的效率。本公…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwm1740018.shtml"
+    },
+    {
+      "id": "ffda418093",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:39",
+      "title": "佑驾创新拟配售最多6235.02万股H股 净筹约6539万港元将用于自动驾驶技术底座研发",
+      "insight": "佑驾创新（02431）发布公告，于2026年12月11日，公司与配售代理订立配售协议，配售代理拟…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwv4695265.shtml"
+    },
+    {
+      "id": "ff8d44e043",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:38",
+      "title": "华兴资本控股拟斥资不超过1亿港元回购股份",
+      "insight": "华兴资本控股（01911）发布公告，根据公司股东于2026年6月23日举行的公司股东周年大会上通…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwq4091880.shtml"
+    },
+    {
+      "id": "ff5b2eef6a",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:37",
+      "title": "HOME CONTROL订立本金最高5000万美元的融资协议",
+      "insight": "HOME CONTROL（01747）发布公告，于2026年12月13日，公司与原贷款方（即 L…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwm1738203.shtml"
+    },
+    {
+      "id": "ff193a1648",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-14 07:34",
+      "title": "中国上城拟折让约11.46%发行9056万股 净筹约1514万港元",
+      "insight": "中国上城（02330）发布公告，于2026年12月13日，公司与配售代理订立配售协议，配售代理拟…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwm1736187.shtml"
+    },
+    {
+      "id": "ffcd1118b9",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-14 07:30",
+      "title": "澳大利亚总理：网络攻击潮中须由人类掌控人工智能",
+      "insight": "澳大利亚总理安东尼·阿尔巴尼斯周日表示，在与人工智能领域高管会谈时，他强调了必须确保人类对人工智…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwt3100745.shtml"
     }
   ],
-  "updateTime": "2026-12-13 15:14"
+  "updateTime": "2026-12-14 08:24"
 }
