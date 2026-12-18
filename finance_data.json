@@ -1,6 +1,105 @@
 {
   "news": [
     {
+      "id": "ff86ea7067",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 05:16",
+      "title": "Anthropic在纳入纳斯达克100指数前一交易日大涨",
+      "insight": "人工智能企业Anthropic PBC股价周五上扬，在即将纳入重要指数之前延续近期上涨行情。 该…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5595961.shtml"
+    },
+    {
+      "id": "ff52b749d2",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 04:47",
+      "title": "原油：油价震荡但录得两个月来最大单周涨幅 中东石油运输保持韧性",
+      "insight": "原油价格周五走势震荡，但仍录得两个月最大单周涨幅；在市场流动性稀薄之际，投资者在权衡中东船只遇袭…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyyy9031865.shtml"
+    },
+    {
+      "id": "ff414144cc",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 04:00",
+      "title": "韩国总统李在明：政策独立性不能作为央行豁免搬迁的理由",
+      "insight": "韩国总统李在明发帖称，包括利率决策在内的韩国央行政策独立性，不能成为其豁免执行政府的公共机构搬迁…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyxw5718188.shtml"
+    },
+    {
+      "id": "ffaa5a1098",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 03:40",
+      "title": "巴西计划在2027年发行新的人民币债券并回购外债",
+      "insight": "根据巴西国库周五发布的2027年借款计划，巴西计划2027年在中国市场新发行债券并回购外债，以加…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyyy9032590.shtml"
+    },
+    {
+      "id": "ffeed9fc0f",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 03:21",
+      "title": "特朗普政府放松重型卡车空气污染管控 或抬升排放水平",
+      "insight": "特朗普政府放松针对巴士、半挂牵引车等新型重型卡车的空气污染管控。该举措或降低车企成本，但有可能推…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyxv1008251.shtml"
+    },
+    {
+      "id": "ff7d15f726",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 03:20",
+      "title": "美国航空管理部门新AI工具遭举报 被指增加飞机相撞风险",
+      "insight": "一名举报人称，美国联邦航空管理局（FAA）匆忙推出一款旨在减少航班延误的新型人工智能工具，正在令…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyxv1039976.shtml"
+    },
+    {
+      "id": "ff2484d500",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 03:16",
+      "title": "参议员哈桑就人工智能与数据中心事宜质询美国内政部长",
+      "insight": "美国新罕布什尔州民主党参议员玛吉·哈桑将内政部长道格·伯古姆列为其针对特朗普政府首批调查对象之一…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyya0408403.shtml"
+    },
+    {
+      "id": "ff7dfa0cc2",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 01:53",
+      "title": "纽约汇市：美元势创逾两年来最长周连涨纪录",
+      "insight": "美元周五上涨，势将连续第八周录得周涨幅，创逾两年来最长连涨纪录。日元基本持平，此前日本央行如预期…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0508993.shtml"
+    },
+    {
+      "id": "ffd54f5d85",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 01:35",
+      "title": "美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%",
+      "insight": "美国国会预算办公室（CBO）上调了经济增长预期，同时预计未来几年通胀率将高于此前预期，这也意味着…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequta9102215.shtml"
+    },
+    {
+      "id": "ffd693e924",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 01:23",
+      "title": "英伟达董事会首次回应：不得不请回黄仁勋",
+      "insight": "英伟达本周向国会说明，恢复黄仁勋首席执行官一职，是基于当下现实考量：公司没有合适继任人选，董事会…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml"
+    },
+    {
+      "id": "ffa9d3832b",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-19 01:16",
+      "title": "资本支出创新高、现金流承压 美国AI企业大幅削减股票回购",
+      "insight": "投资者对回报前景愈发怀疑之际，处于美国人工智能（AI）热潮核心的企业正在缩减股票回购规模，同时向…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0492976.shtml"
+    },
+    {
       "id": "ff8a6b835e",
       "source": "环球市场播报",
       "tag": "美股",
@@ -80,106 +179,7 @@
       "title": "罗尔斯·罗伊斯业务线转型",
       "insight": "另讯：Jeep 制造商斯泰兰蒂斯的混乱局面进一步恶化 作者：Walden Siew 早上好，各位…",
       "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0476860.shtml"
-    },
-    {
-      "id": "ff84decbd3",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 00:34",
-      "title": "达飞海运计划斥资10亿美元扩建洛杉矶港码头",
-      "insight": "另讯：南加州港口群进口量有望创纪录；纽约市议会通过亚马逊相关法案 达飞海运（CMA CGM）计划…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5766961.shtml"
-    },
-    {
-      "id": "ffa5e97e8b",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 00:28",
-      "title": "调查显示：通胀预期降温，消费者前景改善",
-      "insight": "密歇根大学周五公布的数据显示，12 月消费者信心再度改善，但在不确定性环境下仍处于低位。 消费者…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqka5896142.shtml"
-    },
-    {
-      "id": "ff42fed2ae",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 00:27",
-      "title": "嘉信理财称所有Thinkorswim平台已恢复在线",
-      "insight": "嘉信理财（SCHW）表示，其 Thinkorswim 交易平台已恢复在线。此前，该平台因网络安全…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqkh0602823.shtml"
-    },
-    {
-      "id": "ffc893751b",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 00:24",
-      "title": "谷歌推出Gemini Helium AI模型，可降低编程成本",
-      "insight": "核心要点谷歌周五发布 Gemini Helium；两天前，公司推出了仅限经审核合作伙伴使用的网络…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1200285.shtml"
-    },
-    {
-      "id": "ffb0a5b20f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 00:22",
-      "title": "2027年铜价预测：金属市场的AI交易能否反弹？",
-      "insight": "核心要点摩根士丹利表示，铜的净多头持仓已降至 2024 年市场首次将铜与 AI 基建交易联系起来…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqka5893853.shtml"
-    },
-    {
-      "id": "ffa16eb48d",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 00:14",
-      "title": "三星电机启动英伟达Rubin GPU封装基板样品 计划明年下半年量产",
-      "insight": "三星电机已为英伟达Rubin所用的半导体封装基板举办样品启动仪式，为明年量产提速。此举标志着三星…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1195844.shtml"
-    },
-    {
-      "id": "ff533da3c9",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 00:10",
-      "title": "美国国债势将六年内第五次跑输现金 创逾40年来最差相对表现",
-      "insight": "美国国债今年再度跑输现金，创下逾40年来最差的多年期相对表现。 根据汇编的数据，美国国债（期限超…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqkh0595110.shtml"
-    },
-    {
-      "id": "fff01a0b69",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-18 23:56",
-      "title": "美国将发布临时最终规则 放宽部分航天物项出口管制",
-      "insight": "美国商务部工业与安全局（BIS）将发布一项临时最终规则，放宽部分航天物项的出口许可要求。 BIS…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqkh0587900.shtml"
-    },
-    {
-      "id": "ffaef82429",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-18 23:53",
-      "title": "日本央行行长植田和男难在鹰派较量中胜过美联储 日元走低",
-      "insight": "即便日本央行行长植田和男承诺将在每次货币政策会议上考虑政策调整，也未能给日元兑美元汇率带来持续提…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqka5881463.shtml"
-    },
-    {
-      "id": "ff425e6fef",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-18 23:50",
-      "title": "纽约联储主席威廉姆斯称：AI驱动的通胀可能需要更高利率",
-      "insight": "核心要点纽约联邦储备银行主席 John Williams表示，他预计人工智能驱动的通胀未来将要求…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqiz1183225.shtml"
-    },
-    {
-      "id": "ff357c2a41",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-18 23:47",
-      "title": "美联储正在重新思考利率信号方式，“点阵图”可能被什么取代？",
-      "insight": "核心要点美联储点阵图计划于 2027 年进行重大调整，甚至有可能彻底取消。美联储理事 Miche…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqiz1182015.shtml"
     }
   ],
-  "updateTime": "2026-12-19 01:13"
+  "updateTime": "2026-12-19 05:28"
 }
