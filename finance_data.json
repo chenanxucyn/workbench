@@ -1,6 +1,24 @@
 {
   "news": [
     {
+      "id": "ff12b0cd16",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-20 04:39",
+      "title": "AI热潮是暂歇还是幻灭？4.5万亿美元市值蒸发引发华尔街激辩",
+      "insight": "华尔街将铭记2026年，因为这一年人工智能（AI）交易热潮出现了裂痕，至少暂时如此。 从对数万亿…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inketkex9928357.shtml"
+    },
+    {
+      "id": "fff61cf761",
+      "source": "新华社",
+      "tag": "美股",
+      "time": "12-20 00:49",
+      "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
+      "insight": "转自：新华网 新华社达卡12月19日电（记者陈冬书）据孟加拉国媒体19日报道，该国安全部队当天在…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkesxsq4034096.shtml"
+    },
+    {
       "id": "ff9d3e7243",
       "source": "环球市场播报",
       "tag": "财经热点",
@@ -161,25 +179,7 @@
       "title": "茅台召开多省渠道商座谈会：2027年将实施“赛马”机制，配套实行“超额累进激励”佣金制度",
       "insight": "12月19日，据贵州茅台官方公众号消息，近日，茅台集团党委副书记、总经理王莉在广州、郑州分别主持…",
       "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkesnzk0141049.shtml"
-    },
-    {
-      "id": "ff2e8b1e90",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-19 18:42",
-      "title": "网易一员工因“泄露敏感信息至外部群聊”被通报开除，官方暂无回应",
-      "insight": "新浪科技讯 12月19日晚间消息，据报道，近日有网易员工因“擅自将敏感工作信息传播到外部即时通讯…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkeshuw4212518.shtml"
-    },
-    {
-      "id": "ff9e03eb55",
-      "source": "央视",
-      "tag": "财经",
-      "time": "12-19 18:37",
-      "title": "美议员：美政府企图绕过国会 推进对以军售",
-      "insight": "来源：央视新闻客户端 当地时间18日，美国民主党籍参议员沙欣发布声明称，当天，美国政府批准向以色…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkespas9489765.shtml"
     }
   ],
-  "updateTime": "2026-12-20 00:22"
+  "updateTime": "2026-12-20 04:46"
 }
