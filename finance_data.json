@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff86ea7067",
+      "id": "ff8af18fe1",
       "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 05:16",
-      "title": "Anthropic在纳入纳斯达克100指数前一交易日大涨",
-      "insight": "人工智能企业Anthropic PBC股价周五上扬，在即将纳入重要指数之前延续近期上涨行情。 该…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5595961.shtml"
+      "tag": "财经热点",
+      "time": "12-19 10:45",
+      "title": "机构：美国AI付费增长正在加速，但未来仍有很大空间",
+      "insight": "据机构a16z，数据显示，美国AI付费增长正在加速，但未来仍有很大空间。 渗透率持续提速 截至1…",
+      "link": "https://finance.sina.com.cn/tech/2026-12-19/doc-inkerrvp0889766.shtml"
     },
     {
-      "id": "ff52b749d2",
+      "id": "ff0a8d999e",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 04:47",
-      "title": "原油：油价震荡但录得两个月来最大单周涨幅 中东石油运输保持韧性",
-      "insight": "原油价格周五走势震荡，但仍录得两个月最大单周涨幅；在市场流动性稀薄之际，投资者在权衡中东船只遇袭…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyyy9031865.shtml"
+      "time": "12-19 09:55",
+      "title": "Anthropic将暂停下一代Opus大模型预训练工作",
+      "insight": "Anthropic将停止大语言模型预训练相关研发，涵盖数据、分词器、模型架构、优化器以及规模扩展…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5498430.shtml"
     },
     {
-      "id": "ff414144cc",
+      "id": "ff9f408620",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 04:00",
-      "title": "韩国总统李在明：政策独立性不能作为央行豁免搬迁的理由",
-      "insight": "韩国总统李在明发帖称，包括利率决策在内的韩国央行政策独立性，不能成为其豁免执行政府的公共机构搬迁…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyxw5718188.shtml"
+      "time": "12-19 09:49",
+      "title": "《金融时报》年度人物：Anthropic阿莫代兄妹",
+      "insight": "在完成史上规模最大的IPO之后，Anthropic的联合创始人兄妹，正在定义人工智能的发展走向。…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5494391.shtml"
     },
     {
-      "id": "ffaa5a1098",
+      "id": "ffebd02950",
       "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 03:40",
-      "title": "巴西计划在2027年发行新的人民币债券并回购外债",
-      "insight": "根据巴西国库周五发布的2027年借款计划，巴西计划2027年在中国市场新发行债券并回购外债，以加…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyyy9032590.shtml"
+      "tag": "财经热点",
+      "time": "12-19 09:18",
+      "title": "特朗普政府绕过国会 向以色列推进近70亿美元军售",
+      "insight": "特朗普政府周五采取行动，不顾国会民主党高层的反对，推进向以色列出售近70亿美元进攻性武器。在议员…",
+      "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0963884.shtml"
     },
     {
-      "id": "ffeed9fc0f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 03:21",
-      "title": "特朗普政府放松重型卡车空气污染管控 或抬升排放水平",
-      "insight": "特朗普政府放松针对巴士、半挂牵引车等新型重型卡车的空气污染管控。该举措或降低车企成本，但有可能推…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyxv1008251.shtml"
+      "id": "ff945e4e55",
+      "source": "央视新闻客户端",
+      "tag": "财经热点",
+      "time": "12-19 09:17",
+      "title": "江淮汽车将召回尊界V800等车型",
+      "insight": "今天（19日），工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件…",
+      "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermpr0967462.shtml"
     },
     {
-      "id": "ff7d15f726",
+      "id": "ff70754672",
       "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 03:20",
-      "title": "美国航空管理部门新AI工具遭举报 被指增加飞机相撞风险",
-      "insight": "一名举报人称，美国联邦航空管理局（FAA）匆忙推出一款旨在减少航班延误的新型人工智能工具，正在令…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyxv1039976.shtml"
+      "tag": "财经热点",
+      "time": "12-19 09:14",
+      "title": "全球基金押注“新印度” 寻找AI之外的增长机会",
+      "insight": "多年来，全球投资者通过软件出口商、银行以及必需消费品企业布局印度增长红利。如今，另一批公司在其投…",
+      "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermps5605406.shtml"
     },
     {
-      "id": "ff2484d500",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 03:16",
-      "title": "参议员哈桑就人工智能与数据中心事宜质询美国内政部长",
-      "insight": "美国新罕布什尔州民主党参议员玛吉·哈桑将内政部长道格·伯古姆列为其针对特朗普政府首批调查对象之一…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyya0408403.shtml"
+      "id": "ff30fa7b17",
+      "source": "央视",
+      "tag": "财经热点",
+      "time": "12-19 09:08",
+      "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
+      "insight": "日前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架…",
+      "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8922341.shtml"
     },
     {
-      "id": "ff7dfa0cc2",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 01:53",
-      "title": "纽约汇市：美元势创逾两年来最长周连涨纪录",
-      "insight": "美元周五上涨，势将连续第八周录得周涨幅，创逾两年来最长连涨纪录。日元基本持平，此前日本央行如预期…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0508993.shtml"
+      "id": "ff8096b819",
+      "source": "新华社",
+      "tag": "财经热点",
+      "time": "12-19 08:59",
+      "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+      "insight": "新华社北京12月19日电 工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V…",
+      "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8912393.shtml"
     },
     {
-      "id": "ffd54f5d85",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 01:35",
-      "title": "美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%",
-      "insight": "美国国会预算办公室（CBO）上调了经济增长预期，同时预计未来几年通胀率将高于此前预期，这也意味着…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequta9102215.shtml"
+      "id": "ff3c192845",
+      "source": "央视新闻客户端",
+      "tag": "财经热点",
+      "time": "12-19 08:58",
+      "title": "视频丨“尊界V800事件”调查结果公布 结构强度设计问题导致断裂",
+      "insight": "今天，三部门公布了“尊界V800事件”的联合调查结果。 先说结论：制动踏板支架断裂的原因是“结构…",
+      "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8922803.shtml"
     },
     {
-      "id": "ffd693e924",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 01:23",
-      "title": "英伟达董事会首次回应：不得不请回黄仁勋",
-      "insight": "英伟达本周向国会说明，恢复黄仁勋首席执行官一职，是基于当下现实考量：公司没有合适继任人选，董事会…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml"
+      "id": "ff8d70084a",
+      "source": "央视新闻客户端",
+      "tag": "财经热点",
+      "time": "12-19 08:58",
+      "title": "三部门联合调查组发布“尊界V800事件”调查结果",
+      "insight": "今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件”的调查结…",
+      "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermps5600961.shtml"
     },
     {
-      "id": "ffa9d3832b",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-19 01:16",
-      "title": "资本支出创新高、现金流承压 美国AI企业大幅削减股票回购",
-      "insight": "投资者对回报前景愈发怀疑之际，处于美国人工智能（AI）热潮核心的企业正在缩减股票回购规模，同时向…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0492976.shtml"
+      "id": "ff0bad05d0",
+      "source": "证券时报",
+      "tag": "财经热点",
+      "time": "12-19 08:42",
+      "title": "八国外长发表联合声明，伊朗回应→",
+      "insight": "八国外长发表联合声明 呼吁防止海湾地区局势进一步升级 当地时间12月18日，埃及、巴基斯坦、沙特…",
+      "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml"
     },
     {
-      "id": "ff8a6b835e",
+      "id": "ffca08e991",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 01:05",
-      "title": "欧洲债市：德债和英债双双上涨 实际收益率下行主导债市走势",
-      "insight": "德国国债收益率曲线呈牛市趋陡走势，交易员加大对欧洲央行2027年年中之后降息的押注，同时实际收益…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0488618.shtml"
+      "time": "12-19 08:37",
+      "title": "亚马逊拟投资Vistra宾州核电项目",
+      "insight": "亚马逊计划投资项目，在Vistra位于宾夕法尼亚州的核电站新建十余座新一代小型反应堆，以此支撑自…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0923743.shtml"
     },
     {
-      "id": "ff6cb2ce05",
+      "id": "ffb236ce3a",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 00:54",
-      "title": "谷歌推出更快、更便宜的Gemini模型，AI竞赛转向价格竞争",
-      "insight": "谷歌称 Gemini Helium 可将编程任务成本降低 20%~30%；一周前，OpenAI …",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequsz2366324.shtml"
+      "time": "12-19 08:29",
+      "title": "转型不及预期 耐克计划冻结招聘、差旅管控",
+      "insight": "在销售颓势料将延续的背景下，耐克开始收紧开支。 耐克首席财务官戴夫·登顿在周四的全员大会上表示，…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0316338.shtml"
     },
     {
-      "id": "ff8773567a",
+      "id": "fffd8b0168",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 00:51",
-      "title": "比特币回落至4.5万美元下方，加密货币股票下跌",
-      "insight": "周五，加密货币股票走低。比特币再度跌破 45，000 美元，在大盘普遍上涨的行情中回吐了周四约一…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0483120.shtml"
+      "time": "12-19 08:05",
+      "title": "黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉",
+      "insight": "12月初在华盛顿举办的GTC大会上，黄仁勋并不是唯一一位高调亮相的英伟达高管。 在黄仁勋临时现身…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml"
     },
     {
-      "id": "ffa62518fb",
+      "id": "ff7aa7f743",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 00:48",
-      "title": "通用汽车将生产“战斧”导弹零部件，为国防业务扩张再添一笔",
-      "insight": "随着特朗普政府呼吁补充武器库存，这家汽车制造商持续发展国防业务一艘美国制导导弹驱逐舰发射 “战斧…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0481669.shtml"
+      "time": "12-19 07:58",
+      "title": "赛诺菲投资的生物科技公司Diagonal Therapeutics递交美国IPO申请",
+      "insight": "由赛诺菲支持的生物科技企业 Diagonal Therapeutics 提交美国首次公开发行申请…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0881945.shtml"
     },
     {
-      "id": "ff6142d8a2",
+      "id": "ffde20e0dd",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 00:46",
-      "title": "舒默要求StubHub撤销新仲裁规则",
-      "insight": "这家票务转售平台计划让客户为索赔付费，并将强制等待期延长至原来的三倍StubHub Holdin…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0481072.shtml"
+      "time": "12-19 07:35",
+      "title": "AI推高芯片成本 Stellantis计划上调美国车型售价",
+      "insight": "Stellantis计划在明年上调美国全部车型售价，人工智能与汽车领域对存储芯片的需求抬升了这家…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermps5526135.shtml"
     },
     {
-      "id": "ff6cac344b",
+      "id": "ffc4a49dc9",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 00:44",
-      "title": "Beyond Meat创始人Ethan Brown被免去总裁兼CEO职务",
-      "insight": "Brown 自 2009 年创立公司以来一直执掌公司Beyond Meat 表示，已启动寻找 E…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequrx1078780.shtml"
+      "time": "12-19 07:33",
+      "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
+      "insight": "甲骨文为OpenAI在新墨西哥州建设大型数据中心，其配套天然气管道项目再度推迟三个月。 管道开发…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0868213.shtml"
     },
     {
-      "id": "ffbb19ea4b",
+      "id": "ffaf508377",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 00:42",
-      "title": "从营销负责人到首席执行官：Culver’s首席执行官的跃升之路",
-      "insight": "作者：Nat Ives 早上好。从营销负责人晋升为首席执行官，传统上是一项罕见成就，但近年来，越…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequrx1078017.shtml"
+      "time": "12-19 07:32",
+      "title": "报告即将出炉 特朗普再度批评美联储理事库克",
+      "insight": "美国总统唐纳德·特朗普重申了想要解雇美联储理事莉萨·库克的想法。当被记者问及是否会解雇她时，特朗…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermqu8838881.shtml"
     },
     {
-      "id": "ffb2542f10",
+      "id": "ff3f49c784",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 00:39",
-      "title": "嘉年华邮轮因邮轮需求旺盛，销售额上升",
-      "insight": "公司表示，未来两年预订趋势预计强劲邮轮及旅游业务总运营费用同比上升，主要受燃油费用增加推动。 快…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequrx1076365.shtml"
+      "time": "12-19 07:20",
+      "title": "12月19日隔夜要闻：美股三连涨 油价震荡 特朗普召集贝森特和卢特尼克开会化解纷争",
+      "insight": "市场 12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5650493.shtml"
     },
     {
-      "id": "ffd4acfade",
+      "id": "ff487fe002",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-19 00:37",
-      "title": "罗尔斯·罗伊斯业务线转型",
-      "insight": "另讯：Jeep 制造商斯泰兰蒂斯的混乱局面进一步恶化 作者：Walden Siew 早上好，各位…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0476860.shtml"
+      "time": "12-19 07:06",
+      "title": "特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”",
+      "insight": "美国总统唐纳德·特朗普表示，他周五与财政部长斯科特·贝森特和商务部长霍华德·卢特尼克举行了会晤，…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml"
     }
   ],
-  "updateTime": "2026-12-19 05:28"
+  "updateTime": "2026-12-19 11:27"
 }
