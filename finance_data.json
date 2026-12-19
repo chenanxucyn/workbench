@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "ffc4f2a593",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-20 07:31",
+      "title": "不只是超级工厂：特斯拉在得州的250亿美元版图",
+      "insight": "得克萨斯是特斯拉的美国大本营。 自2020年7月宣布建设得州超级工厂（“Giga Texas”）…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inketqqh3788506.shtml"
+    },
+    {
       "id": "ff12b0cd16",
       "source": "环球市场播报",
       "tag": "美股",
@@ -170,16 +179,7 @@
       "title": "“心机商标”玩的是文字 赌的是健康",
       "insight": "冷酸灵“医研”，就是普通牙膏，不含药物 。佳洁士“3D 炫白”“锁白”，包装上还要补一句，注册商…",
       "link": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkespas9516355.shtml"
-    },
-    {
-      "id": "ff5e9d4c92",
-      "source": "市场资讯",
-      "tag": "财经热点",
-      "time": "12-19 19:14",
-      "title": "茅台召开多省渠道商座谈会：2027年将实施“赛马”机制，配套实行“超额累进激励”佣金制度",
-      "insight": "12月19日，据贵州茅台官方公众号消息，近日，茅台集团党委副书记、总经理王莉在广州、郑州分别主持…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkesnzk0141049.shtml"
     }
   ],
-  "updateTime": "2026-12-20 04:46"
+  "updateTime": "2026-12-20 07:40"
 }
