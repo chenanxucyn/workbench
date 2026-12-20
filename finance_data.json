@@ -1,6 +1,96 @@
 {
   "news": [
     {
+      "id": "ffaeb9d3c8",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-21 00:31",
+      "title": "纳德拉建议AI网络防御按算力成本定价",
+      "insight": "微软CEO纳德拉表示：“设想一下，如果我们有一套网络模型系统，能够编排并使用所有领先的前沿模型，…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3304045.shtml"
+    },
+    {
+      "id": "ff3e7b175b",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-21 00:02",
+      "title": "油轮在伊拉克近海被击中，残骸落至另一艘锚泊油轮",
+      "insight": "伊拉克安全媒体小组称，一艘油轮在伊拉克领海内遭一架不明无人机攻击。油轮SHT2于周日下午13时5…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevarq3419829.shtml"
+    },
+    {
+      "id": "ffee44c2d1",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-20 22:50",
+      "title": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款",
+      "insight": "Alphabet的主要利润来源是广告业务，其10-K年度报告显示，该公司去年在美国缴纳了170亿…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevars1517449.shtml"
+    },
+    {
+      "id": "ffdcd969d5",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-20 22:32",
+      "title": "伊朗将于12月22日关闭全国政府机构一天以节约能源",
+      "insight": "据伊朗半官方媒体迈赫尔通讯社报道，伊朗内阁已批准全国所有政府机关和机构于12月22日关闭一天，以…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevari7991110.shtml"
+    },
+    {
+      "id": "ff1ceed9a2",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-20 22:07",
+      "title": "ST海王拉响“1元退市”警报！",
+      "insight": "来源：资本秘闻 0.84元/股，ST海王（000078）股价已经连续两个交易日低于1元面值。根据…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevars1501062.shtml"
+    },
+    {
+      "id": "ffe3d72ddb",
+      "source": "新浪财经",
+      "tag": "股市",
+      "time": "12-20 21:57",
+      "title": "A股“黄酒一哥”换帅！总经理上任未满一年，“接棒者”获授200万股",
+      "insight": "12月20日晚间，黄酒龙头会稽山（601579）连发多份公告，总经理唐桂江因个人原因辞去董事、总…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevarn8867797.shtml"
+    },
+    {
+      "id": "ffe66ee08c",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-20 20:55",
+      "title": "拟重罚3.9亿元！天普股份易主造假案未来三大关注点",
+      "insight": "来源：资本秘闻 证监会一纸公告揭开了天普股份（605255）易主事件背后的重重黑幕，也被市场视为…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeuwis3462768.shtml"
+    },
+    {
+      "id": "ffe978a70b",
+      "source": "新浪财经",
+      "tag": "股市",
+      "time": "12-20 20:12",
+      "title": "300192，周末紧急回应！参股公司被证监会重罚",
+      "insight": "天普股份及中昊芯英（杭州）科技股份有限公司（以下简称“中昊芯英”）等相关方被处罚事项引发市场持续…",
+      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-20/doc-inkeuwim8054583.shtml"
+    },
+    {
+      "id": "ffe46288fb",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-20 20:06",
+      "title": "中期选举已经落幕，但特朗普的政治风暴才刚刚开始",
+      "insight": "在过去近两年里，美国总统特朗普凭借共和党对国会的控制以及自身在党内的影响力，得以强势推行国内外政…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeuwis3432248.shtml"
+    },
+    {
+      "id": "ff114262e7",
+      "source": "证券时报",
+      "tag": "股市",
+      "time": "12-20 19:29",
+      "title": "002482，退市风险压顶，控股股东拟大手笔增持！公司已回购超1亿股",
+      "insight": "12月20日晚间，广田集团（002482）公告，控股股东深圳市特区建工集团有限公司（下称“特区建…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeurzp8156361.shtml"
+    },
+    {
       "id": "ff9e9cebcf",
       "source": "环球市场播报",
       "tag": "美股",
@@ -73,6 +163,15 @@
       "link": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumsm9696668.shtml"
     },
     {
+      "id": "ffcea91338",
+      "source": "新浪财经",
+      "tag": "财经热点",
+      "time": "12-20 16:36",
+      "title": "广田集团控股股东拟增持1.33亿元-2.66亿元股份",
+      "insight": "12月20日，广田集团（002482）发布公告，控股股东特区建工集团计划在未来6个月内以集中竞价…",
+      "link": "https://finance.sina.com.cn/china/2026-12-20/doc-inkeumtw3577911.shtml"
+    },
+    {
       "id": "fff9583ca6",
       "source": "新浪科技",
       "tag": "财经热点",
@@ -80,106 +179,7 @@
       "title": "尚界辟谣退出鸿蒙智行：确实是造谣",
       "insight": "新浪科技讯 12月20日下午消息，近日，“尚界确认退出鸿蒙智行”相关消息引发关注。 今日，有网友…",
       "link": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8154390.shtml"
-    },
-    {
-      "id": "ffa0ad4e9b",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 15:16",
-      "title": "特朗普威胁从韩国撤军 要求解决美韩贸易逆差问题",
-      "insight": "美国总统唐纳德·特朗普警告称，如果无法就解决美国对韩国的贸易逆差问题达成协议，他将从韩国撤出美军…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeumtw3530766.shtml"
-    },
-    {
-      "id": "ff4e02fd37",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-20 15:00",
-      "title": "航天智造人事变动背后：核心主业营收毛利齐跌，承诺期刚过业绩“变脸”",
-      "insight": "来源：证券之星 身兼副总经理、董秘等数职的高管徐万彬上月离职后，航天智造（300446.SZ）于…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeumsm9688576.shtml"
-    },
-    {
-      "id": "ffa626dacb",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-20 15:00",
-      "title": "*ST晶华连吃跌停背后：涉嫌欺诈发行亿元罚单压顶，重大违法退市风险高悬",
-      "insight": "来源：证券之星 12月15日复牌后，晶华微（688130.SH）变身为*ST晶华，披星戴帽后连“…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeumsm9688324.shtml"
-    },
-    {
-      "id": "ff5dd68810",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 14:35",
-      "title": "美媒曝泽连斯基对特朗普失去耐心，欧洲盟友担忧美援生变",
-      "insight": "12月17日，媒体援引七名匿名消息人士报道称，在数月试图争取美国总统特朗普支持未果后，乌克兰总统…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmy3634289.shtml"
-    },
-    {
-      "id": "ff367d390d",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 14:24",
-      "title": "今日比特币：徘徊于4.6万美元，美国现货比特币ETF年内净流出75.5亿美元",
-      "insight": "12月20日，比特币延续跌势，截至发稿左右，比特币下跌1.36%，报46416.5美元，较202…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmw9097835.shtml"
-    },
-    {
-      "id": "fff5d6c2ea",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 14:23",
-      "title": "澳内政部遭网络攻击，全澳12月已有逾90家机构遇袭",
-      "insight": "12月20日，负责澳大利亚国家安全与网络安全事务的内政部确认遭遇网络攻击。该部门表示，此次事件影…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmw9096666.shtml"
-    },
-    {
-      "id": "ff98ff0c4f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 14:14",
-      "title": "机构：实物资产牛市接近尾声，下调大宗商品、黄金及基础设施投资评级",
-      "insight": "BCA Research近日发布2027年资产配置展望，认为始于2020年的实物资产牛市已接近尾…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmw9090920.shtml"
-    },
-    {
-      "id": "ff79f297ae",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 14:13",
-      "title": "美情报界称俄罗斯策动塞兵工厂爆炸，塞方寻求国际协查",
-      "insight": "12月19日，报道援引知情官员称，美国情报界认为俄罗斯军事情报总局（格鲁乌，GRU）策动了12月…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmy3621267.shtml"
-    },
-    {
-      "id": "ff7ed4fc69",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 14:10",
-      "title": "特朗普称数周内解密“极其敏感”文件",
-      "insight": "12月19日，美国总统特朗普在社交平台“真实社交”发文称，白宫工作组已发现“极其敏感”的文件，将…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufkp9721419.shtml"
-    },
-    {
-      "id": "ff73f94c66",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 14:08",
-      "title": "以色列爆发艾森科特上任以来最大规模抗议",
-      "insight": "当地时间12月19日晚，以色列数万名右翼反政府示威者在特拉维夫举行集会，为新任总理加迪·艾森科特…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmy3617570.shtml"
-    },
-    {
-      "id": "ff7eebf102",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-20 14:07",
-      "title": "原油回落前景蒙尘：霍尔木兹与红海双线承压",
-      "insight": "12月19日，伊朗伊斯兰革命卫队海军称，又有两艘油轮在霍尔木兹海峡东部发生爆炸并起火，使当天上午…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmy3616065.shtml"
     }
   ],
-  "updateTime": "2026-12-20 19:27"
+  "updateTime": "2026-12-21 00:37"
 }
