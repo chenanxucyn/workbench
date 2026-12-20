@@ -1,6 +1,114 @@
 {
   "news": [
     {
+      "id": "ff3df8967a",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 11:07",
+      "title": "里昂：料新东方-S第二财季收入增长加速至30% 惟利润率压力加大",
+      "insight": "里昂发布研报称，新东方-S（09901）将于1月底公布第二财季业绩，预期收入同比增长加速至30%…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-20/doc-inketzcy9103273.shtml"
+    },
+    {
+      "id": "ff9f8cf882",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 11:06",
+      "title": "小摩：康龙化成重申“增持”评级 目标价38港元",
+      "insight": "摩根大通发布研报称，康龙化成（03759）H股自11月23日盘中低位反弹约38%（同期恒生指数大…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-20/doc-inketzcv8253739.shtml"
+    },
+    {
+      "id": "ff534fcb4f",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 11:05",
+      "title": "高盛：中芯国际维持“买入”评级 目标价微升至157港元",
+      "insight": "高盛发布研报称，受惠中国生成式人工智能趋势有望带动成熟制程及用于本地AI芯片的先进制程需求，再加…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-20/doc-inketzcv8252977.shtml"
+    },
+    {
+      "id": "ff1a9c36d9",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 11:02",
+      "title": "国金证券：和黄医药维持“买入”评级 商业化加速创新管线迎来密集催化",
+      "insight": "国金证券发布研报称，该行预测2026/2027/2028年公司营业收入分别为6.11/7.15/…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-20/doc-inketzcv8251507.shtml"
+    },
+    {
+      "id": "ffba2558df",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 11:01",
+      "title": "酷派集团获陈李华增持约7828.39万股 每股作价0.67港元",
+      "insight": "香港联交所最新数据显示，12月18日，陈李华增持酷派集团（02369）7828.3887万股，每…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzar9734394.shtml"
+    },
+    {
+      "id": "ffdeffcabb",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 11:00",
+      "title": "德丰宿来获Yaas Art International Limited增持1700万股 每股作价3.6港元",
+      "insight": "香港联交所最新数据显示，12月18日，Yaas Art International Limite…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcy9099404.shtml"
+    },
+    {
+      "id": "ff7b2f1cdc",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 10:57",
+      "title": "赣锋锂业遭小摩减持约28.54万股 每股作价约19.3港元",
+      "insight": "香港联交所最新资料显示，12月15日，小摩减持赣锋锂业（01772）28.5355万股，每股作价…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzar9732161.shtml"
+    },
+    {
+      "id": "ff87736479",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 10:57",
+      "title": "胜宏科技遭执行董事王海燕减持约8.2万股 每股作价约107.17港元",
+      "insight": "香港联交所最新数据显示，12月17日，执行董事王海燕减持胜宏科技（02476）8.2014万股，…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzea3639352.shtml"
+    },
+    {
+      "id": "ff59cdc332",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 10:56",
+      "title": "理想汽车-W遭王兴连续2个交易日累计减持290.86万股 涉资约1.29亿港元",
+      "insight": "香港联交所最新资料显示，12月16日-17日，王兴连续2个交易日累计减持理想汽车-W（02015…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzar9731054.shtml"
+    },
+    {
+      "id": "ff687490de",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 10:52",
+      "title": "蓝思科技遭UBS Group AG减持161.76万股 每股作价约12.63港元",
+      "insight": "香港联交所最新数据显示，12月14日，UBS Group AG减持蓝思科技（06613）161.…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzea3636760.shtml"
+    },
+    {
+      "id": "ff1a3b9c26",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-20 10:51",
+      "title": "立讯精密遭HACF, L.P.减持49.14万股 每股作价约42.81港元",
+      "insight": "香港联交所最新数据显示，12月16日，HACF， L.P．减持立讯精密（02475）49.14万…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcv8244454.shtml"
+    },
+    {
+      "id": "ff2578398c",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-20 08:03",
+      "title": "日本为小规模期权市场的复苏铺路",
+      "insight": "推动日本规模有限的上市期权市场的努力，可能终于开始见效。 根据对大阪交易所数据的分析，个股期权交…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inketqnv9885625.shtml"
+    },
+    {
       "id": "ffc4f2a593",
       "source": "环球市场播报",
       "tag": "美股",
@@ -71,115 +179,7 @@
       "title": "伊拉克以石油资源吸引埃克森美孚雪佛龙，与欧佩克关系趋冷",
       "insight": "伊拉克正提供利润丰厚的新合同，以吸引美国石油公司重返其庞大的原油油田。伊拉克领导人称，此举将增加…",
       "link": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestih0161277.shtml"
-    },
-    {
-      "id": "ffda4eb6a2",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-19 22:46",
-      "title": "乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统",
-      "insight": "在辞去乌克兰驻英国大使职务后，扎卢日内正准备在条件允许时挑战乌克兰总统泽连斯基。这位深受欢迎的前…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkq9516365.shtml"
-    },
-    {
-      "id": "ff68c7d463",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-19 22:34",
-      "title": "曹远征谈AI：在伦理和治理上控制AI发展已变成经济学问题",
-      "insight": "12月19日消息，在今天举行的中国宏观经济论坛（CMF）创建二十周年——CMF二十周年系列丛书发…",
-      "link": "https://finance.sina.com.cn/chanjing/cyxw/2026-12-19/doc-inkestih0143512.shtml"
-    },
-    {
-      "id": "ff96af46ff",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-19 22:23",
-      "title": "曹远征：经济全球化是中国国家利益，以单边开放、自主开放捍卫全球化",
-      "insight": "12月19日消息，在今天举行的中国宏观经济论坛（CMF）创建二十周年——CMF二十周年系列丛书发…",
-      "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkestih0137808.shtml"
-    },
-    {
-      "id": "ff47a43779",
-      "source": "市场资讯",
-      "tag": "财经热点",
-      "time": "12-19 22:00",
-      "title": "《鹅鸭杀》入选2026年度精选移动游戏案例",
-      "insight": "新浪科技讯 12月19日晚间消息，近日，2026年度中国游戏产业年会在上海举行。金山世游旗下社交…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkestkm8677706.shtml"
-    },
-    {
-      "id": "ffcfe42272",
-      "source": "市场资讯",
-      "tag": "财经热点",
-      "time": "12-19 21:59",
-      "title": "曹远征：下一个十年，中国要从“世界工厂”变成“世界市场”",
-      "insight": "12月19日消息，在今天举行的中国宏观经济论坛（CMF）创建二十周年——CMF二十周年系列丛书发…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkestks4069173.shtml"
-    },
-    {
-      "id": "ffa3899908",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-19 21:10",
-      "title": "蔚来全新ET5T发布：整车购买27.88万元起，ET5T用户已超14万",
-      "insight": "新浪科技讯 12月19日晚间消息，在今日的蔚来NIO Day 2026上，蔚来创始人、董事长、C…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkestkm8645739.shtml"
-    },
-    {
-      "id": "ff9c642cd5",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-19 20:25",
-      "title": "阅文漫剧获火龙漫剧年度优质厂牌",
-      "insight": "新浪科技讯 12月19日晚间消息，2026年腾讯视频金鹅荣誉名单揭晓。阅文集团旗下阅文漫剧获评“…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkesnzk0181662.shtml"
-    },
-    {
-      "id": "ff1c9365f2",
-      "source": "新浪财经",
-      "tag": "财经热点",
-      "time": "12-19 20:04",
-      "title": "护盘ST华谊 华人文化拟亿元增持",
-      "insight": "新浪财经讯 12月19日晚间消息，12月18日，ST华谊发布《关于华人文化增持公司股份计划的公告…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkespau4128095.shtml"
-    },
-    {
-      "id": "ffff152bef",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-19 19:55",
-      "title": "李斌：蔚来充换电站已达10097座，2027年目标新增1000座换电站",
-      "insight": "新浪科技讯 12月19日晚间消息，在今日的蔚来NIO Day 2026上，蔚来创始人、董事长、C…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkespap8731207.shtml"
-    },
-    {
-      "id": "fff3dee533",
-      "source": "一财网",
-      "tag": "财经",
-      "time": "12-19 19:54",
-      "title": "人工智能正在创造一个游戏泛滥的时代",
-      "insight": "劣币驱逐良币的迹象已经出现了。 人工智能时代，资本不再是游戏产业的核心壁垒。 国内和国外的技术进…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkespap8731985.shtml"
-    },
-    {
-      "id": "ff2c9f78e2",
-      "source": "市场资讯",
-      "tag": "财经热点",
-      "time": "12-19 19:38",
-      "title": "中国太保赵永刚：发挥服务优势，以开放合作共建行业生态",
-      "insight": "12月18日，由中国金融传媒主办的2026第六届寿险业高质量发展论坛在江苏苏州举行。此次论坛以“…",
-      "link": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkespas9518671.shtml"
-    },
-    {
-      "id": "ff97e261b5",
-      "source": "21世纪经济报道",
-      "tag": "财经",
-      "time": "12-19 19:24",
-      "title": "“心机商标”玩的是文字 赌的是健康",
-      "insight": "冷酸灵“医研”，就是普通牙膏，不含药物 。佳洁士“3D 炫白”“锁白”，包装上还要补一句，注册商…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkespas9516355.shtml"
     }
   ],
-  "updateTime": "2026-12-20 07:40"
+  "updateTime": "2026-12-20 11:07"
 }
