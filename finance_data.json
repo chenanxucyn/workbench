@@ -1,6 +1,60 @@
 {
   "news": [
     {
+      "id": "ff1daf0b7f",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-21 04:47",
+      "title": "Anthropic和OpenAI即将取代英伟达 成为AI投资风向标",
+      "insight": "英伟达已不再像过去那样是人工智能（AI）市场人气的风向标。该公司股价需要上涨一倍才能重返历史高点…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevpfc7876286.shtml"
+    },
+    {
+      "id": "ffac31ae0c",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-21 02:20",
+      "title": "美国共和党参议员加大对卢特尼克的批评 并质疑英伟达可信度",
+      "insight": "美国共和党参议员周日加大了对商务部长卢特尼克的批评力度，质疑商务部在芯片出口管制方面的处理方式，…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxq1482659.shtml"
+    },
+    {
+      "id": "ff00d8a714",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-21 01:57",
+      "title": "艾森科特给特朗普的信息：我不会糊弄你",
+      "insight": "以色列总理艾森科特周二在将与特朗普首次面对面会晤时，最先要说的事情之一就是：我对你永远实话实说。…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxk8845138.shtml"
+    },
+    {
+      "id": "ff26ab9f0b",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-21 01:11",
+      "title": "鲁比奥对共和党能否赢得2028年大选持怀疑态度",
+      "insight": "美国国务卿鲁比奥曾讨论2028年总统大选，其曾对友人表示，他对任何共和党候选人能赢得2028年总…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxk8827713.shtml"
+    },
+    {
+      "id": "ff02fe399e",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-21 01:09",
+      "title": "卢特尼克因英伟达芯片问题再遭共和党批评",
+      "insight": "美国共和党参议员批评商务部长卢特尼克对其部门芯片出口管制的处理，质疑他关于先进英伟达芯片去向的解…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3319808.shtml"
+    },
+    {
+      "id": "ffecfafb6b",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-21 01:04",
+      "title": "美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决",
+      "insight": "在围绕英伟达首席执行官黄仁勋的争议发生后，美国参议院通过了针对先进人工智能（AI）芯片及设备的新…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3317072.shtml"
+    },
+    {
       "id": "ffaeb9d3c8",
       "source": "环球市场播报",
       "tag": "财经热点",
@@ -125,61 +179,7 @@
       "title": "得物有点东西大会：百余家品牌新品亮相，线上线下触达1800万人次",
       "insight": "新浪科技讯 12月20日下午消息，昨日，得物App在上海举办年度IP活动“有点东西大会。在现场，…",
       "link": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8212363.shtml"
-    },
-    {
-      "id": "ff6b5329d5",
-      "source": "BUG",
-      "tag": "财经热点",
-      "time": "12-20 17:04",
-      "title": "员工实发8.61元，宏胜剑指300亿：宗馥莉改革两年，娃哈哈越改越乱？",
-      "insight": "文 丨 《智客星球》 周文猛 近日，多条娃哈哈、宏胜相关的消息几乎同时刷屏。 一边，由宗馥莉控制…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8200262.shtml"
-    },
-    {
-      "id": "ff56f07dcb",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-20 16:50",
-      "title": "两连涨停！002368，最新提示！前三季度亏损近4.6亿元",
-      "insight": "截至12月18日收盘，太极股份（002368）股价报14.32元/股，连续两个交易日涨停。 20…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeumsm9706593.shtml"
-    },
-    {
-      "id": "ff57665410",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-20 16:49",
-      "title": "第三代秦PLUS EV上市：纯电续航505公里，9.69万起售",
-      "insight": "新浪科技讯 12月20日下午消息，比亚迪第三代秦PLUS EV上市，新车共有两个款型，纯电续航均…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumsm9700836.shtml"
-    },
-    {
-      "id": "ffb2e49275",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-20 16:43",
-      "title": "北京首个AI安全产业园开园，360集团提供技术支持",
-      "insight": "新浪科技讯 12月20日下午消息，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumsm9696668.shtml"
-    },
-    {
-      "id": "ffcea91338",
-      "source": "新浪财经",
-      "tag": "财经热点",
-      "time": "12-20 16:36",
-      "title": "广田集团控股股东拟增持1.33亿元-2.66亿元股份",
-      "insight": "12月20日，广田集团（002482）发布公告，控股股东特区建工集团计划在未来6个月内以集中竞价…",
-      "link": "https://finance.sina.com.cn/china/2026-12-20/doc-inkeumtw3577911.shtml"
-    },
-    {
-      "id": "fff9583ca6",
-      "source": "新浪科技",
-      "tag": "财经热点",
-      "time": "12-20 15:46",
-      "title": "尚界辟谣退出鸿蒙智行：确实是造谣",
-      "insight": "新浪科技讯 12月20日下午消息，近日，“尚界确认退出鸿蒙智行”相关消息引发关注。 今日，有网友…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8154390.shtml"
     }
   ],
-  "updateTime": "2026-12-21 00:37"
+  "updateTime": "2026-12-21 04:58"
 }
