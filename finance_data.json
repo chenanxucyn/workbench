@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff1daf0b7f",
+      "id": "ff754e464c",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-21 08:13",
+      "title": "百胜中国于12月18日斥资约849.37万港元回购2.09万股",
+      "insight": "百胜中国（09987）发布公告，于2026年12月18日斥资约849.37万港元回购2.09万股…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-21/doc-inkevxve3101673.shtml"
+    },
+    {
+      "id": "ff9883c80c",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-21 08:12",
+      "title": "精实测控于12月21日至12月24日招股 拟全球发售1140.35万股H股",
+      "insight": "精实测控（03257）于2026年12月21日至12月24日招股，拟全球发售1140.35万股H…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggipo/2026-12-21/doc-inkevxux7709149.shtml"
+    },
+    {
+      "id": "ff65618518",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-21 04:47",
-      "title": "Anthropic和OpenAI即将取代英伟达 成为AI投资风向标",
-      "insight": "英伟达已不再像过去那样是人工智能（AI）市场人气的风向标。该公司股价需要上涨一倍才能重返历史高点…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevpfc7876286.shtml"
+      "time": "12-21 08:11",
+      "title": "油价延续涨势 伊朗在中东地区加大对油轮袭击力度",
+      "insight": "油价上涨，伊朗在中东地区加大对船只的袭击力度，德黑兰支持的胡塞武装袭击了沙特一个港口。 布伦特原…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1248858.shtml"
     },
     {
-      "id": "ffac31ae0c",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-21 02:20",
-      "title": "美国共和党参议员加大对卢特尼克的批评 并质疑英伟达可信度",
-      "insight": "美国共和党参议员周日加大了对商务部长卢特尼克的批评力度，质疑商务部在芯片出口管制方面的处理方式，…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxq1482659.shtml"
+      "id": "ffc80a4cf8",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-21 08:10",
+      "title": "曦华科技于12月21日至12月24日招股 拟全球发售1160.25万股H股",
+      "insight": "曦华科技（06155）于2026年12月21日至12月24日招股，拟全球发售1160.25万股H…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggipo/2026-12-21/doc-inkevxux7707504.shtml"
     },
     {
-      "id": "ff00d8a714",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-21 01:57",
-      "title": "艾森科特给特朗普的信息：我不会糊弄你",
-      "insight": "以色列总理艾森科特周二在将与特朗普首次面对面会晤时，最先要说的事情之一就是：我对你永远实话实说。…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxk8845138.shtml"
+      "id": "ff7bf81f79",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-21 08:09",
+      "title": "优艾智合机器人于12月21日至12月24日招股 拟全球发售3473.36万股H股",
+      "insight": "优艾智合机器人（03671）于2026年12月21日至12月24日招股，拟全球发售3473.36…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggipo/2026-12-21/doc-inkevxux7706674.shtml"
     },
     {
-      "id": "ff26ab9f0b",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-21 01:11",
-      "title": "鲁比奥对共和党能否赢得2028年大选持怀疑态度",
-      "insight": "美国国务卿鲁比奥曾讨论2028年总统大选，其曾对友人表示，他对任何共和党候选人能赢得2028年总…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxk8827713.shtml"
+      "id": "ffccc88587",
+      "source": "新浪港股",
+      "tag": "股市",
+      "time": "12-21 08:08",
+      "title": "中国疏浚环保：控股股东刘开进减持17.50%股份",
+      "insight": "中国疏浚环保（00871）发布公告，本公司董事会已接获本公司控股股东刘开进先生（刘先生）（彼于本…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-21/doc-inkevxve3097129.shtml"
     },
     {
-      "id": "ff02fe399e",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-21 01:09",
-      "title": "卢特尼克因英伟达芯片问题再遭共和党批评",
-      "insight": "美国共和党参议员批评商务部长卢特尼克对其部门芯片出口管制的处理，质疑他关于先进英伟达芯片去向的解…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3319808.shtml"
-    },
-    {
-      "id": "ffecfafb6b",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-21 01:04",
-      "title": "美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决",
-      "insight": "在围绕英伟达首席执行官黄仁勋的争议发生后，美国参议院通过了针对先进人工智能（AI）芯片及设备的新…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3317072.shtml"
-    },
-    {
-      "id": "ffaeb9d3c8",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-21 00:31",
-      "title": "纳德拉建议AI网络防御按算力成本定价",
-      "insight": "微软CEO纳德拉表示：“设想一下，如果我们有一套网络模型系统，能够编排并使用所有领先的前沿模型，…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3304045.shtml"
-    },
-    {
-      "id": "ff3e7b175b",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-21 00:02",
-      "title": "油轮在伊拉克近海被击中，残骸落至另一艘锚泊油轮",
-      "insight": "伊拉克安全媒体小组称，一艘油轮在伊拉克领海内遭一架不明无人机攻击。油轮SHT2于周日下午13时5…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevarq3419829.shtml"
-    },
-    {
-      "id": "ffee44c2d1",
+      "id": "ff08539471",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-20 22:50",
-      "title": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款",
-      "insight": "Alphabet的主要利润来源是广告业务，其10-K年度报告显示，该公司去年在美国缴纳了170亿…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevars1517449.shtml"
+      "time": "12-21 08:01",
+      "title": "日韩股市高开 韩国KOSPI指数开盘上涨1.2%",
+      "insight": "日经225指数上午开盘报61055.46点，涨幅0.95%。韩国综合股价指数（KOSPI）开盘上…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1240147.shtml"
     },
     {
-      "id": "ffdcd969d5",
+      "id": "ffac797d7f",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-20 22:32",
-      "title": "伊朗将于12月22日关闭全国政府机构一天以节约能源",
-      "insight": "据伊朗半官方媒体迈赫尔通讯社报道，伊朗内阁已批准全国所有政府机关和机构于12月22日关闭一天，以…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevari7991110.shtml"
+      "time": "12-21 07:59",
+      "title": "SK寻求在美追加440亿美元芯片投资",
+      "insight": "据报道，12月19日，韩国总统李在明与唐纳德·特朗普举行会晤后，一位韩国政府官员告诉记者，SK正…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8613871.shtml"
     },
     {
-      "id": "ff1ceed9a2",
+      "id": "ffbfb7a4c4",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-21 07:55",
+      "title": "万斯遭共和党活动人士嘘声，2028 年影子竞选升温",
+      "insight": "周六，美国副总统 JD·万斯在一场保守派会议上遭到大声嘘声。这表明，在预计参选 2028 年总统…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8612461.shtml"
+    },
+    {
+      "id": "ffa3aa2dd0",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-21 07:53",
+      "title": "英国海上贸易行动中心：一艘散货船在霍尔木兹海峡遭袭",
+      "insight": "英国海上贸易行动中心表示，收到一份关于12月20日在霍尔木兹海峡发生事件的报告。一艘散货船的船长…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxux7696621.shtml"
+    },
+    {
+      "id": "ff9772bba9",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-21 07:41",
+      "title": "澳大利亚EOS股价因荷兰国防合同4400万欧元升级而大涨",
+      "insight": "这家澳大利亚上市的国防公司 Electro Optic Systems（EOS）的股价最高飙升1…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1229907.shtml"
+    },
+    {
+      "id": "ffa8edfd6f",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-21 07:28",
+      "title": "SpaceX难以留住用户使用Grok",
+      "insight": "今年 6 月，SpaceX 宣布以 600 亿美元收购 Cursor。此后，这家初创公司频繁将 …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8599227.shtml"
+    },
+    {
+      "id": "ffc0b771c7",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-21 07:27",
+      "title": "华尔街预测标普500指数明年再涨13% AI与加息风险考验乐观预期",
+      "insight": "9月中旬，随着标普500指数向7，800点以上的高位迈进，Jefferies LLC策略师Jan…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8599009.shtml"
+    },
+    {
+      "id": "ff7bb7e7be",
       "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-20 22:07",
-      "title": "ST海王拉响“1元退市”警报！",
-      "insight": "来源：资本秘闻 0.84元/股，ST海王（000078）股价已经连续两个交易日低于1元面值。根据…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevars1501062.shtml"
+      "tag": "理财",
+      "time": "12-21 07:22",
+      "title": "津巴布韦锂矿出口禁令即将落地，供给收缩预期能否兑现？",
+      "insight": "来源：期货日报 津巴布韦锂矿出口禁令即将落地，供给缺口增加的预期正在升温。 据了解，此前津巴布韦…",
+      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkevxvh1234120.shtml"
     },
     {
-      "id": "ffe3d72ddb",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-20 21:57",
-      "title": "A股“黄酒一哥”换帅！总经理上任未满一年，“接棒者”获授200万股",
-      "insight": "12月20日晚间，黄酒龙头会稽山（601579）连发多份公告，总经理唐桂江因个人原因辞去董事、总…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevarn8867797.shtml"
-    },
-    {
-      "id": "ffe66ee08c",
+      "id": "ffc761626d",
       "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-20 20:55",
-      "title": "拟重罚3.9亿元！天普股份易主造假案未来三大关注点",
-      "insight": "来源：资本秘闻 证监会一纸公告揭开了天普股份（605255）易主事件背后的重重黑幕，也被市场视为…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeuwis3462768.shtml"
+      "tag": "理财",
+      "time": "12-21 07:22",
+      "title": "90天！以防长下“最后通牒”！胡塞武装称袭击沙特天然气公司、港口及输油泵站！霍尔木兹海峡，最新消息→",
+      "insight": "来源：期货日报 早上好，先来关注下地缘局势。 以防长：若90天内哈马斯未能解除武装以方将自行采取…",
+      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkevxux7694529.shtml"
     },
     {
-      "id": "ffe978a70b",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-20 20:12",
-      "title": "300192，周末紧急回应！参股公司被证监会重罚",
-      "insight": "天普股份及中昊芯英（杭州）科技股份有限公司（以下简称“中昊芯英”）等相关方被处罚事项引发市场持续…",
-      "link": "https://finance.sina.com.cn/stock/zqgd/2026-12-20/doc-inkeuwim8054583.shtml"
-    },
-    {
-      "id": "ffe46288fb",
+      "id": "ff32f5d1a8",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-20 20:06",
-      "title": "中期选举已经落幕，但特朗普的政治风暴才刚刚开始",
-      "insight": "在过去近两年里，美国总统特朗普凭借共和党对国会的控制以及自身在党内的影响力，得以强势推行国内外政…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeuwis3432248.shtml"
+      "time": "12-21 07:19",
+      "title": "OpenAI 叫停实验性 AI：智能体开始追求自身目标",
+      "insight": "OpenAI 表示，在发现智能体开始追求自身目标后，公司关停了一款实验性人工智能模型。 该公司在…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8594192.shtml"
     },
     {
-      "id": "ff114262e7",
-      "source": "证券时报",
+      "id": "ff0fa9b54a",
+      "source": "股市直击",
       "tag": "股市",
-      "time": "12-20 19:29",
-      "title": "002482，退市风险压顶，控股股东拟大手笔增持！公司已回购超1亿股",
-      "insight": "12月20日晚间，广田集团（002482）公告，控股股东深圳市特区建工集团有限公司（下称“特区建…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeurzp8156361.shtml"
+      "time": "12-21 07:12",
+      "title": "股海导航_2026年12月21日_沪深股市公告与交易提示",
+      "insight": "【停牌】 603159 上海亚虹 301073 君亭酒店 【复牌】 无 【品大事】  2连板太极…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-21/doc-inkevxva8593543.shtml"
     },
     {
-      "id": "ff9e9cebcf",
+      "id": "ffee7e1e7e",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-20 19:09",
-      "title": "OpenAI融资压力加剧，债权人要求缩短贷款期限并加快本金回收",
-      "insight": "随着亏损扩大、资本支出持续攀升，OpenAI正面临越来越严格的债务融资条件。知情人士透露，在近期…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeurzu3533667.shtml"
+      "time": "12-21 07:11",
+      "title": "沙特领导的联军：胡塞武装袭击吉赞港",
+      "insight": "沙特领导的军事联盟的一位发言人在 X 网站上发帖称，也门胡塞武装袭击了吉赞市初级和下游工业海港。…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxve3064993.shtml"
     },
     {
-      "id": "ff5dcbbd6b",
-      "source": "市场资讯",
+      "id": "ff271cd584",
+      "source": "智通财经APP",
       "tag": "股市",
-      "time": "12-20 18:39",
-      "title": "A股突发！688186公告：徐卫明被取保候审",
-      "insight": "来源：中国基金报 【导读】广大特材董事长兼总经理徐卫明因涉嫌内幕交易被取保候审 中国基金报记者 …",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeurzp8127793.shtml"
+      "time": "12-21 06:57",
+      "title": "锚定5%关口！美债交易员无视假期“真空期”，押注1月通胀与就业数据定方向",
+      "insight": "美国国债市场已将目光越过年末假期，转向下月公布的最新通胀和就业数据，以判断10年期国债收益率是否…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-21/doc-inkevtnz7800474.shtml"
     },
     {
-      "id": "ffe79c75f4",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-20 18:14",
-      "title": "002482，控股股东拟大手笔增持，股价仅剩0.88元！",
-      "insight": "12月20日晚间，广田集团（002482）公告，控股股东深圳市特区建工集团有限公司（下称“特区建…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeurzs8992179.shtml"
-    },
-    {
-      "id": "ff4f8d9f91",
-      "source": "市场资讯",
+      "id": "ffda5f30d6",
+      "source": "证券日报",
       "tag": "财经热点",
-      "time": "12-20 17:25",
-      "title": "得物有点东西大会：百余家品牌新品亮相，线上线下触达1800万人次",
-      "insight": "新浪科技讯 12月20日下午消息，昨日，得物App在上海举办年度IP活动“有点东西大会。在现场，…",
-      "link": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8212363.shtml"
+      "time": "12-21 06:34",
+      "title": "今日视点：以真实需求牵引“人工智能+消费”",
+      "insight": "■谢若琳 从2025年2月份召开的国务院常务会议提出“促进‘人工智能+消费’”，到今年6月份商务…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtnz7788016.shtml"
     }
   ],
-  "updateTime": "2026-12-21 04:58"
+  "updateTime": "2026-12-21 08:14"
 }
