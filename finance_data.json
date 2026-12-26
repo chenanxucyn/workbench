@@ -1,6 +1,105 @@
 {
   "news": [
     {
+      "id": "ffac44b3b0",
+      "source": "21世纪经济报道",
+      "tag": "股市",
+      "time": "12-26 15:53",
+      "title": "唯特偶大股东及高管或“掐点”减持，套现近5亿元！昔日3倍牛股，收监管警示函",
+      "insight": "据上海证券报报道，近日，唯特偶（301319）收到深圳证监局出具的警示函。警示函称：经查，公司光…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-26/doc-inkfmykf5931376.shtml"
+    },
+    {
+      "id": "ff111eb59b",
+      "source": "观察者网",
+      "tag": "财经",
+      "time": "12-26 15:19",
+      "title": "娃哈哈宣布下沙基地将于12月28日复工复产：逾期未返岗按旷工处理",
+      "insight": "据界面新闻消息12月26日，记者获悉，杭州娃哈哈集团有限公司、杭州娃哈哈饮料有限公司等五家公司联…",
+      "link": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyki6489991.shtml"
+    },
+    {
+      "id": "ff44b47cac",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 14:51",
+      "title": "英伟达开源新AI智能体：代码生成可编辑三维场景",
+      "insight": "英伟达研究员宣布开源nano-code2video智能体，能够将代码转化为可编辑三维场景。 在拉…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmyiy6535906.shtml"
+    },
+    {
+      "id": "ff082be30d",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-26 14:24",
+      "title": "美军舰现身古巴近海，美官员：军事行动预案更新",
+      "insight": "12月24日，一艘邮轮上的人员拍到远征海上基地舰“赫舍尔·伍迪·威廉姆斯”号，该舰出现在古巴东端…",
+      "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfmuai6005823.shtml"
+    },
+    {
+      "id": "ffe2649d59",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-26 14:09",
+      "title": "欧洲圣诞前天然气库存告急 储量较五年均值低25%",
+      "insight": "气体基础设施欧洲（GIE）数据，欧洲地下储气库（UGS）天然气已抽出约44%，导致圣诞节前储量较…",
+      "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfmtzu0461556.shtml"
+    },
+    {
+      "id": "ff85fa1596",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-26 11:56",
+      "title": "印度央行就金价下跌征求黄金放贷机构纾困意见",
+      "insight": "知情人士称，印度央行正面向主营黄金贷款的大型非银行放贷机构征集意见，研讨可出台哪些监管举措，缓解…",
+      "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfmpum6056384.shtml"
+    },
+    {
+      "id": "ff33388baa",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 11:15",
+      "title": "安踏官宣：杰伦·布朗出任安踏篮球首席创新官",
+      "insight": "安踏宣布，签约NBA全明星、总决赛MVP球员杰伦·布朗，其将以安踏篮球首席创新官的全新身份，深度…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmpup6609597.shtml"
+    },
+    {
+      "id": "ff36ee569e",
+      "source": "新京报",
+      "tag": "财经热点",
+      "time": "12-26 11:01",
+      "title": "北京今年最后一期油车摇号出炉，近六成指标归“无车家庭”",
+      "insight": "新京报讯（记者裴剑飞）今天（12月26日）上午，北京配置今年最后一期普通小客车（油车）指标。根据…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmpup6609511.shtml"
+    },
+    {
+      "id": "ff32dbd46c",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-26 09:19",
+      "title": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元",
+      "insight": "来源：华尔街见闻 经历了13年来最惨烈的年度抛售后，华尔街仍然看好黄金，预计随着美国货币政策转向…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-26/doc-inkfminp6092466.shtml"
+    },
+    {
+      "id": "ffbac58999",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-26 09:14",
+      "title": "日本邮政银行称国际汇款系统遭入侵 客户数据泄露",
+      "insight": "日本邮政银行表示，其国际汇款系统发生安全漏洞，出现数据泄露，最多可能影响4.5万名客户。 该行确…",
+      "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfminr6665493.shtml"
+    },
+    {
+      "id": "ffbc70cc42",
+      "source": "证券时报",
+      "tag": "财经热点",
+      "time": "12-26 08:49",
+      "title": "经济大省，密集部署！",
+      "insight": "近期，广东、江苏、山东、浙江、四川、湖北、湖南、安徽、北京等经济大省相继召开会议，部署2027年…",
+      "link": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfminr6656732.shtml"
+    },
+    {
       "id": "ffc2d76a1a",
       "source": "证券日报",
       "tag": "财经热点",
@@ -80,106 +179,7 @@
       "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
       "insight": "转自：财联社财联社12月26日讯（编辑 赵昊）《Entrepreneur》杂志出版商Entrep…",
       "link": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqx6845791.shtml"
-    },
-    {
-      "id": "ff6610b639",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 01:19",
-      "title": "圣诞节美股债市全天休市，汇市清淡交投，下周一恢复交易",
-      "insight": "美东时间周五（12月25日），适逢圣诞节法定假期，美国股票市场与债券市场全天休市，全球金融市场进…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqh0681560.shtml"
-    },
-    {
-      "id": "ff282ad6a2",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 00:58",
-      "title": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制",
-      "insight": "意大利支付集团Nexi（NEXII.MI）在官方博客中披露，公司在12月10日发现的一起网络安全…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqx6833436.shtml"
-    },
-    {
-      "id": "ffef586738",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 00:49",
-      "title": "印度梅加拉亚邦一非法煤矿据报发生爆炸 造成5人死亡",
-      "insight": "印度报业托拉斯（PTI）周五援引一名未具名高级警官报道称，印度东北部梅加拉亚邦一座非法煤矿周四发…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfknhz6959911.shtml"
-    },
-    {
-      "id": "ffa39987bc",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 22:52",
-      "title": "Coinbase因存款处理程序漏洞遭利用，损失超过8000万美元",
-      "insight": "攻击者利用Coinbase存款处理系统中的漏洞，窃取了估计价值8000万美元的公司自有资金。 加…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhz6913243.shtml"
-    },
-    {
-      "id": "ffb4e2a20a",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 22:44",
-      "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标",
-      "insight": "据伊朗媒体报道，伊朗伊斯兰革命卫队发言人警告，若再次遭遇军事侵略，伊朗将打击敌方人工智能中心，作…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhx6328697.shtml"
-    },
-    {
-      "id": "ff6004686b",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 22:29",
-      "title": "报道：伊朗寻求摆脱对原油出口的依赖",
-      "insight": "据伊朗半官方媒体塔斯尼姆通讯社报道，伊朗伊斯兰革命卫队发言人Hossein Mohebbi表示，…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7044045.shtml"
-    },
-    {
-      "id": "ffaa52cf49",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 22:28",
-      "title": "华尔街投行：黄金在年末暴跌后，2027年有望回升",
-      "insight": "英国媒体对华尔街分析师的调查显示，在黄金遭遇 13 年来最大年度抛售之后，金价预计将于 2027…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7043934.shtml"
-    },
-    {
-      "id": "ff93f962d9",
-      "source": "21世纪经济报道",
-      "tag": "股市",
-      "time": "12-25 22:26",
-      "title": "商务部：美相关立法若实施，必将引发国际产供链的巨大震荡和混乱",
-      "insight": "#商务部回应美拟签署出口管制法案#【商务部：美相关立法若实施，必将引发国际产供链的巨大震荡和混乱…",
-      "link": "https://finance.sina.com.cn/stock/wbstock/2026-12-25/doc-inkfkfyz6453720.shtml"
-    },
-    {
-      "id": "ff9b142ee3",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 22:18",
-      "title": "OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明",
-      "insight": "OpenAI首席执行官萨姆·奥尔特曼持续呼吁美国联邦政府对人工智能行业实施更全面的监管。他在社交…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyn0858855.shtml"
-    },
-    {
-      "id": "ff959a7805",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 21:54",
-      "title": "伊朗革命卫队发言人：伊朗旨在摆脱对原油出口的依赖 目前经济占比已不足10%",
-      "insight": "伊朗伊斯兰革命卫队发言人侯赛因·穆赫比表示，伊朗旨在摆脱对原油出口的依赖，转而加强国内加工产业。…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7016071.shtml"
-    },
-    {
-      "id": "ff2ed3602a",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 21:54",
-      "title": "伊朗外长：美国军事存在为基础的波斯湾安全架构已被证明无效",
-      "insight": "伊朗外长阿拉格齐表示，以美国军事存在为基础的波斯湾安全架构已被证明无效，并导致更多威胁出现。 阿…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7015922.shtml"
     }
   ],
-  "updateTime": "2026-12-26 08:47"
+  "updateTime": "2026-12-26 17:17"
 }
