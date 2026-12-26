@@ -1,6 +1,42 @@
 {
   "news": [
     {
+      "id": "ff5aed8609",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 00:06",
+      "title": "美国空军十余架空中加油机飞抵佛罗里达州",
+      "insight": "航班追踪数据显示，美国空军十余架空中加油机于周五和周六飞往佛罗里达州。 五角大楼尚未公开解释这些…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6313282.shtml"
+    },
+    {
+      "id": "ff56e4e3b5",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 23:40",
+      "title": "智利矿业部长：英美资源集团尚不满足铜矿复产条件",
+      "insight": "智利矿业部长表示，即便当局已经解除因环境危机出台的灌溉与食品限制措施，英美资源集团仍远未达到铜矿…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfnrfz6352107.shtml"
+    },
+    {
+      "id": "ff65f849ae",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 19:05",
+      "title": "马斯克：我创办OpenAI只是当作副业",
+      "insight": "SpaceX和特斯拉首席执行官埃隆·马斯克为自己在人工智能（AI）领域的贡献进行了辩护。他列举了…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfnesf6483003.shtml"
+    },
+    {
+      "id": "ff93776161",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-26 17:42",
+      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+      "insight": "智通财经网 AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行（DB.U…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-26/doc-inkfnesc5856487.shtml"
+    },
+    {
       "id": "ffac44b3b0",
       "source": "21世纪经济报道",
       "tag": "股市",
@@ -143,43 +179,7 @@
       "title": "伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
       "insight": "伊朗伊斯兰革命卫队称，继此前两艘油轮触雷之后，又有两艘油轮在霍尔木兹海峡附近触雷，发生爆炸并起火…",
       "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwt6218014.shtml"
-    },
-    {
-      "id": "ffa8949214",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 05:00",
-      "title": "12月26日外盘头条：伊朗旨在摆脱对原油出口的依赖 OpenAI呼吁全面实施AI监管 华尔街看好2027黄金回升",
-      "insight": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、伊朗革命卫队：若遭袭将打击美国人工智能中心 …",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwn6812640.shtml"
-    },
-    {
-      "id": "ffc008088c",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 03:56",
-      "title": "Coinbase确认企业资金遭黑客攻击",
-      "insight": "Coinbase表示，周五早间因一笔存款处理漏洞遭到攻击，少量企业现金被盗。 Coinbase首…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwv6773332.shtml"
-    },
-    {
-      "id": "ffcc4883ea",
-      "source": "市场资讯",
-      "tag": "财经",
-      "time": "12-26 02:48",
-      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-      "insight": "转自：财联社财联社12月26日讯（编辑 李莹）SpaceX的大模型训练正在按下快进键。马斯克称，…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqh0726768.shtml"
-    },
-    {
-      "id": "ff7e225b26",
-      "source": "市场资讯",
-      "tag": "财经",
-      "time": "12-26 01:33",
-      "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
-      "insight": "转自：财联社财联社12月26日讯（编辑 赵昊）《Entrepreneur》杂志出版商Entrep…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqx6845791.shtml"
     }
   ],
-  "updateTime": "2026-12-26 17:17"
+  "updateTime": "2026-12-27 01:12"
 }
