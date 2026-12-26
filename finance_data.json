@@ -1,6 +1,87 @@
 {
   "news": [
     {
+      "id": "ffc2d76a1a",
+      "source": "证券日报",
+      "tag": "财经热点",
+      "time": "12-26 06:28",
+      "title": "2027年财政政策更加积极有效重点抓好十方面工作",
+      "insight": "本报讯（记者韩昱）据财政部消息，12月24日至25日，全国财政工作会议在北京召开。 会议强调，中…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcet6707819.shtml"
+    },
+    {
+      "id": "ff1afd7070",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 06:18",
+      "title": "12月26日隔夜要闻：美股圣诞休市 汇市清淡交投 伊朗寻求摆脱对原油出口的依赖",
+      "insight": "市场 圣诞节美股债市全天休市，汇市清淡交投，下周一恢复交易 宏观 报道：伊朗寻求摆脱对原油出口的…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmcek6742923.shtml"
+    },
+    {
+      "id": "ff9fd757dd",
+      "source": "澎湃新闻",
+      "tag": "财经热点",
+      "time": "12-26 05:35",
+      "title": "京冀首条跨省域地铁正式通车",
+      "insight": "12月26日首班车起，京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营。线路全长约7…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcer6100420.shtml"
+    },
+    {
+      "id": "ff0690454f",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 05:01",
+      "title": "伊拉克武装组织称周四袭击科威特",
+      "insight": "一份声明称，实力强劲的伊拉克武装组织 “真主党旅” 宣称对针对科威特的袭击负责。 该组织表示，袭…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwn6828172.shtml"
+    },
+    {
+      "id": "ffbbd732e2",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 05:01",
+      "title": "伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+      "insight": "伊朗伊斯兰革命卫队称，继此前两艘油轮触雷之后，又有两艘油轮在霍尔木兹海峡附近触雷，发生爆炸并起火…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwt6218014.shtml"
+    },
+    {
+      "id": "ffa8949214",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 05:00",
+      "title": "12月26日外盘头条：伊朗旨在摆脱对原油出口的依赖 OpenAI呼吁全面实施AI监管 华尔街看好2027黄金回升",
+      "insight": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、伊朗革命卫队：若遭袭将打击美国人工智能中心 …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwn6812640.shtml"
+    },
+    {
+      "id": "ffc008088c",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-26 03:56",
+      "title": "Coinbase确认企业资金遭黑客攻击",
+      "insight": "Coinbase表示，周五早间因一笔存款处理漏洞遭到攻击，少量企业现金被盗。 Coinbase首…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwv6773332.shtml"
+    },
+    {
+      "id": "ffcc4883ea",
+      "source": "市场资讯",
+      "tag": "财经",
+      "time": "12-26 02:48",
+      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+      "insight": "转自：财联社财联社12月26日讯（编辑 李莹）SpaceX的大模型训练正在按下快进键。马斯克称，…",
+      "link": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqh0726768.shtml"
+    },
+    {
+      "id": "ff7e225b26",
+      "source": "市场资讯",
+      "tag": "财经",
+      "time": "12-26 01:33",
+      "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
+      "insight": "转自：财联社财联社12月26日讯（编辑 赵昊）《Entrepreneur》杂志出版商Entrep…",
+      "link": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqx6845791.shtml"
+    },
+    {
       "id": "ff6610b639",
       "source": "环球市场播报",
       "tag": "美股",
@@ -98,88 +179,7 @@
       "title": "伊朗外长：美国军事存在为基础的波斯湾安全架构已被证明无效",
       "insight": "伊朗外长阿拉格齐表示，以美国军事存在为基础的波斯湾安全架构已被证明无效，并导致更多威胁出现。 阿…",
       "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7015922.shtml"
-    },
-    {
-      "id": "ff4c39ab56",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-25 21:30",
-      "title": "万辰集团信披违规，董秘被罚100万",
-      "insight": "万辰集团信披违规，董秘被罚100万 | 董秘沙龙 来源|时代商业研究院 作者|特约研究员李歆曈、…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfkfyu7034562.shtml"
-    },
-    {
-      "id": "ff2a7d02ee",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 21:01",
-      "title": "伊朗将澳大利亚海军列为“恐怖组织”",
-      "insight": "伊朗外交部表示，为回应澳大利亚将伊朗伊斯兰革命卫队（IRGC）列为国家支持的恐怖主义实体，伊朗已…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyn0810171.shtml"
-    },
-    {
-      "id": "ff95f01ec1",
-      "source": "证券时报",
-      "tag": "股市",
-      "time": "12-25 20:54",
-      "title": "斥资5亿元！长鑫科技首次回购公司股份",
-      "insight": "长鑫科技（688825）首次回购股份。 12月25日晚间，长鑫科技公告称，公司于当日通过集中竞价…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfkfyn0809951.shtml"
-    },
-    {
-      "id": "ff6c76ae93",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 20:41",
-      "title": "受制裁的俄罗斯银行巨头Sberbank向所有客户开放比特币交易",
-      "insight": "俄罗斯最大的银行Sberbank已将比特币交易功能整合进日常银行应用程序。在经过为期三周的分阶段…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc6972466.shtml"
-    },
-    {
-      "id": "ffb4bb8d20",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 20:35",
-      "title": "Ripple提前推进XRP量子安全升级",
-      "insight": "Ripple与XRP Ledger基金会正在加快保护账本免受量子计算机攻击的计划，目标是在202…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6388056.shtml"
-    },
-    {
-      "id": "fff511ad0f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-25 20:32",
-      "title": "Meta每年斥资超1亿美元购买新闻内容授权，用于AI产品",
-      "insight": "一家出版商的新闻报道对于一家AI公司究竟价值几何？一份最新的法庭文件罕见地揭示了这一问题的答案。…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6386415.shtml"
-    },
-    {
-      "id": "ffa358db27",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-25 20:00",
-      "title": "寒冬加码新分子：凯莱英的产能卡位战",
-      "insight": "来源：投资者网-思维财经 【医药视界 】直击大健康行业动态与药企财报，一线政策解读，迅速看懂医药…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7087912.shtml"
-    },
-    {
-      "id": "ff8b3ec180",
-      "source": "新浪财经",
-      "tag": "财经热点",
-      "time": "12-25 19:57",
-      "title": "华普微IPO状态变更为注册生效",
-      "insight": "（来源：财菁在线） 根据深交所最新披露的信息，2026年12月25日，深圳市华普微电子股份有限公…",
-      "link": "https://finance.sina.com.cn/cj/article/2026-12-25/doc-inkfkfzc6961812.shtml"
-    },
-    {
-      "id": "ff9d04a675",
-      "source": "新浪财经",
-      "tag": "财经热点",
-      "time": "12-25 19:48",
-      "title": "云眼视界IPO状态变更为终止",
-      "insight": "（来源：财菁在线） 根据北交所最新披露的信息，2026年12月25日，江西云眼视界科技股份有限公…",
-      "link": "https://finance.sina.com.cn/cj/article/2026-12-25/doc-inkfkfyu6960688.shtml"
     }
   ],
-  "updateTime": "2026-12-26 02:10"
+  "updateTime": "2026-12-26 08:47"
 }
