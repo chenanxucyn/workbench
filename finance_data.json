@@ -1,6 +1,132 @@
 {
   "news": [
     {
+      "id": "ff207e728e",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-27 11:35",
+      "title": "韩国央行公布明年政策路线图 删除“可能继续加息”表述",
+      "insight": "韩国央行表示，将依据通胀、经济增长和金融稳定情况确定明年利率走向，同时删除了有关可能进一步加息的…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwzp0817109.shtml"
+    },
+    {
+      "id": "fff2d5fdf4",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-27 10:56",
+      "title": "两党议员警告特朗普：对古巴采取军事行动或违宪",
+      "insight": "美国两党国会议员纷纷提醒特朗普政府，不要针对古巴实施潜在军事行动，称未经国会批准采取这类行动可能…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpstp5995711.shtml"
+    },
+    {
+      "id": "ffec2d0d40",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-27 09:25",
+      "title": "2026全球股市盘点：赛道风口不再稳赚 多只明星股大起大落",
+      "insight": "假设一名投资者在美国股市今年首个交易日，也就是1月2日，分别拿出100万韩元买入莫德纳与英伟达股…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9879800.shtml"
+    },
+    {
+      "id": "ffd2afa636",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-27 09:00",
+      "title": "马斯克发文回忆与任宇翔做室友 任宇翔：当时一路自驾横穿美国 无话不谈",
+      "insight": "25日，埃隆·马斯克转发一条有关中国室友任宇翔采访的推文。采访中，任宇翔谈及马斯克在1995年的…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9860543.shtml"
+    },
+    {
+      "id": "ffc4530b96",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-27 08:27",
+      "title": "韩股2026年盘点：上半年暴涨下半年暴跌 年内涨幅几乎回吐殆尽",
+      "insight": "韩国股市今年经历前所未有的大幅波动，上半年接连创下涨幅纪录，下半年却急转直下。 韩国综合股价指数…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpnkx9971710.shtml"
+    },
+    {
+      "id": "ff9d843bc6",
+      "source": "智通财经APP",
+      "tag": "股市",
+      "time": "12-27 08:26",
+      "title": "Coinbase圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
+      "insight": "加密货币交易所Coinbase（COIN.US）遭黑客攻击，攻击者利用一处存款处理漏洞窃取公司现…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-27/doc-inkfpnmh6151429.shtml"
+    },
+    {
+      "id": "ff173409fc",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-27 07:45",
+      "title": "SK海力士完成HBM4E研发并启动量产 能效提升幅度超20%",
+      "insight": "SK海力士今日宣布，面向人工智能的下一代超高性能DRAM产品HBM4E已完成研发，正式启动量产。…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpnmr6025005.shtml"
+    },
+    {
+      "id": "fffb404db4",
+      "source": "央视",
+      "tag": "财经热点",
+      "time": "12-27 06:26",
+      "title": "稳增长 创新高！一组数据看2026中国向上的轨迹",
+      "insight": "转自：央视新闻 本周 多领域发布最新数据 2026粮食丰产托稳民生 2000亿件快递串起城乡烟火…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpnkx9905823.shtml"
+    },
+    {
+      "id": "ff81e3e4c5",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 06:23",
+      "title": "贝鲁特机场道路冲突持续 黎军方警告将军事干预",
+      "insight": "黎巴嫩军方已要求真主党在两小时内重新开放通往贝鲁特国际机场的道路，否则将面临军事干预。此前有报道…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfphca0029027.shtml"
+    },
+    {
+      "id": "ffac25a15f",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 06:11",
+      "title": "美方加码对古施压 沃尔兹称古巴政权根基不稳",
+      "insight": "美国候任白宫新闻秘书沃尔兹称古巴政权根基不稳、处境孤立。美国正在该地区增派军力，部分共和党议员警…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfphck6203235.shtml"
+    },
+    {
+      "id": "ffbdf21f6e",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 05:57",
+      "title": "纽约州民主党参议员被指八年拒付房租，遭房东起诉索赔5.6万美元",
+      "insight": "美国纽约州民主党参议员科德尔·克利尔被指8年未付房租，并因此被起诉，涉案金额为5.6万美元。克利…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfphck6196174.shtml"
+    },
+    {
+      "id": "fffb0e79f7",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 05:47",
+      "title": "Coinbase遭黑客窃取企业资金 称用户资产未受影响",
+      "insight": "Coinbase首席安全官杰夫·伦格霍弗称，该加密货币交易所遭到黑客攻击，攻击者利用一笔存款处理…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfphcr5521868.shtml"
+    },
+    {
+      "id": "ffa1f8f99c",
+      "source": "央视",
+      "tag": "财经热点",
+      "time": "12-27 05:10",
+      "title": "德国2026年工业产出预计连续第五年下降",
+      "insight": "转自：央视新闻 △资料图 据德国工业联合会预测，2026年德国工业产出将下降1.5%，为连续第五…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfphct6094543.shtml"
+    },
+    {
+      "id": "ff80d7bfe8",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 01:12",
+      "title": "美军大批空中加油机调往佛罗里达",
+      "insight": "自昨晚以来，已有超过二十多架飞机飞往佛罗里达州，其中许多可在航班追踪网站上看到，主要集中在四类调…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6346346.shtml"
+    },
+    {
       "id": "ff5aed8609",
       "source": "环球市场播报",
       "tag": "财经热点",
@@ -19,6 +145,24 @@
       "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfnrfz6352107.shtml"
     },
     {
+      "id": "ff56e4e3b5",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-26 23:38",
+      "title": "智利矿业部长：英美资源集团尚不满足铜矿复产条件",
+      "insight": "智利矿业部长丹尼尔·马斯表示，英美资源集团距离获准重启当地一座铜矿还有很大差距。该企业必须遵守矿…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfnrfx5770931.shtml"
+    },
+    {
+      "id": "ff1fd9de81",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-26 22:58",
+      "title": "罗杰斯遭遇网络安全事件，部分客户信息疑似泄露",
+      "insight": "罗杰斯公司发言人称，确认发生网络安全事件，第三方可能获取了客户姓名、联系方式及其他数据。 该公司…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfnrfk0236735.shtml"
+    },
+    {
       "id": "ff65f849ae",
       "source": "环球市场播报",
       "tag": "美股",
@@ -35,151 +179,7 @@
       "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
       "insight": "智通财经网 AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行（DB.U…",
       "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-26/doc-inkfnesc5856487.shtml"
-    },
-    {
-      "id": "ffac44b3b0",
-      "source": "21世纪经济报道",
-      "tag": "股市",
-      "time": "12-26 15:53",
-      "title": "唯特偶大股东及高管或“掐点”减持，套现近5亿元！昔日3倍牛股，收监管警示函",
-      "insight": "据上海证券报报道，近日，唯特偶（301319）收到深圳证监局出具的警示函。警示函称：经查，公司光…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-26/doc-inkfmykf5931376.shtml"
-    },
-    {
-      "id": "ff111eb59b",
-      "source": "观察者网",
-      "tag": "财经",
-      "time": "12-26 15:19",
-      "title": "娃哈哈宣布下沙基地将于12月28日复工复产：逾期未返岗按旷工处理",
-      "insight": "据界面新闻消息12月26日，记者获悉，杭州娃哈哈集团有限公司、杭州娃哈哈饮料有限公司等五家公司联…",
-      "link": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyki6489991.shtml"
-    },
-    {
-      "id": "ff44b47cac",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 14:51",
-      "title": "英伟达开源新AI智能体：代码生成可编辑三维场景",
-      "insight": "英伟达研究员宣布开源nano-code2video智能体，能够将代码转化为可编辑三维场景。 在拉…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmyiy6535906.shtml"
-    },
-    {
-      "id": "ff082be30d",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-26 14:24",
-      "title": "美军舰现身古巴近海，美官员：军事行动预案更新",
-      "insight": "12月24日，一艘邮轮上的人员拍到远征海上基地舰“赫舍尔·伍迪·威廉姆斯”号，该舰出现在古巴东端…",
-      "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfmuai6005823.shtml"
-    },
-    {
-      "id": "ffe2649d59",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-26 14:09",
-      "title": "欧洲圣诞前天然气库存告急 储量较五年均值低25%",
-      "insight": "气体基础设施欧洲（GIE）数据，欧洲地下储气库（UGS）天然气已抽出约44%，导致圣诞节前储量较…",
-      "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfmtzu0461556.shtml"
-    },
-    {
-      "id": "ff85fa1596",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-26 11:56",
-      "title": "印度央行就金价下跌征求黄金放贷机构纾困意见",
-      "insight": "知情人士称，印度央行正面向主营黄金贷款的大型非银行放贷机构征集意见，研讨可出台哪些监管举措，缓解…",
-      "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfmpum6056384.shtml"
-    },
-    {
-      "id": "ff33388baa",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 11:15",
-      "title": "安踏官宣：杰伦·布朗出任安踏篮球首席创新官",
-      "insight": "安踏宣布，签约NBA全明星、总决赛MVP球员杰伦·布朗，其将以安踏篮球首席创新官的全新身份，深度…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmpup6609597.shtml"
-    },
-    {
-      "id": "ff36ee569e",
-      "source": "新京报",
-      "tag": "财经热点",
-      "time": "12-26 11:01",
-      "title": "北京今年最后一期油车摇号出炉，近六成指标归“无车家庭”",
-      "insight": "新京报讯（记者裴剑飞）今天（12月26日）上午，北京配置今年最后一期普通小客车（油车）指标。根据…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmpup6609511.shtml"
-    },
-    {
-      "id": "ff32dbd46c",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-26 09:19",
-      "title": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元",
-      "insight": "来源：华尔街见闻 经历了13年来最惨烈的年度抛售后，华尔街仍然看好黄金，预计随着美国货币政策转向…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-26/doc-inkfminp6092466.shtml"
-    },
-    {
-      "id": "ffbac58999",
-      "source": "环球市场播报",
-      "tag": "财经热点",
-      "time": "12-26 09:14",
-      "title": "日本邮政银行称国际汇款系统遭入侵 客户数据泄露",
-      "insight": "日本邮政银行表示，其国际汇款系统发生安全漏洞，出现数据泄露，最多可能影响4.5万名客户。 该行确…",
-      "link": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfminr6665493.shtml"
-    },
-    {
-      "id": "ffbc70cc42",
-      "source": "证券时报",
-      "tag": "财经热点",
-      "time": "12-26 08:49",
-      "title": "经济大省，密集部署！",
-      "insight": "近期，广东、江苏、山东、浙江、四川、湖北、湖南、安徽、北京等经济大省相继召开会议，部署2027年…",
-      "link": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfminr6656732.shtml"
-    },
-    {
-      "id": "ffc2d76a1a",
-      "source": "证券日报",
-      "tag": "财经热点",
-      "time": "12-26 06:28",
-      "title": "2027年财政政策更加积极有效重点抓好十方面工作",
-      "insight": "本报讯（记者韩昱）据财政部消息，12月24日至25日，全国财政工作会议在北京召开。 会议强调，中…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcet6707819.shtml"
-    },
-    {
-      "id": "ff1afd7070",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 06:18",
-      "title": "12月26日隔夜要闻：美股圣诞休市 汇市清淡交投 伊朗寻求摆脱对原油出口的依赖",
-      "insight": "市场 圣诞节美股债市全天休市，汇市清淡交投，下周一恢复交易 宏观 报道：伊朗寻求摆脱对原油出口的…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmcek6742923.shtml"
-    },
-    {
-      "id": "ff9fd757dd",
-      "source": "澎湃新闻",
-      "tag": "财经热点",
-      "time": "12-26 05:35",
-      "title": "京冀首条跨省域地铁正式通车",
-      "insight": "12月26日首班车起，京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营。线路全长约7…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcer6100420.shtml"
-    },
-    {
-      "id": "ff0690454f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 05:01",
-      "title": "伊拉克武装组织称周四袭击科威特",
-      "insight": "一份声明称，实力强劲的伊拉克武装组织 “真主党旅” 宣称对针对科威特的袭击负责。 该组织表示，袭…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwn6828172.shtml"
-    },
-    {
-      "id": "ffbbd732e2",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-26 05:01",
-      "title": "伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
-      "insight": "伊朗伊斯兰革命卫队称，继此前两艘油轮触雷之后，又有两艘油轮在霍尔木兹海峡附近触雷，发生爆炸并起火…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwt6218014.shtml"
     }
   ],
-  "updateTime": "2026-12-27 05:16"
+  "updateTime": "2026-12-27 11:47"
 }
