@@ -1,6 +1,132 @@
 {
   "news": [
     {
+      "id": "ffb2aeb39e",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-28 02:09",
+      "title": "以色列媒体爆料：万斯与贝森特向伊朗发送密信",
+      "insight": "以色列媒体报道，大约两周前，美国副总统万斯和财长贝森特向伊朗发送了一份秘密书面信息，提议“在数日…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreux0503395.shtml"
+    },
+    {
+      "id": "ff6d73074c",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-28 02:04",
+      "title": "沃达丰：数字业务遭遇网络攻击，部分客户有限信息遭访问",
+      "insight": "英国移动通信巨头沃达丰表示，公司数字业务遭到网络攻击。部分客户的少量信息被获取，已于周日通过邮件…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreut4933445.shtml"
+    },
+    {
+      "id": "ff560574f9",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-28 01:21",
+      "title": "特朗普宣布计划禁止从美国向索马里汇款",
+      "insight": "美国总统特朗普表示，他已指示政府禁止从美国向索马里汇款，理由是福利欺诈和国家安全问题。 特朗普声…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreun5670685.shtml"
+    },
+    {
+      "id": "fffe10ce92",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-28 00:09",
+      "title": "纳德拉主张限制智能体的系统访问权限",
+      "insight": "微软CEO纳德拉提出，应当将AI智能体视作内部安全风险，因为任何能力足够强、接入重要系统的主体，…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfqynv5020883.shtml"
+    },
+    {
+      "id": "ffce6ea0ea",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 23:33",
+      "title": "共和党参议员施密特主张对古巴实施制裁 而非战争",
+      "insight": "美国共和党参议员埃里克·施密特表示，美国对古巴施加的经济压力已经见效，降低了特朗普采取军事行动的…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfqynx5590068.shtml"
+    },
+    {
+      "id": "ff78641e81",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 23:25",
+      "title": "也门武装称已对胡塞发动千余次打击，消灭五百余名人员",
+      "insight": "也门武装部队表示，已对胡塞武装民兵实施1023次打击，其中包括161次空袭。在最新打击中已清除5…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfqynq5752865.shtml"
+    },
+    {
+      "id": "ffdab4f6c7",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 23:21",
+      "title": "多国海事安全报告：霍尔木兹海峡商船遇袭为抛射物打击，并非水雷",
+      "insight": "一份多国海事安全报告周日称，关于霍尔木兹海峡商船遭袭的官方通报持续显示，袭击来自抛射物，而非水雷…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfqynq5751467.shtml"
+    },
+    {
+      "id": "ffc0e05254",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-27 23:21",
+      "title": "高盛：日本网络安全需求旺盛，大规模预算扩张预计2028财年落地",
+      "insight": "日本网络安全需求旺盛，11家相关企业2026年7至9月合计销售额同比增长16%，至1698亿日元…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfqynq5751051.shtml"
+    },
+    {
+      "id": "ffc4387e36",
+      "source": "每日经济新闻",
+      "tag": "股市",
+      "time": "12-27 22:45",
+      "title": "“毛戈平”续签毛戈平肖像权，许可费一年不超1000万元",
+      "insight": "你知道毛戈平这几个字对于毛戈平化妆品股份有限公司意味着什么吗？ 近日，毛戈平化妆品股份有限公司的…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqynq5740740.shtml"
+    },
+    {
+      "id": "ff9da4b7cd",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-27 22:30",
+      "title": "伊朗原子能组织主席：伊朗核活动“比以往更强劲”",
+      "insight": "伊朗原子能组织主席埃斯拉米表示，尽管美国主导了军事打击，该国的核活动仍在加速。 埃斯拉米说：“毫…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqynq5730511.shtml"
+    },
+    {
+      "id": "ff97a5ab5b",
+      "source": "上海证券报",
+      "tag": "财经",
+      "time": "12-27 22:19",
+      "title": "000937及股东、时任高管领罚单",
+      "insight": "冀中能源（000937）12月27日晚间公告称，公司、公司股东峰峰集团及相关当事人于12月27日…",
+      "link": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqufc0673918.shtml"
+    },
+    {
+      "id": "ff15b12018",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-27 21:14",
+      "title": "李在明敦促韩国央行工会支持总部搬迁方案",
+      "insight": "面对韩国央行工会的反对，韩国总统李在明周日敦促韩国银行（BOK，韩国央行）工会，支持政府的央行总…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfquez5657721.shtml"
+    },
+    {
+      "id": "ff1d104df6",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-27 20:43",
+      "title": "遭立案却未同步提示易主可能终止风险，丰原药业被指涉嫌信披违规",
+      "insight": "来源：资本秘闻 在控制权变更事项推进的关键阶段，丰原药业（000153）突遭立案调查。而北京商报…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqufc0627474.shtml"
+    },
+    {
+      "id": "ffd8d1e5f7",
+      "source": "新浪财经",
+      "tag": "财经热点",
+      "time": "12-27 20:40",
+      "title": "一图有数 | “史上最强”厄尔尼诺影响有多大？",
+      "insight": "制作：陈泉伊 岳小乔 余秋雨 李林枘（人民日报客户端原创新闻作品）",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfques5811712.shtml"
+    },
+    {
       "id": "ffd3e566fc",
       "source": "市场资讯",
       "tag": "股市",
@@ -28,6 +154,24 @@
       "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquex5043343.shtml"
     },
     {
+      "id": "ffc92692ba",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "12-27 19:57",
+      "title": "首日暴涨195%、两天回撤近30%：一只材料新股的国产替代“期权”如何兑现",
+      "insight": "来源：华夏时报 华夏时报记者 黄海婷 胡梦然 深圳报道 上市首日盘中一度冲至约92亿元，两天后总…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquez5688698.shtml"
+    },
+    {
+      "id": "ff1ddd5a82",
+      "source": "市场资讯",
+      "tag": "财经热点",
+      "time": "12-27 19:57",
+      "title": "26万股民揪心！连续三日跌停，002607提示退市风险",
+      "insight": "来源：华夏时报 12月27日，中公教育（SZ002607，股价1.02元）披露《中公教育科技股份…",
+      "link": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfques5816462.shtml"
+    },
+    {
       "id": "ff47df317d",
       "source": "市场资讯",
       "tag": "股市",
@@ -35,151 +179,7 @@
       "title": "股价跌停后，造纸龙头获近16亿债务豁免！",
       "insight": "来源：资本秘闻 12月25日跌停收盘的ST晨鸣（000488），于12月27日晚间披露公告称，公…",
       "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpwz5133912.shtml"
-    },
-    {
-      "id": "ff8798438e",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-27 18:42",
-      "title": "拟被罚300万！百亿A股龙头收“预罚单”！",
-      "insight": "来源：资本秘闻 12月27日晚间，冀中能源（000937）披露公告称，公司、股东峰峰集团及相关当…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpxc5713422.shtml"
-    },
-    {
-      "id": "ff1b760ec3",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 18:02",
-      "title": "伊朗称涉嫌走私原油油轮在霍尔木兹海峡触雷",
-      "insight": "报道援引伊朗伊斯兰革命卫队海军声明称，伊朗方面表示，两艘被指进行船对船原油走私的违规油轮，周日在…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqpwu5830960.shtml"
-    },
-    {
-      "id": "ffd1241691",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-27 17:10",
-      "title": "账上躺现金82亿，仍发债募资45亿，景旺电子在赌什么？",
-      "insight": "来源：尺度商业 文 | 杨万里 编辑 | 刘振涛 近三年分红不到18亿元，账上还趴着82.62亿…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpxc5687528.shtml"
-    },
-    {
-      "id": "ffd2157428",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-27 17:10",
-      "title": "雪榕生物表决权委托纠纷：一场本不该发生的契约之争",
-      "insight": "来源：尺度商业 2026年11月19日，雪榕生物披露《关于控股股东涉及诉讼的公告》，一则并不复杂…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpwu5827359.shtml"
-    },
-    {
-      "id": "ffa9109dfd",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-27 17:00",
-      "title": "何享健给28亿元美的股票“调岗”",
-      "insight": "来源 | 野马财经 28.4亿“左手倒右手” 作者 | 贾紫聪 编辑 | 武丽娟 股票也能“调岗…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqiqw5933610.shtml"
-    },
-    {
-      "id": "ff35ad9d98",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-27 17:00",
-      "title": "11.5亿后又掏30亿，“云南前首富”见龙在田？",
-      "insight": "来源 | 野马财经 恩捷股份动作频频 作者 | 伍玥编辑 | 高岩 锂电隔膜行业熬过两年低谷后，…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqiri0749752.shtml"
-    },
-    {
-      "id": "fff651375a",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 15:52",
-      "title": "三星发生数据泄露，员工信息外泄",
-      "insight": "周日有报道称，三星电子发生数据泄露，超过 1600 条记录外泄，包含员工手机号等个人信息。 报道…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqiri0709242.shtml"
-    },
-    {
-      "id": "ff9c040489",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 15:03",
-      "title": "以军发动打击前要求黎巴嫩贝卡地区一个区域的居民撤离",
-      "insight": "以色列国防军要求黎巴嫩贝卡地区Nabi Chit镇的居民撤离一栋建筑物及其周边地区，称即将在当地…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqcif5279438.shtml"
-    },
-    {
-      "id": "fff0352127",
-      "source": "市场资讯",
-      "tag": "股市",
-      "time": "12-27 15:00",
-      "title": "先声药业：董事长配合调查、配偶代行职责，治理衔接与增长失衡待解",
-      "insight": "来源：证券之星 上周五12月18日晚间，先声药业（02096.HK）公告，董事长兼首席执行官任晋…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqirf5784777.shtml"
-    },
-    {
-      "id": "fff2a8994f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 14:30",
-      "title": "韩国延世大学称遭黑客攻击 银行账户等个人信息泄露",
-      "insight": "韩国延世大学表示，已请求首尔警方调查一起数据泄露事件，泄露的信息包括居民登记号码、银行账户号码和…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqcif5261807.shtml"
-    },
-    {
-      "id": "fffa7f583f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 13:52",
-      "title": "韩国央行年度声明删除有关利率走向的表述",
-      "insight": "韩国央行表示，将根据通胀、经济增长和金融稳定情况决定明年的利率路径，同时删除了有关可能进一步加息…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqcii5822886.shtml"
-    },
-    {
-      "id": "ff8e2affbc",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 13:48",
-      "title": "Coinbase遭黑客攻击 “少量”公司资金被盗",
-      "insight": "Coinbase Global Inc．一位高管表示，黑客利用存款处理漏洞，从该公司盗取了资金。…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqchy5944832.shtml"
-    },
-    {
-      "id": "ff1376913a",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 13:26",
-      "title": "三星会长李在镕将举行新年CEO晚宴 研讨AI、机器人等业务方向",
-      "insight": "据业界12月27日消息，三星电子会长李在镕将与三星集团旗下所有子公司首席执行官举行新年首场晚宴，…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqcif5230477.shtml"
-    },
-    {
-      "id": "ff5429448f",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 13:08",
-      "title": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡",
-      "insight": "黎巴嫩真主党证实，其军事指挥官Mohammed Ali Sharaf在以色列对首都贝鲁特以南黎巴…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwza6055047.shtml"
-    },
-    {
-      "id": "ff97b21b1b",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 12:46",
-      "title": "圣诞节停火两天后 俄罗斯恢复对乌克兰发动袭击",
-      "insight": "乌克兰总理谢尔盖·科列茨基表示，在美国总统唐纳德·特朗普斡旋促成的圣诞节停火持续两天后，俄罗斯恢…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwzp0857646.shtml"
-    },
-    {
-      "id": "ff6c74d133",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "12-27 12:32",
-      "title": "美军征兵人数回升 明年春季或面临资金缺口",
-      "insight": "知情现任及前任官员透露，五角大楼难以控制征兵规模上升带来的人力成本激增问题；叠加伊朗战事持续，国…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwzm5912854.shtml"
     }
   ],
-  "updateTime": "2026-12-27 20:28"
+  "updateTime": "2026-12-28 03:21"
 }
