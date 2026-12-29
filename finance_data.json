@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff3393c6ba",
+      "id": "ffac03b39b",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 22:20",
-      "title": "美国10月标普Cotality凯斯-席勒20城房价指数同比上涨2.45% 高于预估",
-      "insight": "标普Cotality凯斯-席勒数据显示，美国10月房价同比上涨2.45%，高于市场预期中值的2.…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1115314.shtml"
+      "time": "12-30 05:21",
+      "title": "12月30日热门中概股多数下跌 阿里拼多多跌超1% 京东百度跌超2% B站跌超5%",
+      "insight": "12月30日热门中概股多数下跌，纳斯达克中国金龙指数（HXC）收跌3.78%。 上涨个股（按市值…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1475863.shtml"
     },
     {
-      "id": "ffb1c8b3c7",
-      "source": "21世纪经济报道",
+      "id": "ff8204ab99",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-30 05:18",
+      "title": "原油：油价在假期清淡交投中跌破90美元 霍尔木兹海峡局势成焦点",
+      "insight": "油价跌破每桶90美元，霍尔木兹海峡持续发生船只遇袭事件，但经由这一水道的能源运输仍保持强劲。 周…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqu0893789.shtml"
+    },
+    {
+      "id": "ffe1013af7",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-30 05:11",
+      "title": "12月30日收盘：美股三大指数二连跌 科技股走低 长期美债收益率攀升",
+      "insight": "美国股市周二下跌，长期美债收益率走高，投资者准备迎接2026年最后一个交易周。 标普500指数下…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1471351.shtml"
+    },
+    {
+      "id": "ff90756424",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-30 05:06",
+      "title": "美国空袭古巴在联合国遭广泛批评 特朗普进一步陷入孤立",
+      "insight": "在联合国安理会为讨论特朗普对古巴发动的军事打击而召开的紧急会议上，31个发言国家中支持美国的寥寥…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqs5262610.shtml"
+    },
+    {
+      "id": "ff969a55ec",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-30 05:04",
+      "title": "美国债市：美债收窄跌幅 市场对招标需求疲软反应平淡",
+      "insight": "美国国债收窄跌幅，此前在没有明确催化因素的情况下，国债收益率升至数周以来最高水平。市场基本未受到…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1468701.shtml"
+    },
+    {
+      "id": "ff01e49be1",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-30 03:22",
+      "title": "FBI正在调查谷歌遭受的网络攻击",
+      "insight": "一名黑客窃取了 Gemini 4 Carbon 模型的代码，该模型在网络安全、代码编写、科学推理…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvxhw0984277.shtml"
+    },
+    {
+      "id": "ff9793faa5",
+      "source": "环球市场播报",
       "tag": "财经热点",
-      "time": "12-29 22:06",
-      "title": "3家A股公司，提示退市风险",
-      "insight": "据21财经雷达，12月29日晚，三家A股公司均提示股票可能被终止上市。其中，兴源环境、永泰能源均…",
-      "link": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkfvnsw9641612.shtml"
+      "time": "12-30 02:33",
+      "title": "Waymo无人出租车获得宾夕法尼亚州运营许可",
+      "insight": "Alphabet旗下Waymo无人出租车抢在特斯拉、Zoox之前获得宾夕法尼亚州运营许可该许可为…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyy1097392.shtml"
     },
     {
-      "id": "ffb620b221",
+      "id": "ff03001097",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 22:02",
-      "title": "倒车影像系统存在软件缺陷，日产在美国召回近20万辆汽车",
-      "insight": "美国国家公路交通安全管理局（NHTSA）公布的召回文件显示，日产汽车将在美国召回196，617辆…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhme1235383.shtml"
+      "time": "12-30 02:25",
+      "title": "谷歌称黑客窃取了两款Gemini模型代码，正与FBI合作追查攻击者",
+      "insight": "谷歌表示，不明身份的攻击者上周窃取了其两款Gemini人工智能模型的代码副本。这是头部科技公司中…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5468756.shtml"
     },
     {
-      "id": "ff31b0370b",
-      "source": "上海证券报",
-      "tag": "股市",
-      "time": "12-29 21:42",
-      "title": "拯救华谊兄弟！黎瑞刚找来三位帮手",
-      "insight": "在股价跌至0.89元/股之际，ST华谊（300027，原“华谊兄弟”）的预重整迎来新进展。 12…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhky9756834.shtml"
-    },
-    {
-      "id": "ff87b2b58e",
+      "id": "ff1ce7b148",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 21:35",
-      "title": "哈萨克斯坦开始将本土挖矿所得比特币纳入国家加密货币储备",
-      "insight": "哈萨克斯坦已开始将部分本土挖矿所得比特币纳入国家加密货币储备。 据报道，该国副总理扎斯兰·马迪耶…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5592497.shtml"
+      "time": "12-30 02:08",
+      "title": "欧洲债市：多数国债下跌 呈熊市趋陡走势",
+      "insight": "英国和欧洲多数债券下跌，呈熊市趋陡走势，同时股市上涨，油价走低帮助较短期限债券表现更优。法国国债…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyy1088493.shtml"
     },
     {
-      "id": "ffb76db0d7",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-29 21:33",
-      "title": "中公教育打响1元保卫战：帮人“上岸”，自己却到了退市边缘",
-      "insight": "12月29日上午，中公教育（002607.SZ）开盘即封死跌停，股价0.83元。这是它自12月2…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5596615.shtml"
-    },
-    {
-      "id": "ff25c14817",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-29 21:33",
-      "title": "“80后”董事长被留置！公司股价同日20%涨停",
-      "insight": "红星资本局12月29日消息，当日晚，永信至诚（688244.SH）公告称，公司近日收到相关监察机…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5596260.shtml"
-    },
-    {
-      "id": "ff0ead613e",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-29 21:33",
-      "title": "上市公司1亿元基金投资“踩雷”，称投资价值明显下降！所投企业曾是AI算力赛道“明星”，涉财务造假被查",
-      "insight": "上市公司1亿元基金投资“踩雷”，称投资价值明显下降！所投企业曾是AI算力赛道“明星”，涉财务造假…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhme1222055.shtml"
-    },
-    {
-      "id": "ff4a37bc2d",
+      "id": "ff6024c31c",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 21:24",
-      "title": "美国股指期货小幅走低 市场评估芯片出口限制影响及地缘政治局势",
-      "insight": "美国股指期货走低，美债收益率上涨，投资者评估美国芯片出口限制和地缘政治紧张局势对全球市场的影响。…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhky9738923.shtml"
+      "time": "12-30 02:03",
+      "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
+      "insight": "在银行和能源股引领下，欧洲股市连续第八个交易日上涨，创2025年5月以来最长连涨纪录。 斯托克欧…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5459474.shtml"
     },
     {
-      "id": "ffde9121b1",
+      "id": "ff464ae721",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 21:21",
-      "title": "地缘政治担忧推动美国和欧洲国债收益率走高",
-      "insight": "中东地区再度发生袭击事件，加之美国对古巴发动军事打击，地缘政治担忧重燃，推动美国和欧洲国债收益率…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1790684.shtml"
+      "time": "12-30 00:44",
+      "title": "美国众议院将就AI安全举行听证会 马斯克等五大科技公司CEO出席",
+      "insight": "包括OpenAI、Anthropic、Alphabet、Meta Platforms和Space…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyu9583117.shtml"
     },
     {
-      "id": "ff05dfbe2a",
+      "id": "ff95a0f3cb",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 21:19",
-      "title": "英国招聘机构警告AI正吞噬就业岗位 应届毕业生受冲击尤为严重",
-      "insight": "英国一家头部招聘机构的负责人表示，随着人工智能这一新兴技术持续对劳动力市场产生巨大影响，英国的就…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5583368.shtml"
+      "time": "12-30 00:01",
+      "title": "马斯克、奥尔特曼等五位科技巨头CEO将出席美国众议院AI听证会",
+      "insight": "美国众议院能源和商业委员会候任主席表示，Anthropic首席执行官Dario Amodei、A…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvnte1750198.shtml"
     },
     {
-      "id": "ff37c34caf",
-      "source": "人民日报客户端",
-      "tag": "财经热点",
-      "time": "12-29 21:14",
-      "title": "2027年“两新”政策怎么调整？官方解读→",
-      "insight": "近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新…",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhma5581621.shtml"
-    },
-    {
-      "id": "ff048d72b0",
+      "id": "fff4fba38e",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 21:01",
-      "title": "欧洲极右翼政党对美国打击古巴立场不一",
-      "insight": "美国周一对古巴发动军事打击，暴露出欧洲极右翼民粹主义政党之间的裂痕，进一步加剧了这一曾被视为建立…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhky9724922.shtml"
+      "time": "12-30 00:00",
+      "title": "美国空袭古巴后 普京表态支持哈瓦那但未提及实际援助",
+      "insight": "在美国对古巴发动军事打击的次日，俄罗斯总统弗拉基米尔·普京在电话中向古巴领导人米格尔·迪亚斯-卡…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvnsw9695561.shtml"
     },
     {
-      "id": "ff31329c73",
+      "id": "ff848d85e7",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 20:56",
-      "title": "高盛：到2027年底 美国AI投资规模将达到1.4万亿美元",
-      "insight": "美国各地社区出于电费上涨、噪音扰民的担忧，反对新建数据中心。明年1月民主党主导华盛顿之后，这类大…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1776701.shtml"
+      "time": "12-29 23:53",
+      "title": "谷歌称Gemini云端测试环境遭入侵 部分模型代码被窃取",
+      "insight": "谷歌表示，一名攻击者在2026年12月24日和25日侵入了运行Gemini模型的云端测试环境。 …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnte1747042.shtml"
     },
     {
-      "id": "ff338740a5",
-      "source": "新浪财经",
-      "tag": "股市",
-      "time": "12-29 20:51",
-      "title": "涉嫌操纵市场！603863，实控人被立案",
-      "insight": "涉嫌操纵市场，A股公司松炀资源实控人被立案。 12月29日晚，松炀资源（603863）公告，公司…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5578847.shtml"
-    },
-    {
-      "id": "ff981762fd",
+      "id": "ff6fd3d5dd",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 20:50",
-      "title": "马斯克在2026年收官之际，再向开通“特朗普账户”的儿童赠送SpaceX股票",
-      "insight": "2026年即将结束，而周二又迎来一个截止日期：这是今年为孩子申领SpaceX股票的最后一天。 美…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5565952.shtml"
+      "time": "12-29 23:52",
+      "title": "谷歌发现黑客入侵其云测试环境 并获取了Gemini AI模型代码副本",
+      "insight": "Alphabet Inc．旗下谷歌表示，一名黑客在圣诞假期期间入侵了其托管Gemini人工智能模…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1165974.shtml"
     },
     {
-      "id": "ff57b6b5af",
+      "id": "ffa01cffbc",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-29 23:32",
+      "title": "普京向古巴政府及人民表达声援 称美国动武违反国际法原则和准则",
+      "insight": "克里姆林宫在俄罗斯总统弗拉基米尔·普京与古巴国家主席迪亚斯-卡内尔通话后发表的声明中表示，俄罗斯…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1157150.shtml"
+    },
+    {
+      "id": "ff52b3514e",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-29 22:53",
+      "title": "哈萨克斯坦将本土挖出的比特币纳入国家加密储备",
+      "insight": "哈萨克斯坦已启动首个战略性加密货币挖矿项目，该项目产出的部分比特币将直接划入国家加密储备。 哈萨…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1141843.shtml"
+    },
+    {
+      "id": "ff84db8fe2",
       "source": "市场资讯",
       "tag": "股市",
-      "time": "12-29 20:43",
-      "title": "股价较高点跌三成，600亿创新药巨头豪掷11亿上海买房",
-      "insight": "来源：雷达Finance 雷达财经出品 文|周慧 编|孟帅 市值超600亿的创新药巨头海思科不愿…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5598654.shtml"
+      "time": "12-29 22:42",
+      "title": "利空！1500亿面板龙头，墨西哥工厂突发火灾，最高损失达6500万美元，扩产前夜交付承压",
+      "insight": "来源：上市之家 12月29日晚间，京东方A（000725）发布公告称，公司下属全资子公司京东方视…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvnsw9670819.shtml"
     },
     {
-      "id": "ff0a640fc3",
+      "id": "ff7c418ae0",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 20:39",
-      "title": "USDT市场份额连续高位运行创纪录 释放比特币看跌信号",
-      "insight": "全球最大的美元挂钩稳定币USDT正在出现前所未有的变化，这对整个加密货币市场而言是一个看跌信号。…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1764913.shtml"
+      "time": "12-29 22:42",
+      "title": "研究发现：美股企业内部人士利用信托规避赠与税，向继承人转移至少1780亿美元",
+      "insight": "授予人保留年金信托是美股富裕家庭用来大幅削减税单的最强大工具之一，但其节省的税款通常不对外公开。…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnte1713926.shtml"
     },
     {
-      "id": "ffe6c5f8cc",
+      "id": "ff9c483844",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-29 20:35",
-      "title": "美国监管部门升级特斯拉电子门把手调查 涉约370万辆车",
-      "insight": "美国国家公路交通安全管理局（NHTSA）推进对特斯拉电子门把手的调查。在收到更多相关投诉——门把…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5554723.shtml"
-    },
-    {
-      "id": "fff1a9c602",
-      "source": "证券时报",
-      "tag": "股市",
-      "time": "12-29 20:34",
-      "title": "今天20%涨停！688244，董事长被留置",
-      "insight": "永信至诚（688244）实控人、董事长被留置，今天（12月29日）股价20%涨停。 12月29日…",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhme1184915.shtml"
+      "time": "12-29 22:40",
+      "title": "华尔街一边倒看空油价 Energy Aspects警告做空交易恐非坦途",
+      "insight": "Energy Aspects Ltd．的Amrita Sen警告称，进入2027年之际华尔街对原…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnsy5505380.shtml"
     }
   ],
-  "updateTime": "2026-12-29 22:21"
+  "updateTime": "2026-12-30 05:40"
 }
