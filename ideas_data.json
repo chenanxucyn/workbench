@@ -2,36 +2,46 @@
   "ideas": [
     {
       "rank": 1,
-      "topic": "普京确认俄导弹误入芬兰",
+      "topic": "追梦结束14年勇士生涯",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A1%AE%E8%AE%A4%E4%BF%84%E5%AF%BC%E5%BC%B9%E8%AF%AF%E5%85%A5%E8%8A%AC%E5%85%B0?type=general",
-      "scheme": "snssdk1128://search/普京确认俄导弹误入芬兰"
+      "link": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF?type=general",
+      "scheme": "snssdk1128://search/追梦结束14年勇士生涯"
     },
     {
       "rank": 2,
-      "topic": "副部级“老虎”倪强被判死缓",
+      "topic": "浓眉加盟勇士",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%89%AF%E9%83%A8%E7%BA%A7%E2%80%9C%E8%80%81%E8%99%8E%E2%80%9D%E5%80%AA%E5%BC%BA%E8%A2%AB%E5%88%A4%E6%AD%BB%E7%BC%93?type=general",
-      "scheme": "snssdk1128://search/副部级“老虎”倪强被判死缓"
+      "link": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB?type=general",
+      "scheme": "snssdk1128://search/浓眉加盟勇士"
     },
     {
       "rank": 3,
-      "topic": "节前消费市场热起来了",
+      "topic": "明年哪些消费能享“国补”",
       "heat": 0,
       "videos": 0,
       "type": "搞钱/吐槽",
       "insight": "职场/搞钱/吐槽类口播完播率高，借热点宣泄情绪+给方法，涨粉快。",
-      "link": "https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86?type=general",
-      "scheme": "snssdk1128://search/节前消费市场热起来了"
+      "link": "https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E5%93%AA%E4%BA%9B%E6%B6%88%E8%B4%B9%E8%83%BD%E4%BA%AB%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D?type=general",
+      "scheme": "snssdk1128://search/明年哪些消费能享“国补”"
     },
     {
       "rank": 4,
+      "topic": "古巴驻华大使感谢中方支持",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E6%84%9F%E8%B0%A2%E4%B8%AD%E6%96%B9%E6%94%AF%E6%8C%81?type=general",
+      "scheme": "snssdk1128://search/古巴驻华大使感谢中方支持"
+    },
+    {
+      "rank": 5,
       "topic": "小蛋糕才是糕手跨年硬通货",
       "heat": 0,
       "videos": 0,
@@ -41,17 +51,17 @@
       "scheme": "snssdk1128://search/小蛋糕才是糕手跨年硬通货"
     },
     {
-      "rank": 5,
-      "topic": "2026不扫兴2027更尽兴",
+      "rank": 6,
+      "topic": "曼城0:0埃弗顿",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4?type=general",
-      "scheme": "snssdk1128://search/2026不扫兴2027更尽兴"
+      "link": "https://www.douyin.com/search/%E6%9B%BC%E5%9F%8E0%3A0%E5%9F%83%E5%BC%97%E9%A1%BF?type=general",
+      "scheme": "snssdk1128://search/曼城0:0埃弗顿"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "topic": "年末将至请健康请幸福请顺利",
       "heat": 0,
       "videos": 0,
@@ -61,44 +71,34 @@
       "scheme": "snssdk1128://search/年末将至请健康请幸福请顺利"
     },
     {
-      "rank": 7,
-      "topic": "AI诗人演唱会你听过吗",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/AI%E8%AF%97%E4%BA%BA%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BD%A0%E5%90%AC%E8%BF%87%E5%90%97?type=general",
-      "scheme": "snssdk1128://search/AI诗人演唱会你听过吗"
-    },
-    {
       "rank": 8,
-      "topic": "运动员年度总结时间到",
+      "topic": "2026不扫兴2027更尽兴",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E8%BF%90%E5%8A%A8%E5%91%98%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E6%97%B6%E9%97%B4%E5%88%B0?type=general",
-      "scheme": "snssdk1128://search/运动员年度总结时间到"
+      "link": "https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4?type=general",
+      "scheme": "snssdk1128://search/2026不扫兴2027更尽兴"
     },
     {
       "rank": 9,
-      "topic": "人类是由大辣椒进化而来的",
+      "topic": "2027年手机国补正式退出",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E6%98%AF%E7%94%B1%E5%A4%A7%E8%BE%A3%E6%A4%92%E8%BF%9B%E5%8C%96%E8%80%8C%E6%9D%A5%E7%9A%84?type=general",
-      "scheme": "snssdk1128://search/人类是由大辣椒进化而来的"
+      "link": "https://www.douyin.com/search/2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA?type=general",
+      "scheme": "snssdk1128://search/2027年手机国补正式退出"
     },
     {
       "rank": 10,
-      "topic": "和马思纯一起friendtrip",
+      "topic": "大使看中国山海共赴约",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%92%8C%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%80%E8%B5%B7friendtrip?type=general",
-      "scheme": "snssdk1128://search/和马思纯一起friendtrip"
+      "link": "https://www.douyin.com/search/%E5%A4%A7%E4%BD%BF%E7%9C%8B%E4%B8%AD%E5%9B%BD%E5%B1%B1%E6%B5%B7%E5%85%B1%E8%B5%B4%E7%BA%A6?type=general",
+      "scheme": "snssdk1128://search/大使看中国山海共赴约"
     },
     {
       "rank": 11,
@@ -112,13 +112,13 @@
     },
     {
       "rank": 12,
-      "topic": "长生永远在为美顺准备惊喜",
+      "topic": "2027春晚分会场官宣",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E9%95%BF%E7%94%9F%E6%B0%B8%E8%BF%9C%E5%9C%A8%E4%B8%BA%E7%BE%8E%E9%A1%BA%E5%87%86%E5%A4%87%E6%83%8A%E5%96%9C?type=general",
-      "scheme": "snssdk1128://search/长生永远在为美顺准备惊喜"
+      "link": "https://www.douyin.com/search/2027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%AE%98%E5%AE%A3?type=general",
+      "scheme": "snssdk1128://search/2027春晚分会场官宣"
     },
     {
       "rank": 13,
@@ -132,16 +132,36 @@
     },
     {
       "rank": 14,
-      "topic": "点亮学子识谣慧眼",
+      "topic": "愤怒的小鸟游戏上线",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E7%82%B9%E4%BA%AE%E5%AD%A6%E5%AD%90%E8%AF%86%E8%B0%A3%E6%85%A7%E7%9C%BC?type=general",
-      "scheme": "snssdk1128://search/点亮学子识谣慧眼"
+      "link": "https://www.douyin.com/search/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F%E6%B8%B8%E6%88%8F%E4%B8%8A%E7%BA%BF?type=general",
+      "scheme": "snssdk1128://search/愤怒的小鸟游戏上线"
     },
     {
       "rank": 15,
+      "topic": "周杰伦新歌摇滚圣徒上线",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%96%B0%E6%AD%8C%E6%91%87%E6%BB%9A%E5%9C%A3%E5%BE%92%E4%B8%8A%E7%BA%BF?type=general",
+      "scheme": "snssdk1128://search/周杰伦新歌摇滚圣徒上线"
+    },
+    {
+      "rank": 16,
+      "topic": "AI诗人演唱会你听过吗",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/AI%E8%AF%97%E4%BA%BA%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BD%A0%E5%90%AC%E8%BF%87%E5%90%97?type=general",
+      "scheme": "snssdk1128://search/AI诗人演唱会你听过吗"
+    },
+    {
+      "rank": 17,
       "topic": "看美顺与长生流幸福的泪",
       "heat": 0,
       "videos": 0,
@@ -151,17 +171,17 @@
       "scheme": "snssdk1128://search/看美顺与长生流幸福的泪"
     },
     {
-      "rank": 16,
-      "topic": "2027春晚分会场官宣",
+      "rank": 18,
+      "topic": "展博 我也有勇气跳过很多东西了",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/2027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%AE%98%E5%AE%A3?type=general",
-      "scheme": "snssdk1128://search/2027春晚分会场官宣"
+      "link": "https://www.douyin.com/search/%E5%B1%95%E5%8D%9A%20%E6%88%91%E4%B9%9F%E6%9C%89%E5%8B%87%E6%B0%94%E8%B7%B3%E8%BF%87%E5%BE%88%E5%A4%9A%E4%B8%9C%E8%A5%BF%E4%BA%86?type=general",
+      "scheme": "snssdk1128://search/展博 我也有勇气跳过很多东西了"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "topic": "做我的猫转场挑战",
       "heat": 0,
       "videos": 0,
@@ -171,135 +191,115 @@
       "scheme": "snssdk1128://search/做我的猫转场挑战"
     },
     {
-      "rank": 18,
-      "topic": "C罗呼吁各国领袖停止战争",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89?type=general",
-      "scheme": "snssdk1128://search/C罗呼吁各国领袖停止战争"
-    },
-    {
-      "rank": 19,
-      "topic": "下周的事我们明年再聊",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E4%B8%8B%E5%91%A8%E7%9A%84%E4%BA%8B%E6%88%91%E4%BB%AC%E6%98%8E%E5%B9%B4%E5%86%8D%E8%81%8A?type=general",
-      "scheme": "snssdk1128://search/下周的事我们明年再聊"
-    },
-    {
       "rank": 20,
-      "topic": "一口气看懂2026AI发展",
+      "topic": "广西交规原来有这么多惩罚方式",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E6%B0%94%E7%9C%8B%E6%87%822026AI%E5%8F%91%E5%B1%95?type=general",
-      "scheme": "snssdk1128://search/一口气看懂2026AI发展"
+      "link": "https://www.douyin.com/search/%E5%B9%BF%E8%A5%BF%E4%BA%A4%E8%A7%84%E5%8E%9F%E6%9D%A5%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E6%83%A9%E7%BD%9A%E6%96%B9%E5%BC%8F?type=general",
+      "scheme": "snssdk1128://search/广西交规原来有这么多惩罚方式"
     },
     {
       "rank": 21,
-      "topic": "长白头发可能是身体在保护你",
+      "topic": "中美日韩APP下载量排名变化",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E9%95%BF%E7%99%BD%E5%A4%B4%E5%8F%91%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E4%BF%9D%E6%8A%A4%E4%BD%A0?type=general",
-      "scheme": "snssdk1128://search/长白头发可能是身体在保护你"
+      "link": "https://www.douyin.com/search/%E4%B8%AD%E7%BE%8E%E6%97%A5%E9%9F%A9APP%E4%B8%8B%E8%BD%BD%E9%87%8F%E6%8E%92%E5%90%8D%E5%8F%98%E5%8C%96?type=general",
+      "scheme": "snssdk1128://search/中美日韩APP下载量排名变化"
     },
     {
       "rank": 22,
-      "topic": "内娱拍不出的上位感AI短剧给了",
+      "topic": "美顺与长生 恐怖片",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86?type=general",
-      "scheme": "snssdk1128://search/内娱拍不出的上位感AI短剧给了"
+      "link": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%20%E6%81%90%E6%80%96%E7%89%87?type=general",
+      "scheme": "snssdk1128://search/美顺与长生 恐怖片"
     },
     {
       "rank": 23,
-      "topic": "一组数据感知中国经济发展活力",
+      "topic": "惠民红利激活年末消费市场",
       "heat": 0,
       "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B?type=general",
-      "scheme": "snssdk1128://search/一组数据感知中国经济发展活力"
+      "type": "搞钱/吐槽",
+      "insight": "职场/搞钱/吐槽类口播完播率高，借热点宣泄情绪+给方法，涨粉快。",
+      "link": "https://www.douyin.com/search/%E6%83%A0%E6%B0%91%E7%BA%A2%E5%88%A9%E6%BF%80%E6%B4%BB%E5%B9%B4%E6%9C%AB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA?type=general",
+      "scheme": "snssdk1128://search/惠民红利激活年末消费市场"
     },
     {
       "rank": 24,
-      "topic": "谭秦东曾说当年是被校友举报",
+      "topic": "你能接受参加火锅婚宴吗",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%9B%BE%E8%AF%B4%E5%BD%93%E5%B9%B4%E6%98%AF%E8%A2%AB%E6%A0%A1%E5%8F%8B%E4%B8%BE%E6%8A%A5?type=general",
-      "scheme": "snssdk1128://search/谭秦东曾说当年是被校友举报"
+      "link": "https://www.douyin.com/search/%E4%BD%A0%E8%83%BD%E6%8E%A5%E5%8F%97%E5%8F%82%E5%8A%A0%E7%81%AB%E9%94%85%E5%A9%9A%E5%AE%B4%E5%90%97?type=general",
+      "scheme": "snssdk1128://search/你能接受参加火锅婚宴吗"
     },
     {
       "rank": 25,
-      "topic": "王天辰郭晓婷吻戏激烈",
+      "topic": "詹姆斯因浓眉拒绝勇士",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E7%8E%8B%E5%A4%A9%E8%BE%B0%E9%83%AD%E6%99%93%E5%A9%B7%E5%90%BB%E6%88%8F%E6%BF%80%E7%83%88?type=general",
-      "scheme": "snssdk1128://search/王天辰郭晓婷吻戏激烈"
+      "link": "https://www.douyin.com/search/%E8%A9%B9%E5%A7%86%E6%96%AF%E5%9B%A0%E6%B5%93%E7%9C%89%E6%8B%92%E7%BB%9D%E5%8B%87%E5%A3%AB?type=general",
+      "scheme": "snssdk1128://search/詹姆斯因浓眉拒绝勇士"
     },
     {
       "rank": 26,
-      "topic": "杨超越一直聊八卦被限流",
+      "topic": "张萌说感谢许飞那天没和自己计较",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E6%9D%A8%E8%B6%85%E8%B6%8A%E4%B8%80%E7%9B%B4%E8%81%8A%E5%85%AB%E5%8D%A6%E8%A2%AB%E9%99%90%E6%B5%81?type=general",
-      "scheme": "snssdk1128://search/杨超越一直聊八卦被限流"
+      "link": "https://www.douyin.com/search/%E5%BC%A0%E8%90%8C%E8%AF%B4%E6%84%9F%E8%B0%A2%E8%AE%B8%E9%A3%9E%E9%82%A3%E5%A4%A9%E6%B2%A1%E5%92%8C%E8%87%AA%E5%B7%B1%E8%AE%A1%E8%BE%83?type=general",
+      "scheme": "snssdk1128://search/张萌说感谢许飞那天没和自己计较"
     },
     {
       "rank": 27,
-      "topic": "网络辟谣标签",
+      "topic": "湖南卫视跨年收获大芒果",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E7%BD%91%E7%BB%9C%E8%BE%9F%E8%B0%A3%E6%A0%87%E7%AD%BE?type=general",
-      "scheme": "snssdk1128://search/网络辟谣标签"
+      "link": "https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%94%B6%E8%8E%B7%E5%A4%A7%E8%8A%92%E6%9E%9C?type=general",
+      "scheme": "snssdk1128://search/湖南卫视跨年收获大芒果"
     },
     {
       "rank": 28,
-      "topic": "金晨路人缘",
+      "topic": "女子欠赌债找71岁智力残疾老人当老伴",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E9%87%91%E6%99%A8%E8%B7%AF%E4%BA%BA%E7%BC%98?type=general",
-      "scheme": "snssdk1128://search/金晨路人缘"
+      "link": "https://www.douyin.com/search/%E5%A5%B3%E5%AD%90%E6%AC%A0%E8%B5%8C%E5%80%BA%E6%89%BE71%E5%B2%81%E6%99%BA%E5%8A%9B%E6%AE%8B%E7%96%BE%E8%80%81%E4%BA%BA%E5%BD%93%E8%80%81%E4%BC%B4?type=general",
+      "scheme": "snssdk1128://search/女子欠赌债找71岁智力残疾老人当老伴"
     },
     {
       "rank": 29,
-      "topic": "谭秦东去世妻子发讣告",
-      "heat": 0,
-      "videos": 0,
-      "type": "情感共鸣",
-      "insight": "情感类靠共鸣转发，文案戳中一类人的心事，评论区自然热。",
-      "link": "https://www.douyin.com/search/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8E%BB%E4%B8%96%E5%A6%BB%E5%AD%90%E5%8F%91%E8%AE%A3%E5%91%8A?type=general",
-      "scheme": "snssdk1128://search/谭秦东去世妻子发讣告"
-    },
-    {
-      "rank": 30,
-      "topic": "古巴问题或成中俄美关系新变量",
+      "topic": "差点以为星光大赏闯进来了路人",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E6%88%96%E6%88%90%E4%B8%AD%E4%BF%84%E7%BE%8E%E5%85%B3%E7%B3%BB%E6%96%B0%E5%8F%98%E9%87%8F?type=general",
-      "scheme": "snssdk1128://search/古巴问题或成中俄美关系新变量"
+      "link": "https://www.douyin.com/search/%E5%B7%AE%E7%82%B9%E4%BB%A5%E4%B8%BA%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%97%AF%E8%BF%9B%E6%9D%A5%E4%BA%86%E8%B7%AF%E4%BA%BA?type=general",
+      "scheme": "snssdk1128://search/差点以为星光大赏闯进来了路人"
+    },
+    {
+      "rank": 30,
+      "topic": "美图秀秀借35000还42000",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80%E5%80%9F35000%E8%BF%9842000?type=general",
+      "scheme": "snssdk1128://search/美图秀秀借35000还42000"
     }
   ],
-  "updateTime": "2026-12-30 05:40"
+  "updateTime": "2026-12-30 12:29"
 }
