@@ -2,23 +2,23 @@
   "ideas": [
     {
       "rank": 1,
-      "topic": "2027KPL春季赛开战",
+      "topic": "总台央视跨年晚会来了",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/2027KPL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%BC%80%E6%88%98?type=general",
-      "scheme": "snssdk1128://search/2027KPL春季赛开战"
+      "link": "https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86?type=general",
+      "scheme": "snssdk1128://search/总台央视跨年晚会来了"
     },
     {
       "rank": 2,
-      "topic": "洪磊任外交部副部长",
+      "topic": "浓眉加盟勇士",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF?type=general",
-      "scheme": "snssdk1128://search/洪磊任外交部副部长"
+      "link": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB?type=general",
+      "scheme": "snssdk1128://search/浓眉加盟勇士"
     },
     {
       "rank": 3,
@@ -32,26 +32,6 @@
     },
     {
       "rank": 4,
-      "topic": "追梦结束14年勇士生涯",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF?type=general",
-      "scheme": "snssdk1128://search/追梦结束14年勇士生涯"
-    },
-    {
-      "rank": 5,
-      "topic": "浓眉加盟勇士",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB?type=general",
-      "scheme": "snssdk1128://search/浓眉加盟勇士"
-    },
-    {
-      "rank": 6,
       "topic": "后来就2027了",
       "heat": 0,
       "videos": 0,
@@ -61,14 +41,34 @@
       "scheme": "snssdk1128://search/后来就2027了"
     },
     {
-      "rank": 7,
-      "topic": "晒出我的年度好衣服",
+      "rank": 5,
+      "topic": "中方在安理会上驳斥美方造谣抹黑",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E6%99%92%E5%87%BA%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A5%BD%E8%A1%A3%E6%9C%8D?type=general",
-      "scheme": "snssdk1128://search/晒出我的年度好衣服"
+      "link": "https://www.douyin.com/search/%E4%B8%AD%E6%96%B9%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%8A%E9%A9%B3%E6%96%A5%E7%BE%8E%E6%96%B9%E9%80%A0%E8%B0%A3%E6%8A%B9%E9%BB%91?type=general",
+      "scheme": "snssdk1128://search/中方在安理会上驳斥美方造谣抹黑"
+    },
+    {
+      "rank": 6,
+      "topic": "展示我的跨年穿搭",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD?type=general",
+      "scheme": "snssdk1128://search/展示我的跨年穿搭"
+    },
+    {
+      "rank": 7,
+      "topic": "听永乐大钟108响迎新年",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E5%90%AC%E6%B0%B8%E4%B9%90%E5%A4%A7%E9%92%9F108%E5%93%8D%E8%BF%8E%E6%96%B0%E5%B9%B4?type=general",
+      "scheme": "snssdk1128://search/听永乐大钟108响迎新年"
     },
     {
       "rank": 8,
@@ -82,36 +82,26 @@
     },
     {
       "rank": 9,
-      "topic": "年末将至请健康请幸福请顺利",
+      "topic": "追梦结束14年勇士生涯",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9?type=general",
-      "scheme": "snssdk1128://search/年末将至请健康请幸福请顺利"
+      "link": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF?type=general",
+      "scheme": "snssdk1128://search/追梦结束14年勇士生涯"
     },
     {
       "rank": 10,
-      "topic": "大麦哥年末再谈爱情与人生",
-      "heat": 0,
-      "videos": 0,
-      "type": "情感共鸣",
-      "insight": "情感类靠共鸣转发，文案戳中一类人的心事，评论区自然热。",
-      "link": "https://www.douyin.com/search/%E5%A4%A7%E9%BA%A6%E5%93%A5%E5%B9%B4%E6%9C%AB%E5%86%8D%E8%B0%88%E7%88%B1%E6%83%85%E4%B8%8E%E4%BA%BA%E7%94%9F?type=general",
-      "scheme": "snssdk1128://search/大麦哥年末再谈爱情与人生"
-    },
-    {
-      "rank": 11,
-      "topic": "福建省纪委原书记魏晓奎被查",
+      "topic": "2027KPL春季赛开战",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E7%A6%8F%E5%BB%BA%E7%9C%81%E7%BA%AA%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E9%AD%8F%E6%99%93%E5%A5%8E%E8%A2%AB%E6%9F%A5?type=general",
-      "scheme": "snssdk1128://search/福建省纪委原书记魏晓奎被查"
+      "link": "https://www.douyin.com/search/2027KPL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%BC%80%E6%88%98?type=general",
+      "scheme": "snssdk1128://search/2027KPL春季赛开战"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "topic": "原来跨年许愿真的有用",
       "heat": 0,
       "videos": 0,
@@ -119,6 +109,16 @@
       "insight": "热点事件，从你的视角解读能快速涨粉。",
       "link": "https://www.douyin.com/search/%E5%8E%9F%E6%9D%A5%E8%B7%A8%E5%B9%B4%E8%AE%B8%E6%84%BF%E7%9C%9F%E7%9A%84%E6%9C%89%E7%94%A8?type=general",
       "scheme": "snssdk1128://search/原来跨年许愿真的有用"
+    },
+    {
+      "rank": 12,
+      "topic": "年末将至请健康请幸福请顺利",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9?type=general",
+      "scheme": "snssdk1128://search/年末将至请健康请幸福请顺利"
     },
     {
       "rank": 13,
@@ -142,26 +142,16 @@
     },
     {
       "rank": 15,
-      "topic": "小蛋糕才是糕手跨年硬通货",
+      "topic": "愤怒的小鸟游戏上线",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%B0%8F%E8%9B%8B%E7%B3%95%E6%89%8D%E6%98%AF%E7%B3%95%E6%89%8B%E8%B7%A8%E5%B9%B4%E7%A1%AC%E9%80%9A%E8%B4%A7?type=general",
-      "scheme": "snssdk1128://search/小蛋糕才是糕手跨年硬通货"
+      "link": "https://www.douyin.com/search/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F%E6%B8%B8%E6%88%8F%E4%B8%8A%E7%BA%BF?type=general",
+      "scheme": "snssdk1128://search/愤怒的小鸟游戏上线"
     },
     {
       "rank": 16,
-      "topic": "我的2026再见啦",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E6%88%91%E7%9A%842026%E5%86%8D%E8%A7%81%E5%95%A6?type=general",
-      "scheme": "snssdk1128://search/我的2026再见啦"
-    },
-    {
-      "rank": 17,
       "topic": "过年气氛组炒货已就位",
       "heat": 0,
       "videos": 0,
@@ -171,27 +161,7 @@
       "scheme": "snssdk1128://search/过年气氛组炒货已就位"
     },
     {
-      "rank": 18,
-      "topic": "展示我的跨年穿搭",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD?type=general",
-      "scheme": "snssdk1128://search/展示我的跨年穿搭"
-    },
-    {
-      "rank": 19,
-      "topic": "总台央视跨年晚会来了",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86?type=general",
-      "scheme": "snssdk1128://search/总台央视跨年晚会来了"
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "topic": "吃上懒羊羊同款青草蛋糕",
       "heat": 0,
       "videos": 0,
@@ -201,37 +171,47 @@
       "scheme": "snssdk1128://search/吃上懒羊羊同款青草蛋糕"
     },
     {
-      "rank": 21,
-      "topic": "女子公筷吃散装区面食超市整盆销毁",
+      "rank": 18,
+      "topic": "生成你的专属食物网名",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%A5%B3%E5%AD%90%E5%85%AC%E7%AD%B7%E5%90%83%E6%95%A3%E8%A3%85%E5%8C%BA%E9%9D%A2%E9%A3%9F%E8%B6%85%E5%B8%82%E6%95%B4%E7%9B%86%E9%94%80%E6%AF%81?type=general",
-      "scheme": "snssdk1128://search/女子公筷吃散装区面食超市整盆销毁"
+      "link": "https://www.douyin.com/search/%E7%94%9F%E6%88%90%E4%BD%A0%E7%9A%84%E4%B8%93%E5%B1%9E%E9%A3%9F%E7%89%A9%E7%BD%91%E5%90%8D?type=general",
+      "scheme": "snssdk1128://search/生成你的专属食物网名"
+    },
+    {
+      "rank": 19,
+      "topic": "小蛋糕才是糕手跨年硬通货",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E5%B0%8F%E8%9B%8B%E7%B3%95%E6%89%8D%E6%98%AF%E7%B3%95%E6%89%8B%E8%B7%A8%E5%B9%B4%E7%A1%AC%E9%80%9A%E8%B4%A7?type=general",
+      "scheme": "snssdk1128://search/小蛋糕才是糕手跨年硬通货"
+    },
+    {
+      "rank": 20,
+      "topic": "人类是由大辣椒进化而来的",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E4%BA%BA%E7%B1%BB%E6%98%AF%E7%94%B1%E5%A4%A7%E8%BE%A3%E6%A4%92%E8%BF%9B%E5%8C%96%E8%80%8C%E6%9D%A5%E7%9A%84?type=general",
+      "scheme": "snssdk1128://search/人类是由大辣椒进化而来的"
+    },
+    {
+      "rank": 21,
+      "topic": "现在就出发",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91?type=general",
+      "scheme": "snssdk1128://search/现在就出发"
     },
     {
       "rank": 22,
-      "topic": "爽全曝青稚机场走V被临时加价2万",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E7%88%BD%E5%85%A8%E6%9B%9D%E9%9D%92%E7%A8%9A%E6%9C%BA%E5%9C%BA%E8%B5%B0V%E8%A2%AB%E4%B8%B4%E6%97%B6%E5%8A%A0%E4%BB%B72%E4%B8%87?type=general",
-      "scheme": "snssdk1128://search/爽全曝青稚机场走V被临时加价2万"
-    },
-    {
-      "rank": 23,
-      "topic": "一组产业数据读懂中国经济韧性",
-      "heat": 0,
-      "videos": 0,
-      "type": "热门爆款",
-      "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E4%B8%80%E7%BB%84%E4%BA%A7%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%9F%A7%E6%80%A7?type=general",
-      "scheme": "snssdk1128://search/一组产业数据读懂中国经济韧性"
-    },
-    {
-      "rank": 24,
       "topic": "美顺与长生作者没等到开播",
       "heat": 0,
       "videos": 0,
@@ -241,65 +221,85 @@
       "scheme": "snssdk1128://search/美顺与长生作者没等到开播"
     },
     {
-      "rank": 25,
-      "topic": "小米机器人洗衣叠衣超25分钟",
+      "rank": 23,
+      "topic": "2027年这些新规将影响你我",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%B0%8F%E7%B1%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B4%97%E8%A1%A3%E5%8F%A0%E8%A1%A3%E8%B6%8525%E5%88%86%E9%92%9F?type=general",
-      "scheme": "snssdk1128://search/小米机器人洗衣叠衣超25分钟"
+      "link": "https://www.douyin.com/search/2027%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91?type=general",
+      "scheme": "snssdk1128://search/2027年这些新规将影响你我"
+    },
+    {
+      "rank": 24,
+      "topic": "这种后背痛不是肩周炎是心梗",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97?type=general",
+      "scheme": "snssdk1128://search/这种后背痛不是肩周炎是心梗"
+    },
+    {
+      "rank": 25,
+      "topic": "越来越多攻击者尝试入侵银行系统",
+      "heat": 0,
+      "videos": 0,
+      "type": "热门爆款",
+      "insight": "热点事件，从你的视角解读能快速涨粉。",
+      "link": "https://www.douyin.com/search/%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E6%94%BB%E5%87%BB%E8%80%85%E5%B0%9D%E8%AF%95%E5%85%A5%E4%BE%B5%E9%93%B6%E8%A1%8C%E7%B3%BB%E7%BB%9F?type=general",
+      "scheme": "snssdk1128://search/越来越多攻击者尝试入侵银行系统"
     },
     {
       "rank": 26,
-      "topic": "美团因拼好饭违规被罚200万",
+      "topic": "董子健评论区现状",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%A2%E5%9B%A0%E6%8B%BC%E5%A5%BD%E9%A5%AD%E8%BF%9D%E8%A7%84%E8%A2%AB%E7%BD%9A200%E4%B8%87?type=general",
-      "scheme": "snssdk1128://search/美团因拼好饭违规被罚200万"
+      "link": "https://www.douyin.com/search/%E8%91%A3%E5%AD%90%E5%81%A5%E8%AF%84%E8%AE%BA%E5%8C%BA%E7%8E%B0%E7%8A%B6?type=general",
+      "scheme": "snssdk1128://search/董子健评论区现状"
     },
     {
       "rank": 27,
-      "topic": "琉玄说许飞根本就不惨",
+      "topic": "周黑鸭风味守护大使许飞",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E7%90%89%E7%8E%84%E8%AF%B4%E8%AE%B8%E9%A3%9E%E6%A0%B9%E6%9C%AC%E5%B0%B1%E4%B8%8D%E6%83%A8?type=general",
-      "scheme": "snssdk1128://search/琉玄说许飞根本就不惨"
+      "link": "https://www.douyin.com/search/%E5%91%A8%E9%BB%91%E9%B8%AD%E9%A3%8E%E5%91%B3%E5%AE%88%E6%8A%A4%E5%A4%A7%E4%BD%BF%E8%AE%B8%E9%A3%9E?type=general",
+      "scheme": "snssdk1128://search/周黑鸭风味守护大使许飞"
     },
     {
       "rank": 28,
-      "topic": "教育局回应班主任用戒尺打伤学生",
+      "topic": "蒙淇淇为孙怡发声",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E6%95%99%E8%82%B2%E5%B1%80%E5%9B%9E%E5%BA%94%E7%8F%AD%E4%B8%BB%E4%BB%BB%E7%94%A8%E6%88%92%E5%B0%BA%E6%89%93%E4%BC%A4%E5%AD%A6%E7%94%9F?type=general",
-      "scheme": "snssdk1128://search/教育局回应班主任用戒尺打伤学生"
+      "link": "https://www.douyin.com/search/%E8%92%99%E6%B7%87%E6%B7%87%E4%B8%BA%E5%AD%99%E6%80%A1%E5%8F%91%E5%A3%B0?type=general",
+      "scheme": "snssdk1128://search/蒙淇淇为孙怡发声"
     },
     {
       "rank": 29,
-      "topic": "现金或将重回主流支付手段宝座",
+      "topic": "许晴快58岁了",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E7%8E%B0%E9%87%91%E6%88%96%E5%B0%86%E9%87%8D%E5%9B%9E%E4%B8%BB%E6%B5%81%E6%94%AF%E4%BB%98%E6%89%8B%E6%AE%B5%E5%AE%9D%E5%BA%A7?type=general",
-      "scheme": "snssdk1128://search/现金或将重回主流支付手段宝座"
+      "link": "https://www.douyin.com/search/%E8%AE%B8%E6%99%B4%E5%BF%AB58%E5%B2%81%E4%BA%86?type=general",
+      "scheme": "snssdk1128://search/许晴快58岁了"
     },
     {
       "rank": 30,
-      "topic": "央视跨年阵容官宣",
+      "topic": "科技巨头承认破坏性扫描纸质书训练AI",
       "heat": 0,
       "videos": 0,
       "type": "热门爆款",
       "insight": "热点事件，从你的视角解读能快速涨粉。",
-      "link": "https://www.douyin.com/search/%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3?type=general",
-      "scheme": "snssdk1128://search/央视跨年阵容官宣"
+      "link": "https://www.douyin.com/search/%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI?type=general",
+      "scheme": "snssdk1128://search/科技巨头承认破坏性扫描纸质书训练AI"
     }
   ],
-  "updateTime": "2026-12-30 21:29"
+  "updateTime": "2026-12-31 04:59"
 }
