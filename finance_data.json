@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff280e6007",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:30",
-      "title": "上海实业环境早盘高开近10% 要约人拟每股2港元私有化公司",
-      "insight": "上海实业环境（00807）今日高开，截至发稿，股价上涨9.88%，现报1.78港元，成交额321…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-31/doc-inkfytck8943988.shtml"
-    },
-    {
-      "id": "ff0e065c3d",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:29",
-      "title": "礼邦医药-B获董事会主席Gavin Guoyao Xia增持10.38万股",
-      "insight": "礼邦医药-B（09637）发布公告，董事会获本公司董事会主席、执行董事兼首席执行官Gavin G…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcq0415200.shtml"
-    },
-    {
-      "id": "ff8ebbd55d",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:27",
-      "title": "正通汽车公布于12月31日上午起复牌",
-      "insight": "正通汽车（01728）发布公告，中国正通汽车服务控股有限公司的股份（证券代号：01728）将于今…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcn4787654.shtml"
-    },
-    {
-      "id": "ff16805117",
-      "source": "市场资讯",
-      "tag": "理财",
-      "time": "12-31 09:27",
-      "title": "中信建投期货：12月31日黑色系早报",
-      "insight": "钢材早报：期钢低位震荡 市场信息： 1、 美联储会议纪要显示，所有与会者均支持在12月会议上提高…",
-      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfytcq0413561.shtml"
-    },
-    {
-      "id": "ff844747c8",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:26",
-      "title": "佳源服务公布于12月31日上午起短暂停牌",
-      "insight": "佳源服务（01153）发布公告，佳源服务控股有限公司的股份（证券代号：01153）将于今天（20…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcn4787030.shtml"
-    },
-    {
-      "id": "ff5f63b133",
-      "source": "市场资讯",
-      "tag": "理财",
-      "time": "12-31 09:26",
-      "title": "中信建投期货：12月31日能化早报",
-      "insight": "橡胶：冲高回落 周三，国产全乳胶20350元/吨，环比上日持平；泰国20号混合胶19850元/吨…",
-      "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfytcn4786472.shtml"
-    },
-    {
-      "id": "ff441e31fd",
+      "id": "ffa1683f69",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "12-31 09:25",
-      "title": "金价势创2013年以来最差年度表现 战争及加息带来双重打击",
-      "insight": "金价势将创2013年以来最大年跌幅，为动荡的一年画上句号。在这一年中，美伊战争、人工智能押注冲击…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcn4786323.shtml"
+      "time": "12-31 17:49",
+      "title": "英特尔CEO谈及可能收购一家初创公司，以扭转CPU业务颓势",
+      "insight": "RosaicLabs 近期融资 1.5 亿美元，由陈立武的长期合作伙伴执掌。该公司已向求职者表示…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0304090.shtml"
     },
     {
-      "id": "ffdd0ad49e",
+      "id": "ff24266da4",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:46",
+      "title": "2027年预测：谷歌将收购Instinct",
+      "insight": "谷歌需要在 AI 智能体竞赛中追赶。收购 Instinct 或许能快速解决这一问题。 谷歌凭借最…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0882580.shtml"
+    },
+    {
+      "id": "fffed80c91",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:44",
+      "title": "全球最大镍生产国印尼面临限产艰难抉择",
+      "insight": "全球最大镍生产国印尼计划在 2027 年连续第二年削减产量，以支撑镍价。此举可能引发投资者反弹—…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0300534.shtml"
+    },
+    {
+      "id": "fffcb5feea",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:43",
+      "title": "巴菲特的糖果店在经营45年后关门",
+      "insight": "喜诗糖果（See‘s Candies）于 1921 年在洛杉矶创立。当地居民查尔斯・A・西与母亲…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0298982.shtml"
+    },
+    {
+      "id": "ff56c9f076",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:31",
+      "title": "美债10年期收益率突破5.1%，伊朗相关报道推动油价上涨",
+      "insight": "周四早盘，美国国债收益率大幅上行。此前《纽约时报》报道称，白宫正在考虑对伊朗发动新一轮打击，油价…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0286295.shtml"
+    },
+    {
+      "id": "ff9eb0ccda",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:27",
+      "title": "油价因特朗普据称考虑对伊朗发动新一轮大规模打击而跳涨，有望创下五年来最大年度涨幅",
+      "insight": "核心要点周四，《纽约时报》报道称，美国总统特朗普正在考虑对伊朗发动新一轮大规模打击，布伦特原油和…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqia4657703.shtml"
+    },
+    {
+      "id": "ff2580c99f",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:24",
+      "title": "开云CEO称高奢消费者是“疯子”后道歉 分析师：古驰和开云将遭反噬",
+      "insight": "开云集团首席执行官卢卡·德·梅奥周三公开致歉。他此前在古驰员工会上称，高消费奢侈品顾客被“像奶牛…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8938748.shtml"
+    },
+    {
+      "id": "ff5d7134ba",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:23",
+      "title": "医药股迎来考验之年：更便宜的GLP‑1、肿瘤临床试验与专利悬崖",
+      "insight": "核心要点医药股估值接近十年高位，而即将到来的专利到期可能冲击营收增长。平价减重药将考验诺和诺德、…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzizh0411168.shtml"
+    },
+    {
+      "id": "ffd3d92237",
+      "source": "界面",
+      "tag": "财经热点",
+      "time": "12-31 17:23",
+      "title": "股价跌到8毛5存退市风险，众泰汽车发公开信回应",
+      "insight": "12月31日，众泰汽车（000980.SZ）在社交平台发布《致全体员工的一封信》称，近日，公司股…",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzizk0992188.shtml"
+    },
+    {
+      "id": "ff36efd6a7",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:16",
+      "title": "LVMH与爱马仕家族继承人就股份纠纷达成和解",
+      "insight": "法国奢侈品集团 LVMH 与爱马仕继承人尼古拉・普埃希在调解后终止了双方之间的司法诉讼。普埃希此…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzize4779015.shtml"
+    },
+    {
+      "id": "ffcefc1e10",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:12",
+      "title": "AI交易行情退潮 做空标的平均跌幅创四年最大",
+      "insight": "随着全球AI交易行情退潮，投资者对AI板块及其他行业公司的审查趋严，激进做空机构迎来了自2022…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8928732.shtml"
+    },
+    {
+      "id": "ffc71c01db",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "12-31 17:10",
+      "title": "SpaceX Colossus 2算力登顶，马斯克称百万级Blackwell集群投入运行",
+      "insight": "研究机构 Epoch AI 最新统计显示，截至 2026 年 12 月 30 日，SpaceX …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzizh0400011.shtml"
+    },
+    {
+      "id": "ffabf8af79",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-31 17:10",
+      "title": "韩元大涨 韩国三季度创纪录买入美元",
+      "insight": "韩国外汇管理部门在三季度大手笔买入美元，规模创下纪录，以抑制韩元快速反弹。就在数月前，韩国还抛售…",
+      "link": "https://finance.sina.com.cn/world/2026-12-31/doc-inkfzizk0980616.shtml"
+    },
+    {
+      "id": "ffe10fab14",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "12-31 17:09",
+      "title": "黄金料录得2013年以来最差年度表现 地缘冲突与加息拖累行情",
+      "insight": "黄金即将录得2013年以来最大年度跌幅，为动荡的一年画上句号。年内美伊冲突、AI交易退潮叠加全球…",
+      "link": "https://finance.sina.com.cn/world/2026-12-31/doc-inkfzize4773768.shtml"
+    },
+    {
+      "id": "ff2390dc1c",
+      "source": "21世纪经济报道",
+      "tag": "股市",
+      "time": "12-31 17:08",
+      "title": "新易盛两个月回购超8亿元，股价年内回撤50%",
+      "insight": "12月31日晚，据21财经雷达，新易盛（300502.SZ）公告，公司此前审议通过回购公司股份方…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzizk0986044.shtml"
+    },
+    {
+      "id": "ff92192c3a",
       "source": "市场资讯",
-      "tag": "理财",
-      "time": "12-31 09:24",
-      "title": "光大期货1231黄金点评：鹰派纪要叠加美元22个月新高，黄金退守五周低位",
-      "insight": "12月30日，COMEX 2月黄金期货收报3537.0美元/盎司，下跌0.76%；现货黄金纽约尾…",
-      "link": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-31/doc-inkfytcs0991681.shtml"
+      "tag": "股市",
+      "time": "12-31 17:00",
+      "title": "A股2026年收官！688485，年度涨幅第一，创业板指年跌超30%，全市场超4000只个股收跌",
+      "insight": "来源：华夏时报 12月31日，2026年A股最后一个交易日收官。四大指数全线收涨，上证指数涨0.…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzizk0975442.shtml"
     },
     {
-      "id": "ff6490e333",
-      "source": "新浪港股",
+      "id": "ff3761ae25",
+      "source": "证券时报",
       "tag": "股市",
-      "time": "12-31 09:20",
-      "title": "快讯：恒指低开0.66% 恒科指跌0.91% 科网股、黄金股低迷",
-      "insight": "美国股市昨晚下跌，三大指数分别下跌0.8%-0.9%。美联储12月货币政策会议纪要显示， 美国联…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-31/doc-inkfytcq0409843.shtml"
+      "time": "12-31 16:50",
+      "title": "300017，强势20%涨停！A股2026年最后一个交易日，超4700只个股上涨",
+      "insight": "今日（12月31日）是2026年的最后一个交易日，上证指数、深证成指、科创综指、创业板指、北证5…",
+      "link": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzizk0969566.shtml"
     },
     {
-      "id": "ff9c877ea6",
-      "source": "新浪港股",
+      "id": "ffc0bb7343",
+      "source": "市场资讯",
       "tag": "股市",
-      "time": "12-31 09:14",
-      "title": "阳光纸业附属订立融资租赁安排",
-      "insight": "阳光纸业（02002）发布公告，于2026年12月30日，华迈纸业（本公司全资附属公司，作为卖方…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytck8928299.shtml"
+      "time": "12-31 16:44",
+      "title": "新亚制程股民一审胜诉 索赔时效只剩十天",
+      "insight": "近日，股民诉新亚制程（浙江）股份有限公司（简称：新亚制程，代码：002388）证券虚假陈述案取得…",
+      "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfziza8909589.shtml"
     },
     {
-      "id": "ffa411a6e3",
-      "source": "新浪港股",
+      "id": "ff27ed5040",
+      "source": "市场资讯",
       "tag": "股市",
-      "time": "12-31 09:12",
-      "title": "康耐特光学于12月30日斥资约701.11万港元回购20.37万股",
-      "insight": "康耐特光学（02276）发布公告，于2026年12月30日斥资约701.11万港元回购20.37…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcs0981173.shtml"
+      "time": "12-31 16:44",
+      "title": "*ST元成索赔时效剩一个月 受损股民仍可起诉",
+      "insight": "近日，投资者诉元成环境股份有限公司（代码：400284 、603388， 简称：*ST元成、元成…",
+      "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizh0382536.shtml"
     },
     {
-      "id": "fffc29dad6",
-      "source": "新浪港股",
+      "id": "ffc8536b6d",
+      "source": "市场资讯",
       "tag": "股市",
-      "time": "12-31 09:12",
-      "title": "丰城控股附属约551.06万元收购云杉树上智算科技9%股权",
-      "insight": "丰城控股（02295）发布公告，于2026年12月30日，本公司间接全资附属公司嘉合寰宇（深圳）…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcs0980259.shtml"
-    },
-    {
-      "id": "ffaa743cd4",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:10",
-      "title": "重庆钢铁股份取得股票回购专项贷款承诺函",
-      "insight": "重庆钢铁股份（01053）发布公告，近日，公司取得中国工商银行重庆市分行出具的《贷款承诺函》，主…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcn4771869.shtml"
-    },
-    {
-      "id": "ff0ada2170",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:09",
-      "title": "友谊时光：受托人根据股份奖励计划年内累计购买股份约占总股本0.6%",
-      "insight": "友谊时光（06820）发布公告，2026年第四季度内，受托人根据股份奖励计划累计购买股份约占公司…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcs0977786.shtml"
-    },
-    {
-      "id": "ffea4a769f",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:08",
-      "title": "思捷环球建议将核数师更换为中汇安达",
-      "insight": "思捷环球（00330）发布公告，于2026年12月30日，公司收到国富浩华（香港）会计师事务所有…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcn4770340.shtml"
-    },
-    {
-      "id": "ff55078d4d",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:06",
-      "title": "中国中药获控股股东累计增持3725.6万股股份",
-      "insight": "中国中药（00570）公布，基于对公司持续稳定发展的信心，公司控股股东国药集团已于2026年11…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcq0395198.shtml"
-    },
-    {
-      "id": "ffd24a5807",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:05",
-      "title": "金山软件收购733.8万股金山云股份 涉资约2499.94万港元",
-      "insight": "金山软件（03888）发布公告，于2026年12月29日至2026年12月30日期间（包括首尾两…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcq0393634.shtml"
-    },
-    {
-      "id": "ffa16e8616",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:04",
-      "title": "新达控股拟9万元出售深圳市冠晟通科技有限公司90%股权",
-      "insight": "新达控股（08471）公布，于2026年12月30日，公司间接全资附属深圳市新达科创集团有限公司…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcq0392612.shtml"
-    },
-    {
-      "id": "ff9cbd5e4e",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:03",
-      "title": "豪威集团于12月30日斥资约2002.12万元回购26.89万股A股",
-      "insight": "豪威集团（00501）发布公告，于2026年12月30日斥资约2002.12万元回购26.89万…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcq0391274.shtml"
-    },
-    {
-      "id": "ff6baefbcc",
-      "source": "新浪港股",
-      "tag": "股市",
-      "time": "12-31 09:02",
-      "title": "新琪安获控股股东进一步增持12万股H股",
-      "insight": "新琪安（02573）发布公告，董事会获公司董事会主席、执行董事兼其中一名控股股东王先生知会，彼于…",
-      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcn4764155.shtml"
+      "time": "12-31 16:44",
+      "title": "兴业科技被处罚 受损股民可索赔",
+      "insight": "近日，兴业皮革科技股份有限公司（代码：002674 简称：兴业科技）发布《关于收到行政处罚决定书…",
+      "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizk0962674.shtml"
     }
   ],
-  "updateTime": "2026-12-31 09:32"
+  "updateTime": "2026-12-31 18:01"
 }
