@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ffd38ac922",
-      "source": "21世纪经济报道",
+      "id": "ff21a68acb",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 18:14",
+      "title": "韩股2026年遭史无前例的抛售攻势 规模达262万亿韩元",
+      "insight": "2026年韩国股市，上演了一场激烈的资金博弈：外资抛出天量卖盘，个人投资者、机构以及其他法人接力…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcthi5458106.shtml"
+    },
+    {
+      "id": "ff34fbec91",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 17:57",
+      "title": "以太坊研究员预警：5亿美元加密隐私池面临密码学攻击风险",
+      "insight": "以太坊基金会研究员贾斯汀・德雷克呼吁 Tornado Cash、RAILGUN、Privacy …",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhctha4188659.shtml"
+    },
+    {
+      "id": "ff2252f1f9",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 17:11",
+      "title": "数十年最强厄尔尼诺或将推高2027年航运与食品价格",
+      "insight": "有记录以来最强的厄尔尼诺现象预计将持续至3月，甚至可能延续到5月。分析师预测，它将对零售、航运、…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcthh0368491.shtml"
+    },
+    {
+      "id": "ff7ae419d5",
+      "source": "环球市场播报",
       "tag": "财经热点",
-      "time": "01-01 09:31",
-      "title": "侨乡碉楼的“二次活化”：从世界遗产到可运营资产",
-      "insight": "南方财经记者张梦琦 2027年元旦假期，开平碉楼与村落申遗成功20周年系列首场活动“奔世遗·启新…",
-      "link": "https://finance.sina.com.cn/chanjing/cyxw/2027-01-01/doc-inkhcakh8451202.shtml"
+      "time": "01-01 16:12",
+      "title": "印巴交换囚犯与核设施清单",
+      "insight": "印度外交部声明称，印度与巴基斯坦于周五通过外交渠道，在新德里与伊斯兰堡同步交换双方各自关押的平民…",
+      "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnym5524719.shtml"
     },
     {
-      "id": "ff438d08e2",
+      "id": "ff9fbf5ca9",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "01-01 09:18",
-      "title": "特斯拉首次公开展示第三代人形机器人Optimus实际运行画面",
-      "insight": "美国当地时间12月31日（周四），特斯拉正式发布第三代人形机器人 Optimus Gen 3（V…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawas0627275.shtml"
+      "time": "01-01 16:02",
+      "title": "2027年趋势一览 AI、能源、消费、汽车、私募有这些标的值得关注",
+      "insight": "本文梳理了来年将重塑全球商业格局的各类驱动因素，包括AI资本开支热潮能否延续、处境艰难的传统车企…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5518439.shtml"
     },
     {
-      "id": "ffaa79ed0e",
-      "source": "中国新闻网",
-      "tag": "财经",
-      "time": "01-01 09:04",
-      "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
-      "insight": "美国住房金融机构房地美（Freddie Mac）当地时间12月31日公布数据显示，美国30年期固…",
-      "link": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhawaq0045922.shtml"
-    },
-    {
-      "id": "ffa79f288b",
+      "id": "ff2d89cd99",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "01-01 09:01",
-      "title": "马斯克转发帖文，否认Grok 5“蒸馏”自Anthropic模型",
-      "insight": "针对外界关于xAI旗下大模型Grok 5“蒸馏”自Anthropic模型的传闻，知名半导体与AI…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4410860.shtml"
+      "time": "01-01 15:56",
+      "title": "澳大利亚经济步履蹒跚，衰退担忧加剧",
+      "insight": "塔米卡·班尼斯特经营的手工服装和家居用品店，原本应在 10 月迎来圣诞订单潮，这也是她位于塔斯马…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0460086.shtml"
     },
     {
-      "id": "ff32210724",
+      "id": "ff261e0df8",
       "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 09:00",
-      "title": "韩国12月出口额达1413亿美元，芯片出口激增258%至744.5亿美元",
-      "insight": "韩国产业通商资源部周五公布的数据显示，受芯片出口激增的推动，韩国12月份出口额较上年同期增长了一…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawas0616889.shtml"
-    },
-    {
-      "id": "ffc0c0adb5",
-      "source": "酒业内参",
       "tag": "财经热点",
-      "time": "01-01 08:58",
-      "title": "飞天、精品茅台领涨 习酒君品四连阳古井贡古20反弹 五粮液双品齐跌青花汾青花郎走低 白酒总价三连阳告终",
-      "insight": "新浪财经“酒价内参”过去24小时收集的数据显示，1月1日中国白酒业12大单品的终端零售均价四涨六…",
-      "link": "https://finance.sina.com.cn/chanjing/jync/2027-01-01/doc-inkhawak8562259.shtml"
+      "time": "01-01 15:54",
+      "title": "印度央行强化网络安全举措，保护国内银行",
+      "insight": "印度央行正加大力度保护本国金融系统免受网络攻击，开展模拟攻击演练，并协助小型贷款机构加强防御。 …",
+      "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnye4252098.shtml"
     },
     {
-      "id": "ff0718851b",
-      "source": "滚动播报",
-      "tag": "基金",
-      "time": "01-01 08:57",
-      "title": "榜单出炉！96.93%，杨宗昌一人包揽冠亚军，五年期业绩冠军也是他",
-      "insight": "【导读】2026年度冠军基金业绩接近翻倍 来源：中国基金报 中国基金报记者 闫军 曹雯璟 202…",
-      "link": "https://finance.sina.com.cn/money/fund/jjdt/2027-01-01/doc-inkhawak8565837.shtml"
-    },
-    {
-      "id": "ff1ce0ab36",
+      "id": "ff39df340c",
       "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:56",
-      "title": "加州同意加入特朗普的联邦择校计划",
-      "insight": "尽管面临教师工会的反对，加文·纽森成为最新一位选择让本州加入该倡议的民主党州长，加州由此将参与总…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4408624.shtml"
-    },
-    {
-      "id": "ff8026a988",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:56",
-      "title": "报告称2026年全球主权财富基金对美投资大幅下降，对中国大陆和香港地区投资额激增三倍",
-      "insight": "周五发布的一份行业报告显示，2026年全球国有投资基金对美国的投资大幅下降，而对中国、其他亚洲市…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4408443.shtml"
-    },
-    {
-      "id": "ffb80d1853",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:51",
-      "title": "美伊双方均否认“美军空袭伊朗南部”传闻，地区五国外长本周日将访德黑兰斡旋",
-      "insight": "当地时间1月1日凌晨，伊朗南部沿海城市阿巴斯港（Bandar Abbas）及格什姆岛（Qeshm…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4405496.shtml"
-    },
-    {
-      "id": "ff384f0beb",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:45",
-      "title": "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品",
-      "insight": "特斯拉周四在X上发布了一段时长2分39秒的视频，展示了第三代“擎天柱”机器人踢足球、双机协同搬运…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml"
-    },
-    {
-      "id": "ff3a99ece1",
-      "source": "中国证券报-中证网",
-      "tag": "美股",
-      "time": "01-01 08:39",
-      "title": "2026年美股收官，存储芯片巨头全年涨超138%",
-      "insight": "【隔夜要闻】美股以四连跌结束2026年交易 油价大涨 特朗普称尚未决定是否打击伊朗 美国30年期…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawak8555853.shtml"
-    },
-    {
-      "id": "ff27379a72",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:35",
-      "title": "韩国出口因历史性芯片热潮实现连续19个月增长",
-      "insight": "受全球半导体需求推动，韩国12月出口延续了强劲增长势头，人工智能投资热潮的动能几乎没有减弱的迹象…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawaq0020969.shtml"
-    },
-    {
-      "id": "ff924c8f04",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:27",
-      "title": "一艘油轮在阿曼苏哈尔港以北遭不明抛射物袭击并发生爆炸，暂无人员伤亡报告",
-      "insight": "据英国海上贸易行动办公室（UKMTO）发布通报，一艘油轮在霍尔木兹海峡入口附近的阿曼苏哈尔（So…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawas0595154.shtml"
-    },
-    {
-      "id": "ffaa180fc0",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:27",
-      "title": "特斯拉2026年股价下跌逾13%，为上市以来第二差一年",
-      "insight": "特斯拉股价2026年累计下跌逾13%，这是该公司自2010年上市以来表现第二差的一年，仅次于20…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4387733.shtml"
-    },
-    {
-      "id": "ff7492316b",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:23",
-      "title": "多架美军空中加油机降落特拉维夫，中东紧张局势升温",
-      "insight": "据报道，在外界对美以可能重启针对伊朗的军事打击感到高度紧张之际，多架美国空中加油机于当地时间周四…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawaq0010945.shtml"
-    },
-    {
-      "id": "ff8dfeacb6",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:21",
-      "title": "芯片业景气推动韩国2026年出口额创纪录 达1.193万亿美元",
-      "insight": "韩国2026年出口额增长68.2%，达到创纪录的1.193万亿美元，受到全球半导体强劲需求的推动…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawaq0009538.shtml"
-    },
-    {
-      "id": "ff7a8413ac",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 08:20",
-      "title": "财政吃紧之际，伯纳姆承诺将2027年打造为英国的“行动之年”",
-      "insight": "英国首相安迪·伯纳姆（Andy Burnham）表示，2027年将是“行动之年”，他正致力于压低…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawak8535652.shtml"
-    },
-    {
-      "id": "ffc3a39193",
-      "source": "新京报",
       "tag": "财经热点",
-      "time": "01-01 08:16",
-      "title": "高频数据看开年：新年第一程大家都去哪？",
-      "insight": "今天是2027年的第一天，新年第一程大家都去了哪里？我们从高频数据中寻找答案，看看这个元旦有哪些…",
-      "link": "https://finance.sina.com.cn/chanjing/b/2027-01-01/doc-inkhawas0589176.shtml"
+      "time": "01-01 15:52",
+      "title": "土耳其提高券商、资管机构资本要求",
+      "insight": "土耳其资本市场委员会周四发布公告，资本市场监管机构上调拟IPO企业的最低财务门槛，并提高券商与投…",
+      "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnyk0458068.shtml"
     },
     {
-      "id": "fff3c623c3",
+      "id": "ffaad753c9",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "01-01 08:06",
-      "title": "美国FAA宣布达成协议，特朗普政府有望获得AI飞行管理工具公司10%股权",
-      "insight": "美国联邦航空管理局（FAA）周四表示，该机构已达成一项协议，未来有望获得一家开发了人工智能驱动型…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawaq0000084.shtml"
+      "time": "01-01 15:49",
+      "title": "SemiAnalysis专家预测：2027年Anthropic的估值有望轻松达到4.75万亿美元",
+      "insight": "半导体研究机构SemiAnalysis的专家预测，随着企业对人工智能的应用、在网络安全方面的投入…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4249487.shtml"
+    },
+    {
+      "id": "ff63bb7292",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 15:38",
+      "title": "PC内存价格连涨八个月后停止上涨",
+      "insight": "自去年4月起连续上涨八个月的PC通用DRAM（DDR4）价格，在12月停止上涨。DDR5芯片价格…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5503832.shtml"
+    },
+    {
+      "id": "ff50ad5e9a",
+      "source": "环球市场播报",
+      "tag": "财经热点",
+      "time": "01-01 15:32",
+      "title": "大雪、强风扰乱日本航空与铁路出行",
+      "insight": "日本遭遇大雪与强风，多地发布暴雪预警，全国交通受到影响，多家航司取消航班，铁路停运。 截至下午4…",
+      "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnye4238130.shtml"
+    },
+    {
+      "id": "ff16b61834",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 15:20",
+      "title": "莫德纳赢得关键专利诉讼，有望免除13亿美元赔偿，美银维持中性评级",
+      "insight": "美银证券于12月30日重申对莫德纳（Moderna）的中性评级，维持254美元的目标价。此前，美…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4230510.shtml"
+    },
+    {
+      "id": "ffe33354be",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 15:18",
+      "title": "SK集团会长崔泰源瞄准AI模型与代币经济",
+      "insight": "SK集团会长崔泰源提出新年愿景：依托集团在人工智能基础设施和电气化领域的竞争力，拓展AI模型与服…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5491196.shtml"
+    },
+    {
+      "id": "ff2b265665",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 15:13",
+      "title": "阿曼苏哈尔港外一艘油轮遭不明抛射物击中发生爆炸，海湾航运警报再响",
+      "insight": "据英国海上贸易行动办公室（UKMTO）发布的最新海上安全通报报道，当地时间周五（1月1日），一艘…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5488677.shtml"
+    },
+    {
+      "id": "ff4eba884b",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 15:12",
+      "title": "罕见四连阴却逆势收红！标普500指数2026年全年收涨6.14% 创历史独特纪录",
+      "insight": "尽管美国股市在2026年最后四个月陷入了持续的回调低迷，且在年末最后一个交易日全线收跌，但凭借前…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5487732.shtml"
+    },
+    {
+      "id": "ff74ac1982",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 15:09",
+      "title": "美国30年期固定抵押贷款平均利率升至六周新高",
+      "insight": "美国长期住房抵押贷款平均利率升至六周新高，对购房者而言又是一重打击。今年大部分时间房贷利率持续走…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0431527.shtml"
+    },
+    {
+      "id": "ff4a1eb496",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "01-01 15:09",
+      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
+      "insight": "2026年，尽管战火不断、市场担忧AI泡沫破裂、美联储重启加息周期，美股仍连续第四年收涨。华尔街…",
+      "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2027-01-01/doc-inkhcnyk0437090.shtml"
+    },
+    {
+      "id": "fff42f882d",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 15:08",
+      "title": "道达尔向与阿达尼合资的可再生能源企业追加注资约1.66亿美元",
+      "insight": "印度阿达尼绿色能源公司（Adani Green Energy）周五表示，法国道达尔能源（Tota…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4223856.shtml"
+    },
+    {
+      "id": "ff74c883ab",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 14:58",
+      "title": "亚马逊卫星互联网商业化遇阻，新年首次发射仍需借助竞争对手SpaceX",
+      "insight": "亚马逊曾计划于2026年推出与马斯克旗下星链（Starlink）竞争的卫星互联网服务Amazon…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0425743.shtml"
+    },
+    {
+      "id": "ff4ce19dcf",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-01 14:57",
+      "title": "AI芯片狂潮引爆出口奇迹！韩国12月出口同比暴增103.3%，创53年来最强年度表现",
+      "insight": "韩国产业通商资源部周五（1月1日）发布的最新贸易数据显示，受全球人工智能基础设施投资激增带动半导…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9844747.shtml"
     }
   ],
-  "updateTime": "2027-01-01 09:45"
+  "updateTime": "2027-01-01 18:32"
 }
