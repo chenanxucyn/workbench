@@ -1,185 +1,185 @@
 {
   "news": [
     {
-      "id": "ff8dc28387",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-02 01:37",
-      "title": "特朗普在美国元旦伊朗问题会议前与以色列总理艾森科特通话",
-      "insight": "据两名美国官员及另一名知情人士透露，美国总统特朗普周四与以色列总理加迪·艾森科特通话，讨论了伊朗…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheqmx5144409.shtml"
+      "id": "fffff01d05",
+      "source": "21世纪经济报道",
+      "tag": "股市",
+      "time": "01-02 09:28",
+      "title": "10连跌停！昔日“步行街之王”，锁定退市",
+      "insight": "2026年12月31日，A股最后一个交易日，美邦服饰（002269）（002269.SZ）午盘后…",
+      "link": "https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhffim9329475.shtml"
     },
     {
-      "id": "ffebcfcce3",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-02 01:32",
-      "title": "古巴承认在遭美国轰炸的设施内制造“防御性”无人机",
-      "insight": "古巴一名军方负责人周五承认，古巴一直在周一遭美国轰炸的设施内制造用于防御的空中和海上无人机。 其…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheqmx5141798.shtml"
-    },
-    {
-      "id": "ff7a720d43",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-02 00:48",
-      "title": "特朗普提高汽车关税，卡尼面临新的贸易困境",
-      "insight": "美国总统唐纳德·特朗普周四签署命令，对加拿大制造的“核心汽车零部件”征收35%的进口关税，但文件…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhekcy0198319.shtml"
-    },
-    {
-      "id": "ff16480cb5",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-02 00:18",
-      "title": "美国情报机构负责人警告古巴无人机能力不断增强",
-      "insight": "根据媒体披露美国四家情报机构负责人12月31日致国会的一封信中披露的最新解密情报，古巴一直在发展…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhekcz5243025.shtml"
-    },
-    {
-      "id": "ff7f35b7f2",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 22:52",
-      "title": "米其林遭遇网络安全事件 部分信息系统受到影响",
-      "insight": "米其林集团表示，该公司正在处理影响其部分信息系统的网络安全事件。 米其林说，已动员团队隔离受影响…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecwc5335890.shtml"
-    },
-    {
-      "id": "ffcec18873",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 22:52",
-      "title": "美国纽约州通过AI法案 要求发现重大安全事件后72小时内上报",
-      "insight": "美国纽约州负责任人工智能安全与教育法案（RAISE Act）于2025年通过，周五正式生效。它是…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9699914.shtml"
-    },
-    {
-      "id": "ff759ea385",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 22:49",
-      "title": "分析：黄仁勋风波或引发对特朗普的第三次弹劾",
-      "insight": "黄仁勋能够重回英伟达掌舵，很大程度上得益于特朗普总统的出手干预。去年11月，黄仁勋一度被短暂罢黜…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvw4072012.shtml"
-    },
-    {
-      "id": "ff75d48551",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 21:48",
-      "title": "网络安全从业者：AI网络攻击频繁 应急团队跟不上节奏",
-      "insight": "网络安全从业者表示，人工智能驱动的网络攻击、AI突破线上防御的威胁，正造成服务频繁中断，应急响应…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9667465.shtml"
-    },
-    {
-      "id": "ff8d9d209e",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 19:59",
-      "title": "华尔街标普500年度预测大考：潮水退去，看看谁在裸泳",
-      "insight": "2026年美股交易正式落下帷幕，标普500指数最终收于7265.61点，全年累计上涨6.14%，…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpy4118673.shtml"
-    },
-    {
-      "id": "ff93d9d0dc",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 19:58",
-      "title": "马斯克称 SpaceX 不会限制其新 Grok 模型用于竞争对手的 AI 研究",
-      "insight": "埃隆·马斯克卷入了硅谷一场热门争论：究竟哪款 AI 可以用来改进 AI？ 马斯克周四表示，Spa…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpz9744375.shtml"
-    },
-    {
-      "id": "ffa2f10f97",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 19:02",
-      "title": "道达尔能源加码印度可再生能源市场，与阿达尼扩大投资合作至2031年",
-      "insight": "法国能源巨头道达尔能源将进一步扩大在印度可再生能源领域的投资。印度阿达尼绿色能源公司周五宣布，双…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxqf5354169.shtml"
-    },
-    {
-      "id": "ff21a68acb",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 18:14",
-      "title": "韩股2026年遭史无前例的抛售攻势 规模达262万亿韩元",
-      "insight": "2026年韩国股市，上演了一场激烈的资金博弈：外资抛出天量卖盘，个人投资者、机构以及其他法人接力…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcthi5458106.shtml"
-    },
-    {
-      "id": "ff34fbec91",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 17:57",
-      "title": "以太坊研究员预警：5亿美元加密隐私池面临密码学攻击风险",
-      "insight": "以太坊基金会研究员贾斯汀・德雷克呼吁 Tornado Cash、RAILGUN、Privacy …",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhctha4188659.shtml"
-    },
-    {
-      "id": "ff2252f1f9",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 17:11",
-      "title": "数十年最强厄尔尼诺或将推高2027年航运与食品价格",
-      "insight": "有记录以来最强的厄尔尼诺现象预计将持续至3月，甚至可能延续到5月。分析师预测，它将对零售、航运、…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcthh0368491.shtml"
-    },
-    {
-      "id": "ff7ae419d5",
+      "id": "ff18823651",
       "source": "环球市场播报",
       "tag": "财经热点",
-      "time": "01-01 16:12",
-      "title": "印巴交换囚犯与核设施清单",
-      "insight": "印度外交部声明称，印度与巴基斯坦于周五通过外交渠道，在新德里与伊斯兰堡同步交换双方各自关押的平民…",
-      "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnym5524719.shtml"
+      "time": "01-02 09:27",
+      "title": "美国民主党称将设法阻止特朗普升级对伊战争 议员拟提弹劾案",
+      "insight": "美国总统特朗普对伊朗发动新一轮军事打击后不久，民主党人誓言，将在周日掌控国会后限制白宫单方面发动…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffim9323617.shtml"
     },
     {
-      "id": "ff9fbf5ca9",
+      "id": "ff9d3537ef",
+      "source": "新华社",
+      "tag": "财经热点",
+      "time": "01-02 09:24",
+      "title": "美媒称美军对伊朗使用“炸弹之母”",
+      "insight": "美国媒体1日援引美军官员的话报道，美军在对伊朗军事行动中使用了被称为“炸弹之母”的GBU-43炸…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffip9902928.shtml"
+    },
+    {
+      "id": "ffbc1e59a9",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "01-01 16:02",
-      "title": "2027年趋势一览 AI、能源、消费、汽车、私募有这些标的值得关注",
-      "insight": "本文梳理了来年将重塑全球商业格局的各类驱动因素，包括AI资本开支热潮能否延续、处境艰难的传统车企…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5518439.shtml"
+      "time": "01-02 09:03",
+      "title": "私自上传用户未提交代码？OpenAI回应",
+      "insight": "用户仅仅发送一句 “hi”，电脑里尚未提交保存的本地代码改动就被上传至 OpenAI 服务器。1…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhffip9890213.shtml"
     },
     {
-      "id": "ff2d89cd99",
-      "source": "环球市场播报",
-      "tag": "美股",
-      "time": "01-01 15:56",
-      "title": "澳大利亚经济步履蹒跚，衰退担忧加剧",
-      "insight": "塔米卡·班尼斯特经营的手工服装和家居用品店，原本应在 10 月迎来圣诞订单潮，这也是她位于塔斯马…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0460086.shtml"
+      "id": "ff5bff54ef",
+      "source": "新浪财经",
+      "tag": "股市",
+      "time": "01-02 08:54",
+      "title": "688100披露：中标9个项目",
+      "insight": "2026年12月31日，威胜信息（688100）公告称，公司在2026年12月中标9个项目，涉及…",
+      "link": "https://finance.sina.com.cn/stock/zqgd/2027-01-02/doc-inkhffir4946511.shtml"
     },
     {
-      "id": "ff261e0df8",
+      "id": "ff48c5affc",
+      "source": "21世纪经济报道",
+      "tag": "股市",
+      "time": "01-02 08:53",
+      "title": "A股业绩利好，最高预增340%",
+      "insight": "近日，亿纬锂能、立讯精密、明阳电气等多家A股公司披露2026年全年业绩预告。 其中，羲禾科技此前…",
+      "link": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffip9886283.shtml"
+    },
+    {
+      "id": "ff290b9fa7",
+      "source": "央视新闻客户端",
+      "tag": "财经热点",
+      "time": "01-02 08:41",
+      "title": "以军总参谋长下令大规模增兵应对潜在多战线局势",
+      "insight": "当地时间2日凌晨，以色列国防军发表声明说，作为对伊朗“真正同盟”联合军事行动的一部分，以军总参谋…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffit0783301.shtml"
+    },
+    {
+      "id": "ff48d1f8bb",
+      "source": "新华视点",
+      "tag": "财经热点",
+      "time": "01-02 08:13",
+      "title": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
+      "insight": "新华社快讯：美国国会参议院民主党领袖查克·舒默称，参议院民主党将动用一切可用的宪法工具来制约总统…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffit0765340.shtml"
+    },
+    {
+      "id": "fff83be1b1",
+      "source": "央视新闻客户端",
+      "tag": "财经热点",
+      "time": "01-02 08:03",
+      "title": "美官员称此次对伊打击目标包括核设施等军事设施",
+      "insight": "当地时间1月2日，美国官员表示，美军此次对伊朗军事行动的预定打击目标包括核设施、涉嫌研发化学武器…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffit0767315.shtml"
+    },
+    {
+      "id": "ff0e29e1ca",
+      "source": "市场资讯",
+      "tag": "财经热点",
+      "time": "01-02 08:00",
+      "title": "知情人士：美以袭击伊朗将持续3至7天",
+      "insight": "美国有线电视新闻网（CNN）援引五名知情人士的话报道称，美国和以色列此次对伊朗发动的联合军事行动…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzv0888809.shtml"
+    },
+    {
+      "id": "ffab39efe4",
       "source": "环球市场播报",
       "tag": "财经热点",
-      "time": "01-01 15:54",
-      "title": "印度央行强化网络安全举措，保护国内银行",
-      "insight": "印度央行正加大力度保护本国金融系统免受网络攻击，开展模拟攻击演练，并协助小型贷款机构加强防御。 …",
-      "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnye4252098.shtml"
+      "time": "01-02 07:55",
+      "title": "消息人士：以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊",
+      "insight": "三名知情消息人士透露，以色列在伊朗东北部城市马什哈德试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。 一…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzt5040608.shtml"
     },
     {
-      "id": "ff39df340c",
+      "id": "fff7ebe6d6",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "01-02 07:51",
+      "title": "伊朗称美以袭击招致毁灭性回应",
+      "insight": "当地时间1月2日凌晨，伊朗议会国家安全与外交政策委员会主席阿齐兹表示，“是你们点燃了这场战火，战…",
+      "link": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzp9403975.shtml"
+    },
+    {
+      "id": "ffd71d09b6",
       "source": "环球市场播报",
       "tag": "财经热点",
-      "time": "01-01 15:52",
-      "title": "土耳其提高券商、资管机构资本要求",
-      "insight": "土耳其资本市场委员会周四发布公告，资本市场监管机构上调拟IPO企业的最低财务门槛，并提高券商与投…",
-      "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnyk0458068.shtml"
+      "time": "01-02 07:41",
+      "title": "美国和以色列再度空袭伊朗 中东局势升级威胁全球经济",
+      "insight": "美国总统特朗普周五表示，美国对伊朗境内多个目标发动导弹和无人机袭击，力度“在现代军事史上实属罕见…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9980613.shtml"
     },
     {
-      "id": "ffaad753c9",
+      "id": "ffcdb507c3",
+      "source": "市场资讯",
+      "tag": "财经热点",
+      "time": "01-02 07:36",
+      "title": "一觉醒来，美以伊最新局势：特朗普宣布对伊朗发动新一轮军事打击 以色列试图刺杀伊朗最高领袖",
+      "insight": "原标题：一觉醒来，美以伊最新局势：特朗普宣布对伊朗发动新一轮军事打击；以色列试图刺杀伊朗最高领袖…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzt5044855.shtml"
+    },
+    {
+      "id": "ffdbba9836",
+      "source": "环球网",
+      "tag": "财经热点",
+      "time": "01-02 07:35",
+      "title": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报",
+      "insight": "据美国福克斯新闻频道报道，美国总统特朗普当地时间1月1日下令对伊朗发动新一轮军事打击。报道称，在…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9978373.shtml"
+    },
+    {
+      "id": "ff20fea901",
       "source": "环球市场播报",
       "tag": "美股",
-      "time": "01-01 15:49",
-      "title": "SemiAnalysis专家预测：2027年Anthropic的估值有望轻松达到4.75万亿美元",
-      "insight": "半导体研究机构SemiAnalysis的专家预测，随着企业对人工智能的应用、在网络安全方面的投入…",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4249487.shtml"
+      "time": "01-02 07:23",
+      "title": "特朗普发表声明证实对伊朗发动新一轮打击",
+      "insight": "美东时间1月1日晚间（北京时间1月2日早间），美国总统特朗普在真相社交平台发文，正式证实美军已对…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzn3765910.shtml"
+    },
+    {
+      "id": "ff8fb1fbc6",
+      "source": "市场资讯",
+      "tag": "财经热点",
+      "time": "01-02 07:09",
+      "title": "突发！原油暗盘，直线拉升！特朗普下令，对伊朗发动新一轮大规模空袭，伊朗多地传出爆炸声",
+      "insight": "【导读】假期不平静 中国基金报记者 泰勒 大家好啊，元旦假期的第二天凌晨，又来了一个不大好的消息…",
+      "link": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzn3762888.shtml"
+    },
+    {
+      "id": "ff1ee4d060",
+      "source": "市场资讯",
+      "tag": "股市",
+      "time": "01-02 06:58",
+      "title": "退市、转债兑付悬顶，闻泰这一局，该如何避免让小股民沦为“炮灰”？",
+      "insight": "来源：基本面力场 4个月之前，*ST闻泰（600745.SH）控制的安世中国，发布多款基于国内1…",
+      "link": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzp9382367.shtml"
+    },
+    {
+      "id": "ff99982e35",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-02 06:53",
+      "title": "报道：美国和以色列对伊朗发动大规模打击",
+      "insight": "据媒体报道，美国和以色列官员表示，美以两国军方于当地时间周五对伊朗境内的多个目标发动了打击。 在…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzp9373544.shtml"
+    },
+    {
+      "id": "ff4e24a758",
+      "source": "环球市场播报",
+      "tag": "美股",
+      "time": "01-02 06:46",
+      "title": "报道：特朗普下令对伊朗发动新一轮打击，战事持续10个月后再度升级",
+      "insight": "当地时间周五晚间，美国对伊朗发动了新一轮大规模空袭。就在两天后，民主党人将正式接管国会控制权，并…",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzt5007158.shtml"
     }
   ],
-  "updateTime": "2027-01-02 03:18"
+  "updateTime": "2027-01-02 09:46"
 }
